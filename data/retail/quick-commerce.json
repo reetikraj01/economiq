@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "collection_timestamp": "2026-12-23T16:20:00+05:30",
+  "note": "Cells are 'not_disclosed' when the company does not publish the figure, and 'not_collected' when it may be public but has not yet been added. No values are estimated by ECONOMIQ.",
+  "metrics": [
+    "dark_stores",
+    "dark_stores_top10_cities",
+    "order_share",
+    "adjusted_ebitda",
+    "gmv",
+    "revenue",
+    "aov",
+    "cash_burn"
+  ],
+  "metric_labels": {
+    "dark_stores": "Dark stores (national)",
+    "dark_stores_top10_cities": "Dark stores – top 10 cities (CLSA, Aug 2026)",
+    "order_share": "Order share among top 3",
+    "adjusted_ebitda": "Adjusted EBITDA (quarter)",
+    "gmv": "GMV",
+    "revenue": "Revenue",
+    "aov": "Average order value",
+    "cash_burn": "Cash burn"
+  },
+  "platforms": [
+    {
+      "id": "blinkit",
+      "name": "Blinkit",
+      "parent": "Eternal Ltd (listed)",
+      "company_id": "eternal-blinkit",
+      "dark_stores": {
+        "value": 2751,
+        "unit": "stores",
+        "period": "30 Sep 2026",
+        "source_name": "ClickPost compilation of company disclosures (secondary – verify in company filings)",
+        "source_url": "https://www.clickpost.ai/blog/quick-commerce-statistics-india",
+        "status": "reported"
+      },
+      "dark_stores_top10_cities": {
+        "value": 969,
+        "unit": "stores",
+        "period": "Aug 2026",
+        "source_name": "Outlook Business citing CLSA Quick Commerce Map (Aug 2026)",
+        "source_url": "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities",
+        "status": "reported"
+      },
+      "order_share": {
+        "value": 46.6,
+        "unit": "%",
+        "period": "Dec 2026 estimate",
+        "source_name": "Business Today, 12 Dec 2026",
+        "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+        "status": "estimate"
+      },
+      "adjusted_ebitda": {
+        "value": 184,
+        "unit": "₹ crore",
+        "period": "Jul–Sep 2026",
+        "source_name": "ClickPost compilation of company disclosures (secondary – verify in company filings)",
+        "source_url": "https://www.clickpost.ai/blog/quick-commerce-statistics-india",
+        "status": "reported"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_collected"
+      }
+    },
+    {
+      "id": "zepto",
+      "name": "Zepto",
+      "parent": "Kiranakart Technologies (unlisted)",
+      "company_id": "zepto",
+      "dark_stores": {
+        "value": 1139,
+        "unit": "stores",
+        "period": "Mar 2026",
+        "source_name": "Business Today, 12 Dec 2026",
+        "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+        "status": "reported"
+      },
+      "dark_stores_top10_cities": {
+        "value": 828,
+        "unit": "stores",
+        "period": "Aug 2026",
+        "source_name": "Outlook Business citing CLSA Quick Commerce Map (Aug 2026)",
+        "source_url": "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities",
+        "status": "reported"
+      },
+      "order_share": {
+        "value": 32.5,
+        "unit": "%",
+        "period": "Dec 2026 estimate",
+        "source_name": "Business Today, 12 Dec 2026",
+        "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+        "status": "estimate"
+      },
+      "adjusted_ebitda": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_disclosed"
+      }
+    },
+    {
+      "id": "instamart",
+      "name": "Swiggy Instamart",
+      "parent": "Swiggy Ltd (listed)",
+      "company_id": "swiggy-instamart",
+      "dark_stores": {
+        "value": 1143,
+        "unit": "stores",
+        "period": "Mar 2026",
+        "source_name": "Business Today, 12 Dec 2026",
+        "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+        "status": "reported"
+      },
+      "dark_stores_top10_cities": {
+        "value": 615,
+        "unit": "stores",
+        "period": "Aug 2026",
+        "source_name": "Outlook Business citing CLSA Quick Commerce Map (Aug 2026)",
+        "source_url": "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities",
+        "status": "reported"
+      },
+      "order_share": {
+        "value": 20.9,
+        "unit": "%",
+        "period": "Dec 2026 estimate",
+        "source_name": "Business Today, 12 Dec 2026",
+        "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+        "status": "estimate"
+      },
+      "adjusted_ebitda": {
+        "value": -895,
+        "unit": "₹ crore",
+        "period": "Jul–Sep 2026",
+        "source_name": "ClickPost compilation of company disclosures (secondary – verify in company filings)",
+        "source_url": "https://www.clickpost.ai/blog/quick-commerce-statistics-india",
+        "status": "reported"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_collected"
+      }
+    },
+    {
+      "id": "flipkart-minutes",
+      "name": "Flipkart Minutes",
+      "parent": "Flipkart (Walmart, unlisted)",
+      "company_id": "flipkart",
+      "dark_stores": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "dark_stores_top10_cities": {
+        "value": 627,
+        "unit": "stores",
+        "period": "Aug 2026",
+        "source_name": "Outlook Business citing CLSA Quick Commerce Map (Aug 2026)",
+        "source_url": "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities",
+        "status": "reported"
+      },
+      "order_share": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "adjusted_ebitda": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_disclosed"
+      }
+    },
+    {
+      "id": "bigbasket",
+      "name": "BigBasket (BB Now)",
+      "parent": "Tata Digital (unlisted)",
+      "company_id": "bigbasket",
+      "dark_stores": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "dark_stores_top10_cities": {
+        "value": 497,
+        "unit": "stores",
+        "period": "Aug 2026",
+        "source_name": "Outlook Business citing CLSA Quick Commerce Map (Aug 2026)",
+        "source_url": "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities",
+        "status": "reported"
+      },
+      "order_share": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "adjusted_ebitda": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_disclosed"
+      }
+    },
+    {
+      "id": "amazon-now",
+      "name": "Amazon Now",
+      "parent": "Amazon India (unlisted in India)",
+      "company_id": "amazon-india",
+      "dark_stores": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "dark_stores_top10_cities": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "order_share": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "adjusted_ebitda": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_disclosed"
+      }
+    },
+    {
+      "id": "jiomart",
+      "name": "JioMart (quick)",
+      "parent": "Reliance Retail (unlisted subsidiary)",
+      "company_id": "reliance-retail",
+      "dark_stores": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "dark_stores_top10_cities": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "order_share": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "adjusted_ebitda": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "gmv": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "revenue": {
+        "value": null,
+        "status": "not_collected"
+      },
+      "aov": {
+        "value": null,
+        "status": "not_disclosed"
+      },
+      "cash_burn": {
+        "value": null,
+        "status": "not_disclosed"
+      }
+    }
+  ],
+  "industry": [
+    {
+      "label": "Capex per dark store (Blinkit, Instamart)",
+      "value": "~₹2.5 crore",
+      "type": "estimate",
+      "source_name": "UBS research cited by Rubix (ANI), Dec 2026",
+      "source_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc"
+    },
+    {
+      "label": "Market opportunity by 2030",
+      "value": "$65–70 bn",
+      "type": "forecast",
+      "horizon": "2030",
+      "methodology": "Not disclosed",
+      "source_name": "Rubix Industry Insights citing UBS (ANI), Dec 2026",
+      "source_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc"
+    },
+    {
+      "label": "Dark stores across top-10 cities (all platforms)",
+      "value": "3,536",
+      "type": "industry_count",
+      "source_name": "Outlook Business citing CLSA Quick Commerce Map (Aug 2026)",
+      "source_url": "https://www.outlookbusiness.com/corporate/flipkart-minutes-overtakes-swiggy-instamart-in-dark-stores-across-top-10-cities"
+    },
+    {
+      "label": "Market share (industry estimate)",
+      "value": "Blinkit ~44%, Zepto ~25%, Instamart ~20%",
+      "type": "estimate",
+      "source_name": "Bain & Company via Inc42",
+      "source_url": "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/"
+    }
+  ]
+}

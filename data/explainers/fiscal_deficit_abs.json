@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "fiscal_deficit_abs",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The rupee amount of the Centre's cumulative fiscal deficit from April to the latest month.",
+  "how_to_read": [
+    "Divide by the full-year Budget Estimate to get the '% of BE' pace figure.",
+    "Large monthly swings come from tax dates and transfers to states."
+  ],
+  "why_it_matters": "It is the amount the government must borrow.",
+  "related": [
+    "fiscal_deficit_pct_be",
+    "gross_market_borrowing"
+  ],
+  "ai_assisted": true
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "last_successful_collection": "2026-12-23T16:20:00+05:30",
+  "last_collection_mode": "manual_research",
+  "last_collection_note": "Initial dataset assembled by hand from official releases and established media on 23 Dec 2026 while building ECONOMIQ. Automated runs begin once the GitHub workflow is enabled.",
+  "last_run": {
+    "started": "2026-12-23T15:45:00+05:30",
+    "finished": "2026-12-23T16:20:00+05:30",
+    "trigger": "initial build",
+    "status": "success"
+  },
+  "failed_source_count": 0,
+  "new_articles": 21,
+  "updated_indicators": 56,
+  "warnings": [
+    "Automated collection has not run yet. News feeds will be checked on the first scheduled run after you push the project to GitHub."
+  ]
+}

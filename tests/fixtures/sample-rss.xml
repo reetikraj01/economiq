@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Sample economy feed</title>
+<item><title>RBI keeps repo rate unchanged at 6%, flags food inflation risks</title><link>https://example-news.in/economy/rbi-repo-6?utm_source=rss</link><pubDate>Wed, 23 Dec 2026 04:30:00 GMT</pubDate><description><![CDATA[<p>The Reserve Bank of India held the repo rate at 6% as food inflation stayed near 9%.</p>]]></description></item>
+<item><title>RBI keeps repo rate unchanged at 6 per cent, flags food inflation risks</title><link>https://www.example-news.in/economy/rbi-repo-6/</link><pubDate>Wed, 23 Dec 2026 05:00:00 GMT</pubDate><description>Same story, different URL form.</description></item>
+<item><title>You won't believe these 5 multibagger stocks to buy now!!</title><link>https://example-news.in/markets/clickbait</link><pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate><description>Clickbait</description></item>
+<item><title>Story without any publication date about milk procurement prices</title><link>https://example-news.in/agri/nodate</link><description>No date</description></item>
+<item><title>Amul raises milk procurement price for dairy farmers in Gujarat cooperatives</title><link>https://example-news.in/agri/amul-procurement</link><pubDate>Tue, 22 Dec 2026 10:00:00 GMT</pubDate><description>Dairy cooperative passes on higher consumer prices to farmers.</description></item>
+</channel></rss>

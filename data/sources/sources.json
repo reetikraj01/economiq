@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "hierarchy": [
+    {
+      "tier": 1,
+      "label": "Official sources",
+      "examples": "RBI, MoSPI, Ministry of Finance, PIB, Ministry of Agriculture, NSE/BSE, company IR pages"
+    },
+    {
+      "tier": 2,
+      "label": "Credible research",
+      "examples": "CRISIL, ICRA, CareEdge, CMIE, NielsenIQ, S&P Global PMI, industry associations"
+    },
+    {
+      "tier": 3,
+      "label": "Established business media",
+      "examples": "Reuters, Bloomberg, Mint, Business Standard, Economic Times, Financial Express, Hindu BusinessLine"
+    }
+  ],
+  "sources": [
+    {
+      "id": "rbi-press",
+      "name": "RBI – Press releases (RSS)",
+      "tier": 1,
+      "type": "rss",
+      "homepage": "https://www.rbi.org.in/",
+      "feed_url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "enabled": true,
+      "used_for": [
+        "news",
+        "monetary policy"
+      ],
+      "access_notes": "Public RSS feed. Headlines, dates and links only.",
+      "url_verified": true,
+      "verified_on": "2026-12-25",
+      "verification_note": "Valid RSS 2.0 when checked: 10 items, newest 24 Dec 2026"
+    },
+    {
+      "id": "rbi-notifications",
+      "name": "RBI – Notifications (RSS)",
+      "tier": 1,
+      "type": "rss",
+      "homepage": "https://www.rbi.org.in/",
+      "feed_url": "https://www.rbi.org.in/notifications_rss.xml",
+      "enabled": true,
+      "used_for": [
+        "news",
+        "regulation"
+      ],
+      "access_notes": "Public RSS feed.",
+      "url_verified": true,
+      "verified_on": "2026-12-25",
+      "verification_note": "Valid RSS 2.0 when checked: newest 24 Dec 2026"
+    },
+    {
+      "id": "pib-all",
+      "name": "PIB – All releases, English (RSS)",
+      "tier": 1,
+      "type": "rss",
+      "homepage": "https://pib.gov.in/",
+      "feed_url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "enabled": true,
+      "used_for": [
+        "news",
+        "government policy",
+        "official data releases"
+      ],
+      "access_notes": "Public RSS feed. Releases are filtered by keyword relevance.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "bs-economy",
+      "name": "Business Standard – Economy (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.business-standard.com/",
+      "feed_url": "https://www.business-standard.com/rss/economy-102.rss",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "Publisher RSS for headline syndication; only headline, short description and link are stored.",
+      "url_verified": true,
+      "verified_on": "2026-12-25",
+      "verification_note": "Valid RSS 2.0 when checked: 35 items, newest 20 Dec 2026"
+    },
+    {
+      "id": "bs-companies",
+      "name": "Business Standard – Companies (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.business-standard.com/",
+      "feed_url": "https://www.business-standard.com/rss/companies-101.rss",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": true,
+      "verified_on": "2026-12-25",
+      "verification_note": "Valid RSS 2.0 when checked: 35 items, newest 20 Dec 2026"
+    },
+    {
+      "id": "mint-economy",
+      "name": "Mint – Economy (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.livemint.com/",
+      "feed_url": "https://www.livemint.com/rss/economy",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "mint-companies",
+      "name": "Mint – Companies (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.livemint.com/",
+      "feed_url": "https://www.livemint.com/rss/companies",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "hbl-economy",
+      "name": "Hindu BusinessLine – Economy (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.thehindubusinessline.com/",
+      "feed_url": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "hbl-agri",
+      "name": "Hindu BusinessLine – Agri-business (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.thehindubusinessline.com/",
+      "feed_url": "https://www.thehindubusinessline.com/economy/agri-business/feeder/default.rss",
+      "enabled": true,
+      "used_for": [
+        "news",
+        "agriculture"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "et-economy",
+      "name": "Economic Times – Economy (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://economictimes.indiatimes.com/",
+      "feed_url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "et-industry",
+      "name": "Economic Times – Industry (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://economictimes.indiatimes.com/",
+      "feed_url": "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "fe-economy",
+      "name": "Financial Express – Economy (RSS)",
+      "tier": 3,
+      "type": "rss",
+      "homepage": "https://www.financialexpress.com/",
+      "feed_url": "https://www.financialexpress.com/economy/feed/",
+      "enabled": true,
+      "used_for": [
+        "news"
+      ],
+      "access_notes": "As above.",
+      "url_verified": false,
+      "verification_note": "Could not be checked from the build environment (site refuses automated checks there). The first GitHub run will show whether it works on the Sources page; a failing feed never stops the run."
+    },
+    {
+      "id": "mospi",
+      "name": "MoSPI / NSO (CPI, IIP, GDP, PLFS)",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://www.mospi.gov.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "CPI",
+        "IIP",
+        "GDP",
+        "PLFS"
+      ],
+      "access_notes": "Values entered through data/inbox/observations.csv from the official press release. MoSPI's eSankhyiki API can be added later.",
+      "url_verified": true
+    },
+    {
+      "id": "eaindustry",
+      "name": "Office of the Economic Adviser (WPI)",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://eaindustry.nic.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "WPI"
+      ],
+      "access_notes": "Manual entry from the monthly WPI release.",
+      "url_verified": false
+    },
+    {
+      "id": "cga",
+      "name": "Controller General of Accounts (fiscal)",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://cga.nic.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "Fiscal deficit",
+        "receipts",
+        "expenditure"
+      ],
+      "access_notes": "Manual entry from 'Accounts at a Glance', released on the last working day of each month.",
+      "url_verified": true
+    },
+    {
+      "id": "commerce",
+      "name": "Department of Commerce (trade)",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://commerce.gov.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "Exports",
+        "imports"
+      ],
+      "access_notes": "Manual entry from the monthly quick estimates (~15th).",
+      "url_verified": false
+    },
+    {
+      "id": "desagri",
+      "name": "DES, Ministry of Agriculture (crop estimates)",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://desagri.gov.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "Advance estimates"
+      ],
+      "access_notes": "Manual entry.",
+      "url_verified": true
+    },
+    {
+      "id": "imd",
+      "name": "India Meteorological Department",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://mausam.imd.gov.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "Monsoon"
+      ],
+      "access_notes": "Manual entry.",
+      "url_verified": false
+    },
+    {
+      "id": "nse",
+      "name": "NSE corporate announcements",
+      "tier": 1,
+      "type": "official_manual",
+      "homepage": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "feed_url": null,
+      "enabled": false,
+      "used_for": [
+        "Company results"
+      ],
+      "access_notes": "NSE blocks automated scraping; use company IR pages and enter results manually.",
+      "url_verified": true
+    },
+    {
+      "id": "spglobal-pmi",
+      "name": "S&P Global / HSBC India PMI",
+      "tier": 2,
+      "type": "research_manual",
+      "homepage": "https://www.pmi.spglobal.com/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "PMI"
+      ],
+      "access_notes": "Private survey; headline values are public in press releases.",
+      "url_verified": true
+    },
+    {
+      "id": "crisil-icra-care",
+      "name": "CRISIL / ICRA / CareEdge research",
+      "tier": 2,
+      "type": "research_manual",
+      "homepage": "https://www.icra.in/",
+      "feed_url": null,
+      "enabled": true,
+      "used_for": [
+        "Sector forecasts"
+      ],
+      "access_notes": "Only use publicly released summaries; record report title, date, horizon.",
+      "url_verified": true
+    }
+  ]
+}

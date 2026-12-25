@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "m3_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Broad money (M3): currency with the public plus bank deposits and other deposits with RBI — growth in the total money supply.",
+  "how_to_read": [
+    "M3 growing much faster than nominal GDP can signal future inflation.",
+    "It is mostly driven by bank deposits."
+  ],
+  "why_it_matters": "It is a broad check on how much money is circulating.",
+  "related": [
+    "bank_deposit_growth",
+    "bank_credit_growth"
+  ],
+  "ai_assisted": true
+}

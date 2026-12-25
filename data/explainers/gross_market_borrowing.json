@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gross_market_borrowing",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The total amount the Centre raises in a year by issuing dated government bonds.",
+  "how_to_read": [
+    "More bond supply can push yields up.",
+    "Net borrowing = gross borrowing minus repayments of maturing bonds."
+  ],
+  "why_it_matters": "It affects interest rates across the economy.",
+  "related": [
+    "gsec_10y_yield",
+    "fiscal_deficit_abs"
+  ],
+  "ai_assisted": true
+}

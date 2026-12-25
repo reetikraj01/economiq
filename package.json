@@ -1,0 +1,36 @@
+{
+  "name": "economiq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ECONOMIQ - India Economic & Corporate Intelligence Terminal (personal, read-only, public-data dashboard)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate": "node scripts/validate-data.mjs",
+    "collect": "node scripts/collect.mjs",
+    "import:observations": "node scripts/import-observations.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "5.9"
+  }
+}

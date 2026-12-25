@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "indicator_id": "pmi_manufacturing",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The HSBC India Manufacturing Purchasing Managers' Index (PMI), compiled by S&P Global, is a monthly survey of about 400 manufacturers. It asks whether output, new orders, employment, input costs, selling prices and delivery times are higher, lower or the same as the previous month. A reading above 50 means more firms report improvement than deterioration.",
+  "analogy": "A monthly opinion poll of factory managers: 50 is a tie; 55.7 means a clear majority say business got better.",
+  "how_it_works": [
+    "Each month firms answer: better, same or worse than last month?",
+    "Answers become diffusion indices; the headline PMI combines new orders, output, employment, suppliers' delivery times and stocks",
+    "It is released on the first working day of the next month — weeks before official data",
+    "Useful as an early signal of where IIP and GDP are heading"
+  ],
+  "how_to_read": [
+    "Above 50 = expansion, below 50 = contraction; the distance from 50 shows breadth, not size.",
+    "It is month-on-month: a fall from 57 to 55 still means growth, just less widespread.",
+    "The input-price and output-price sub-indices are early warnings for goods inflation.",
+    "It is a private survey with a small sample — use it for direction and official data for levels."
+  ],
+  "reading": {
+    "value": 55.7,
+    "period": "Nov 2026",
+    "headline": "55.7 in Nov 2026 — a nine-month high (54.7 in October).",
+    "text": "New orders rose at the fastest pace since February, output at a six-month high, and hiring picked up. Crucially for inflation, input costs rose at the slowest pace in 11 months and selling prices at the slowest in over six years. That seems at odds with 11.9% WPI inflation, but the two measure different things: PMI asks about change since last month; WPI compares price levels with a year ago."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Strong orders and easing cost pressure support factory margins and hiring in Q3 FY27.",
+        "type": "observed",
+        "ev": [
+          "e2",
+          "e3"
+        ]
+      },
+      {
+        "text": "Slower input-cost momentum is an early hint that goods inflation may cool in coming months — something RBI will weigh before deciding on further hikes.",
+        "type": "expected"
+      },
+      {
+        "text": "Export orders kept growing, but more slowly than in October — global demand remains a risk.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "Little direct reading: the panel is mostly organised manufacturers. Rural effects come through demand for farm inputs, tractors and FMCG, which the PMI captures only indirectly.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Factory hiring — technical, quality-assurance and other manufacturing roles — supports jobs in industrial towns and cities.",
+        "type": "observed",
+        "ev": [
+          "e5"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "HSBC India Manufacturing PMI rose to 55.7 in November 2026 from 54.7 in October (final; the flash estimate was 56.0).",
+      "source_name": "All India Radio News – HSBC India Manufacturing PMI, Nov 2026",
+      "source_url": "https://newsonair.gov.in/indias-manufacturing-activity-reaches-nine-month-high-in-november/",
+      "when": "1 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Input costs rose at the slowest pace in 11 months and selling prices at the slowest in over six years; export orders grew more slowly than in October.",
+      "source_name": "Maritime Gateway – Manufacturing PMI, Nov 2026",
+      "source_url": "https://www.maritimegateway.com/india-manufacturing-pmi-hits-nine-month-high-as-orders-rise-and-cost-pressures-ease/",
+      "when": "1 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "New orders grew at the fastest pace since February and output at a six-month high; export demand came from markets including the UAE, UK, US and South Africa.",
+      "source_name": "JM Financial – Manufacturing PMI, Nov 2026",
+      "source_url": "https://www.jmfinancialservices.in/market-news-and-insights/1752814",
+      "when": "1 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "Only about 2% of surveyed firms reported higher input costs in November; the rest reported no change.",
+      "source_name": "Siasat (PTI) – Manufacturing PMI, Nov 2026",
+      "source_url": "https://www.siasat.com/indias-manufacturing-activity-growth-hits-9-month-high-in-nov-3590937/amp/",
+      "when": "1 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "Recruitment included technical specialists, quality-assurance professionals and other manufacturing roles.",
+      "source_name": "Free Press Journal – Manufacturing PMI, Nov 2026",
+      "source_url": "https://www.freepressjournal.in/business/indias-manufacturing-pmi-climbs-to-9-month-high-of-557-robust-demand-powers-factory-momentum",
+      "when": "1 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "How a diffusion index works (simplified)",
+    "intro": "Index = % of firms reporting 'better' + half of those reporting 'same'. The real PMI combines several such questions with weights.",
+    "columns": [
+      "Example",
+      "% better",
+      "% same",
+      "% worse",
+      "Index"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "A: broad improvement",
+        "calc": {
+          "type": "diffusion",
+          "better": 30,
+          "same": 60,
+          "worse": 10,
+          "expect": [
+            60
+          ]
+        },
+        "cells": [
+          "30%",
+          "60%",
+          "10%",
+          "60.0"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "B: mild improvement",
+        "calc": {
+          "type": "diffusion",
+          "better": 15,
+          "same": 80,
+          "worse": 5,
+          "expect": [
+            55
+          ]
+        },
+        "cells": [
+          "15%",
+          "80%",
+          "5%",
+          "55.0"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "C: more firms worse off",
+        "calc": {
+          "type": "diffusion",
+          "better": 10,
+          "same": 75,
+          "worse": 15,
+          "expect": [
+            47.5
+          ]
+        },
+        "cells": [
+          "10%",
+          "75%",
+          "15%",
+          "47.5"
+        ]
+      }
+    ],
+    "takeaway": "An index of 55 does not mean output grew 5% — it means improvement was more widespread than deterioration. That is why PMI and IIP can disagree on size."
+  },
+  "gd_lines": [
+    "PMI at 55.7 says the breadth of expansion is strong; IIP tells you its size — use both.",
+    "The most useful PMI number for RBI right now is input costs: their slowest rise in 11 months suggests the energy shock is fading at the factory gate."
+  ],
+  "caveats": [
+    "The headline is seasonally adjusted; the flash estimate (56.0) was revised to 55.7 in the final release.",
+    "One news summary listed 'input cost inflation at a 12-year high' for November; this conflicts with several S&P Global-based reports of an 11-month low and is not used here."
+  ],
+  "related": [
+    "iip_growth",
+    "pmi_services",
+    "pmi_composite",
+    "wpi_manufactured_yoy"
+  ],
+  "ai_assisted": true
+}

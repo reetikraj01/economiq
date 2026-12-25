@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "indicator_id": "monsoon_rainfall_lpa",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "This shows June–September (southwest monsoon) rainfall over India as a percentage of the Long Period Average (LPA) — the 1971–2020 average of about 87 cm. IMD calls 96–104% of LPA 'normal', 90–95% 'below normal' and under 90% 'deficient'.",
+  "analogy": "It is India's annual water budget: 100% means the country received its usual monsoon rain.",
+  "how_it_works": [
+    "Monsoon rain → kharif sowing (rice, pulses, soybean, cotton) and yields",
+    "Rain also refills reservoirs and soil moisture → the rabi (winter) crop of wheat, mustard and gram",
+    "Farm output → food prices, rural incomes and rural demand",
+    "It also affects hydropower, drinking water and fodder for livestock"
+  ],
+  "how_to_read": [
+    "Distribution matters as much as the total: a normal all-India figure can hide drought in some states.",
+    "Watch reservoir levels and rabi sowing after the season — the effect carries into the next year.",
+    "El Niño years are often associated with weaker monsoons and hotter winters."
+  ],
+  "reading": {
+    "value": 87,
+    "period": "SW monsoon 2026 (Jun–Sep, actual)",
+    "headline": "87% of LPA in 2026 — a 13% deficit, classed as deficient, and among the weakest seasons since 2001.",
+    "text": "East and northeast India had their lowest monsoon rainfall since 1901. The effects are now visible: the kharif foodgrain estimate is lower, rabi sowing was 8.7% behind last year as of 11 December (wheat 11.3% behind), and RBI warns that low reservoir levels and higher temperatures linked to a strong El Niño may hurt rabi output and rural demand."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Food inflation stays high (9.04% in November) and has pushed headline CPI above 6%.",
+        "type": "observed",
+        "ev": [
+          "e6"
+        ]
+      },
+      {
+        "text": "Agriculture's growth slowed to 2.1% in Q2, and RBI expects weak rural demand to slow overall growth in the second half of FY27.",
+        "type": "observed",
+        "ev": [
+          "e5"
+        ]
+      },
+      {
+        "text": "The government may need to release more buffer stocks and spend more on food and rural support.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Lower crop output and fewer workdays reduce rural incomes; big-ticket rural purchases such as tractors are weak.",
+        "type": "observed",
+        "ev": [
+          "e7"
+        ]
+      },
+      {
+        "text": "Rabi sowing is behind — wheat on 249.3 lakh hectares against 280.9 a year earlier as of 11 December — because soil moisture and reservoirs are low.",
+        "type": "observed",
+        "ev": [
+          "e2",
+          "e3",
+          "e4"
+        ]
+      },
+      {
+        "text": "Higher prices for some crops partly offset lower volumes for farmers who still have a surplus to sell.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Urban consumers pay more for vegetables, pulses and edible oils (urban food inflation 8.75%).",
+        "type": "observed",
+        "ev": [
+          "e6"
+        ]
+      },
+      {
+        "text": "FMCG, food-processing and quick-commerce companies face higher raw-material costs.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "IMD end-of-season figures: the 2026 southwest monsoon ended with a 13% deficit, the fourth-lowest since 2001; east and northeast India recorded their lowest monsoon rainfall since 1901.",
+      "source_name": "The Wire – IMD end-of-season monsoon statistics, 2026",
+      "source_url": "https://thewire.in/environment/indias-southwest-monsoon-begins-retreat-leaving-a-13-rainfall-deficit",
+      "when": "Early Oct 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "As of 11 December 2026, rabi crops covered 53.6 million hectares against 58.69 million a year earlier (−8.66%); wheat area was down 11.25%.",
+      "source_name": "Down To Earth – rabi sowing as of 11 Dec 2026",
+      "source_url": "https://downtoearth.org.in/agriculture/rabi-sowing-falls-866-behind-last-year-wheat-and-pulses-worst-hit",
+      "when": "11 Dec 2026 data"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "UPAg data: wheat sown on 249.30 lakh hectares as of 11 December against 280.90 lakh hectares a year earlier.",
+      "source_name": "JM Financial (UPAg data) – rabi acreage, 11 Dec 2026",
+      "source_url": "https://www.jmfinancialservices.in/market-news-and-insights/1754380",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "Experts linked the slow start of rabi sowing to the deficient monsoon, which left less residual soil moisture.",
+      "source_name": "Global Agriculture – early rabi sowing and soil moisture",
+      "source_url": "https://www.global-agriculture.com/india-region/indias-winter-crop-sowing-falls-sharply-after-weak-monsoon/",
+      "when": "11 Nov 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "rbi_view",
+      "text": "RBI: low reservoir levels and higher temperatures associated with a strong El Niño may hurt rabi production and, in turn, rural demand.",
+      "source_name": "RBI – Monetary Policy Statement, Dec 2026 (full text)",
+      "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "CPI, November 2026: food inflation 9.04% (rural 9.20%, urban 8.75%).",
+      "source_name": "Business Today – retail inflation, Nov 2026",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e7",
+      "kind": "observed",
+      "text": "Tractor retail sales fell 39.7% year on year in November 2026, against a very high base.",
+      "source_name": "Autocar Professional – FADA retail data, Nov 2026",
+      "source_url": "https://autocarpro.in/news/india-tractor-sales-fall-3968-percent-construction-equipment-retail-rises-1581-percent-in-november-fada-136402",
+      "when": "7 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "What 87% of normal means in centimetres",
+    "intro": "All-India seasonal average; regional shortfalls were much larger in east India.",
+    "columns": [
+      "Measure",
+      "Rainfall"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Long Period Average (1971–2020)",
+        "cells": [
+          "87.0 cm"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "2026 actual at 87% of LPA",
+        "calc": {
+          "type": "multiply",
+          "base": 87,
+          "factors": [
+            0.87
+          ],
+          "dp": 1,
+          "expect": [
+            75.7
+          ]
+        },
+        "cells": [
+          "75.7 cm"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Shortfall over the season",
+        "calc": {
+          "type": "subtract",
+          "a": 87,
+          "b": 75.69,
+          "dp": 1,
+          "expect": [
+            11.3
+          ]
+        },
+        "cells": [
+          "11.3 cm"
+        ]
+      }
+    ],
+    "takeaway": "About 11 cm less rain than normal across the country — and the deficit carries into the winter crop through dry soils and low reservoirs."
+  },
+  "gd_lines": [
+    "A 13% monsoon deficit is not only a kharif problem — low reservoirs carry the damage into the rabi season and 2027 food prices.",
+    "Monsoon dependence is why Indian food inflation is so volatile; irrigation and drought-resilient seeds are the long-term answers.",
+    "In an El Niño year, buffer stocks and open-market sales are the first line of defence against food inflation."
+  ],
+  "caveats": [
+    "The publication date of the end-of-season statistics was not captured (early October 2026).",
+    "Rabi sowing figures are weekly progress numbers and change as sowing continues."
+  ],
+  "related": [
+    "kharif_foodgrain_1ae",
+    "cfpi_combined_yoy",
+    "gva_agriculture_growth",
+    "wheat_msp",
+    "cpi_rural_yoy"
+  ],
+  "ai_assisted": true
+}

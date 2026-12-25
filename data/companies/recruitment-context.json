@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source_name": "User-provided Corporate Recruitment Intelligence brief (audited 2023–25 cohort)",
+  "source_note": "Figures come from the user's brief in the ECONOMIQ build instructions. The underlying report file was not found in the project during the build – attach it to verify.",
+  "cohort": "2023–25",
+  "accepted_offer_distribution": [
+    {
+      "sector": "BFSI",
+      "share_pct": 41.16
+    },
+    {
+      "sector": "FMCG",
+      "share_pct": 26.53
+    },
+    {
+      "sector": "CSR & Social Business",
+      "share_pct": 16.67
+    }
+  ],
+  "caveat": "Historical figures, not a prediction. Future recruiter participation may differ.",
+  "priority_sectors": [
+    "BFSI and financial services",
+    "FMCG and consumer goods",
+    "Agribusiness and food processing",
+    "Dairy and cooperatives",
+    "Banking and rural finance",
+    "Retail, e-commerce and quick commerce",
+    "Consulting and development",
+    "Pharmaceuticals and healthcare",
+    "Manufacturing and infrastructure",
+    "Energy and technology"
+  ]
+}

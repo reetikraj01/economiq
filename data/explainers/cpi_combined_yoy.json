@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "indicator_id": "cpi_combined_yoy",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "CPI inflation is the percentage rise in the prices of a fixed basket of goods and services that households buy, compared with the same month a year earlier. MoSPI publishes it every month for rural, urban and combined India. The combined figure is India's headline inflation — the number RBI is legally mandated to target at 4%, within a 2–6% tolerance band.",
+  "analogy": "If the basket that cost ₹100 last November costs ₹106.17 this November, CPI inflation is 6.17%.",
+  "how_it_works": [
+    "Prices of 358 items are collected from rural, urban and online markets across India (new 2024 base)",
+    "Each item is weighted by its share in household spending — food and beverages carry 36.75%",
+    "The weighted index is compared with the same month a year ago → year-on-year inflation",
+    "RBI's MPC sets the repo rate to bring this number back towards 4%"
+  ],
+  "how_to_read": [
+    "Above 6% is outside RBI's tolerance band. If the average stays above 6% (or below 2%) for three consecutive quarters, RBI must formally explain the failure to the government.",
+    "Split it: food (CFPI), fuel, and 'core' (everything else). Core tells you whether inflation is broad-based.",
+    "Watch momentum (month-on-month) as well as the year-on-year rate — base effects can move the YoY number even when prices are flat.",
+    "The new series from January 2026 (base 2024=100) gives food less weight, so food shocks move the headline less than before."
+  ],
+  "reading": {
+    "value": 6.17,
+    "period": "Nov 2026",
+    "headline": "6.17% in Nov 2026 — above RBI's 6% upper limit for the second month running, and the highest in about two years.",
+    "text": "Inflation has risen month after month through 2026, from 2.74% in January. Food is the main driver (food inflation 9.04%, with onion prices about 118% and garlic about 66% higher than a year ago), but the MPC also says price pressure has spread across the basket. Rural inflation (6.74%) is clearly above urban (5.46%) — the widest gap this year."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Purchasing power falls: money buys about 6% less than a year ago, so anyone whose income rose by less than 6.17% is worse off in real terms.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "It triggered the policy response — two repo hikes (October and December 2026) taking the rate from 5.25% to 6.00%.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "Real interest rates fall: an FD at 7.2% earns only about 0.97% after inflation, which pushes savers towards gold, property or equities.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "RBI warns that inflation could weigh on private consumption, while strong investment keeps overall growth high.",
+        "type": "observed",
+        "ev": [
+          "e9"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "Rural households are hit harder: rural inflation is 6.74% and rural food inflation 9.20%, and food takes a bigger share of rural budgets.",
+        "type": "observed",
+        "ev": [
+          "e1",
+          "e2"
+        ]
+      },
+      {
+        "text": "It is not only food: in November, rural prices rose faster than urban prices in 9 of 12 broad categories, together about 87% of the rural basket.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Farmers who sell onions or garlic from a good harvest may gain, but most rural households buy more food than they sell; landless labourers lose the most.",
+        "type": "expected"
+      },
+      {
+        "text": "Unless rural wages rise faster than about 6.7%, real rural incomes fall, weakening demand for FMCG, two-wheelers and tractors — RBI already describes rural activity as weak.",
+        "type": "expected",
+        "ev": [
+          "e6"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Urban inflation is lower (5.46%) because food weighs less in city budgets, but services are heating up: restaurants and accommodation inflation is 10.73%.",
+        "type": "observed",
+        "ev": [
+          "e7"
+        ]
+      },
+      {
+        "text": "Urban households face a double squeeze — higher prices and, after the repo hikes, higher EMIs.",
+        "type": "expected"
+      },
+      {
+        "text": "Companies face pressure to raise salaries; FMCG and restaurant chains may raise prices, which can hurt volumes.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "MoSPI, November 2026 (provisional): CPI combined 6.17%, food (CFPI) 9.04%, rural 6.74%, urban 5.46%.",
+      "source_name": "MoSPI – CPI press release, Nov 2026 (base 2024=100)",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "when": "Released 14 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Rural food inflation was 9.20% against 8.75% in urban areas; rural inflation rose from 6.63% in October to 6.74%.",
+      "source_name": "Business Today – retail inflation, Nov 2026",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "rbi_view",
+      "text": "RBI hiked the repo rate to 6.00% and projected CPI inflation at 6.3% in Q3 and 6.1% in Q4 of FY27; it said over half the CPI basket was rising faster than 4%.",
+      "source_name": "RBI – Monetary Policy Statement (MPC resolution), 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "The rural–urban gap of 1.28 percentage points was the widest this year; rural inflation exceeded urban in 9 of 12 broad categories covering about 87% of the rural basket.",
+      "source_name": "ThePrint – rural–urban inflation gap, Nov 2026",
+      "source_url": "https://theprint.in/economy/inflation-rises-for-10th-straight-month-breaches-rbi-band-again-rural-urban-gap-at-its-widest/3126382/",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "Onion prices were about 117.9% and garlic about 65.8% higher than a year earlier.",
+      "source_name": "Oquilia – item-level food prices in the Nov 2026 CPI",
+      "source_url": "https://www.oquilia.com/news/retail-inflation-rises-to-6-17-percent-november-food-inflation-9-04",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "rbi_view",
+      "text": "MPC minutes: rural economic activity continues to show some weakness in Q3 FY27.",
+      "source_name": "RBI – Minutes of the MPC meeting, 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "when": "18 Dec 2026"
+    },
+    {
+      "id": "e7",
+      "kind": "observed",
+      "text": "Food and beverages inflation was 8.64%; restaurants and accommodation services 10.73%.",
+      "source_name": "The Policy Edge – CPI release summary, Nov 2026",
+      "source_url": "https://www.policyedge.in/p/retail-inflation-edges-up-to-617-in-november-2026-as-food-inflation-reaches-904",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e8",
+      "kind": "rule",
+      "text": "In the 2024-base CPI, food and beverages carry a weight of 36.75%, down from 45.86% in the 2012 series; the basket has 358 items.",
+      "source_name": "Business Today – what changed in the 2024-base CPI",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/cpi-inflation-base-revision-whats-changed-why-it-matters-515940-2026-02-12",
+      "when": "12 Feb 2026"
+    },
+    {
+      "id": "e9",
+      "kind": "rbi_view",
+      "text": "Governor's statement: strong activity should support household spending, but inflationary pressures could weigh on private consumption.",
+      "source_name": "RBI Governor's Statement, 4 Dec 2026 (copy hosted by WorldTradeScanner)",
+      "source_url": "https://worldtradescanner.com/RBI%20Governor%20Statement-04.12.2026.pdf",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e10",
+      "kind": "past_cycle",
+      "text": "After 250 bp of hikes in 2022-23, headline inflation moved back into the tolerance band during 2023-24.",
+      "source_name": "RBI Annual Report 2023-24",
+      "source_url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1403",
+      "when": "Published 2024"
+    }
+  ],
+  "worked_example": {
+    "title": "What a year of inflation does to a monthly budget",
+    "intro": "Spending amounts are illustrative, not survey averages. Each row applies the official November 2026 inflation rate to the same basket.",
+    "columns": [
+      "Household (monthly spend on the CPI basket)",
+      "Nov 2025",
+      "Nov 2026 (same basket)",
+      "Extra per month"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "All-India household spending ₹25,000 (inflation 6.17%)",
+        "calc": {
+          "type": "grow",
+          "amount": 25000,
+          "pcts": [
+            0,
+            6.17
+          ],
+          "expect": [
+            25000,
+            26543
+          ]
+        },
+        "cells": [
+          "₹25,000",
+          "₹26,543",
+          "+₹1,543"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "Rural household spending ₹15,000 (6.74%)",
+        "calc": {
+          "type": "grow",
+          "amount": 15000,
+          "pcts": [
+            0,
+            6.74
+          ],
+          "expect": [
+            15000,
+            16011
+          ]
+        },
+        "cells": [
+          "₹15,000",
+          "₹16,011",
+          "+₹1,011"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "…of which food ₹7,000 (rural food inflation 9.20%)",
+        "calc": {
+          "type": "grow",
+          "amount": 7000,
+          "pcts": [
+            0,
+            9.2
+          ],
+          "expect": [
+            7000,
+            7644
+          ]
+        },
+        "cells": [
+          "₹7,000",
+          "₹7,644",
+          "+₹644"
+        ]
+      },
+      {
+        "segment": "urban",
+        "label": "Urban household spending ₹35,000 (5.46%)",
+        "calc": {
+          "type": "grow",
+          "amount": 35000,
+          "pcts": [
+            0,
+            5.46
+          ],
+          "expect": [
+            35000,
+            36911
+          ]
+        },
+        "cells": [
+          "₹35,000",
+          "₹36,911",
+          "+₹1,911"
+        ]
+      }
+    ],
+    "takeaway": "A rural family needs about ₹1,000 more a month just to buy the same things — and a 7.2% fixed deposit now earns only about 0.97% in real terms."
+  },
+  "gd_lines": [
+    "Inflation at 6.17% is no longer just a food story — the MPC says over half the basket is above 4%, which is why it hiked instead of looking through it.",
+    "Inflation is a regressive tax: rural India, where food is a bigger share of spending, faces 6.74% against 5.46% in cities.",
+    "The 2024-base CPI gives food less weight (36.75%), so a 9% food inflation moves the headline less than it once did — yet the headline still crossed 6%.",
+    "Supply-side tools — releasing buffer stocks, trade measures, storage — work faster on onion and pulse prices than interest rates do."
+  ],
+  "caveats": [
+    "The 2024-base series began in January 2026, so long comparisons with the old 2012-base series are approximate.",
+    "November 2026 figures are provisional and may be revised next month."
+  ],
+  "related": [
+    "cpi_rural_yoy",
+    "cpi_urban_yoy",
+    "cfpi_combined_yoy",
+    "cpi_core_yoy",
+    "repo_rate",
+    "wpi_headline_yoy"
+  ],
+  "ai_assisted": true
+}

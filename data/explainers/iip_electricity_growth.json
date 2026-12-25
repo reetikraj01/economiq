@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "iip_electricity_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Growth in electricity (and gas supply) output.",
+  "how_to_read": [
+    "A strong proxy for overall activity — and for weather (heat raises demand).",
+    "Coal-heavy, so it moves coal production and imports."
+  ],
+  "why_it_matters": "Power demand is a quick, hard-to-fake signal of economic activity.",
+  "related": [
+    "iip_growth",
+    "iip_mining_growth"
+  ],
+  "ai_assisted": true
+}

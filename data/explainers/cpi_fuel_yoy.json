@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "cpi_fuel_yoy",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "CPI inflation for household fuels and light — LPG, kerosene, electricity, firewood.",
+  "how_to_read": [
+    "Administered prices (LPG, electricity tariffs) make it move in steps rather than smoothly.",
+    "Petrol and diesel for vehicles mostly sit in the transport part of CPI, not here."
+  ],
+  "why_it_matters": "Cooking-fuel costs weigh heavily on poorer households.",
+  "related": [
+    "wpi_fuel_power_yoy",
+    "cpi_combined_yoy"
+  ],
+  "ai_assisted": true
+}

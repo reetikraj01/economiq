@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "indicator_id": "crr",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The Cash Reserve Ratio (CRR) is the share of a bank's deposits (technically its net demand and time liabilities, NDTL) that it must keep as cash with RBI. Banks earn no interest on it. RBI uses CRR to add or absorb 'durable' liquidity — money that stays in the banking system for long periods.",
+  "analogy": "For every ₹100 a customer deposits, the bank must lock ₹3 in RBI's vault before it can lend the rest.",
+  "how_it_works": [
+    "RBI cuts CRR → cash that was locked at RBI returns to banks",
+    "Banks have more lendable funds, and less idle money earning nothing lowers their cost of funds",
+    "Durable liquidity rises and overnight rates soften",
+    "A CRR hike does the reverse — a strong, blunt way to drain liquidity"
+  ],
+  "how_to_read": [
+    "Each 1 percentage point change in CRR moves roughly 1% of all bank deposits into or out of the lendable pool.",
+    "CRR is a liquidity tool; the repo rate is a price tool. RBI can use them separately — e.g., cut CRR while holding repo.",
+    "Changes are often phased in tranches to avoid sudden swings in liquidity."
+  ],
+  "reading": {
+    "value": 3,
+    "period": "As of Feb 2026 policy",
+    "headline": "3% of NDTL — the level reached after RBI's 2025 cut, last verified in February 2026.",
+    "text": "RBI cut CRR from 4% to 3% in four tranches between September and November 2025, releasing about ₹2.5 lakh crore of liquidity. No CRR change was reported in the October or December 2026 decisions found while building this dashboard, but the value has not been re-confirmed against the December 2026 statement — treat it as 'last verified', not live. To ease December's liquidity shortage, RBI has used VRR repo auctions rather than a CRR change."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "At 3% instead of 4%, roughly ₹2.5 lakh crore less sits idle at RBI, giving banks more lendable funds and a slightly lower cost of funds.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "A CRR change is one of RBI's levers for liquidity shortages; in December 2026 it chose temporary VRR injections instead, keeping CRR as a durable tool.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "Because CRR earns nothing, it works like a tax on deposits; a lower CRR improves bank margins a little.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Regional rural banks and cooperative banks also maintain CRR; lower CRR frees funds for priority-sector and farm lending, though actual lending depends on demand and risk.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "More lendable funds help banks meet strong retail and corporate loan demand without raising deposit rates as much.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "rule",
+      "text": "June 2025: RBI announced a 100 bp CRR cut to 3% of NDTL in four tranches of 25 bp (fortnights from 6 Sep, 4 Oct, 1 Nov and 29 Nov 2025), estimated to inject about ₹2.5 lakh crore.",
+      "source_name": "RBI – Monetary Policy Report / statement, June 2025",
+      "source_url": "https://website.rbi.org.in/documents/d/rbi/mcirjune2025",
+      "when": "Announced 6 Jun 2025"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "RBI's CRR circular confirming the phased reduction to 3%.",
+      "source_name": "RBI circular – Maintenance of CRR (6 Jun 2025)",
+      "source_url": "https://website.rbi.org.in/documents/d/rbi/circular-on-maintenance-of-cash-reserve-ratio-crr-",
+      "when": "6 Jun 2025"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Reuters: in December 2026 RBI injected over ₹4 trillion through 14-day VRR auctions to meet a liquidity deficit of about ₹2.85 trillion.",
+      "source_name": "The Edge Malaysia (Reuters) – India's banking liquidity deficit",
+      "source_url": "https://theedgemalaysia.com/node/830165",
+      "when": "17 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "February 2026 policy coverage records CRR at 3% after the cut timeline was completed (the last verification in this dashboard).",
+      "source_name": "Finimize (Reuters) – RBI policy, Feb 2026",
+      "source_url": "https://finimize.com/content/rbi-kept-rates-steady-as-its-crr-timeline-hit-3",
+      "when": "Feb 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "How much of a deposit gets locked as CRR",
+    "intro": "CRR applies to net demand and time liabilities; deposits are used here as a simple stand-in.",
+    "columns": [
+      "Deposit base",
+      "At CRR 4%",
+      "At CRR 3%",
+      "Freed for lending"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "A customer deposit of ₹1 lakh",
+        "calc": {
+          "type": "multiply",
+          "base": 100000,
+          "factors": [
+            0.04,
+            0.03
+          ],
+          "expect": [
+            4000,
+            3000
+          ]
+        },
+        "cells": [
+          "₹4,000",
+          "₹3,000",
+          "₹1,000"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "A bank with ₹1,000 crore of deposits",
+        "calc": {
+          "type": "multiply",
+          "base": 1000,
+          "factors": [
+            0.04,
+            0.03
+          ],
+          "expect": [
+            40,
+            30
+          ]
+        },
+        "cells": [
+          "₹40 crore",
+          "₹30 crore",
+          "₹10 crore"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "All banks: aggregate deposits ≈ ₹280 lakh crore (Nov 2026)",
+        "calc": {
+          "type": "multiply",
+          "base": 280.47,
+          "factors": [
+            0.04,
+            0.03
+          ],
+          "dp": 2,
+          "expect": [
+            11.22,
+            8.41
+          ]
+        },
+        "cells": [
+          "₹11.22 lakh crore",
+          "₹8.41 lakh crore",
+          "₹2.81 lakh crore"
+        ],
+        "note": "Rough: CRR applies to NDTL, not exactly to deposits. RBI estimated the 2025 cut released about ₹2.5 lakh crore."
+      }
+    ],
+    "takeaway": "One percentage point of CRR on the whole banking system is worth a few lakh crore rupees — that is why CRR is RBI's heavy liquidity tool."
+  },
+  "gd_lines": [
+    "CRR is RBI's sledgehammer for liquidity; the repo rate is its scalpel for price.",
+    "The 2025 CRR cut showed RBI can ease liquidity without cutting rates — liquidity and price signals can move separately.",
+    "Every rupee held as CRR earns nothing, which is why a CRR cut helps bank margins and lending capacity."
+  ],
+  "caveats": [
+    "Value last verified in February 2026 — check the latest RBI policy before quoting it.",
+    "NDTL is not the same as deposits; the system-wide figure is a rough illustration."
+  ],
+  "related": [
+    "repo_rate",
+    "sdf_rate",
+    "slr",
+    "bank_credit_growth",
+    "bank_deposit_growth"
+  ],
+  "ai_assisted": true
+}

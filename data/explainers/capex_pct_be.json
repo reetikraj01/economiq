@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "capex_pct_be",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The share of budgeted capital expenditure — roads, railways, defence capital, capital transfers to states — already spent.",
+  "how_to_read": [
+    "Capex is the growth-friendly part of spending; on-pace capex supports construction and core industries.",
+    "Capex often gets cut late in the year if revenues disappoint."
+  ],
+  "why_it_matters": "Government capex has been a key driver of India's investment cycle.",
+  "related": [
+    "gfcf_real_growth",
+    "gva_construction_growth",
+    "fiscal_deficit_pct_be"
+  ],
+  "ai_assisted": true
+}

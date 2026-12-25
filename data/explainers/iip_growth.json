@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "indicator_id": "iip_growth",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The Index of Industrial Production (IIP) measures the volume of output from mining, manufacturing and electricity each month, compared with the same month a year earlier. NSO publishes it about four weeks after the month ends. A 'use-based' split shows primary goods, capital goods, intermediate goods, infrastructure/construction goods, and consumer durables and non-durables.",
+  "analogy": "It is a monthly head-count of how much India's factories, mines and power plants produced.",
+  "how_it_works": [
+    "Orders and demand → production volumes",
+    "Use-based categories show who is buying: capital goods = investment; consumer durables = aspirational, often urban demand; non-durables = mass consumption (FMCG)",
+    "Output growth → hiring, capacity use and, later, new investment"
+  ],
+  "how_to_read": [
+    "Always check the base: a jump after a weak month a year ago overstates momentum.",
+    "Festival timing shifts output between September, October and November — compare two- or three-month averages.",
+    "Capital goods growth is a good investment signal; consumer non-durables a good mass-demand signal."
+  ],
+  "reading": {
+    "value": 13.2,
+    "period": "Oct 2026",
+    "headline": "13.2% in Oct 2026 — very strong, but flattered by a weak base.",
+    "text": "In October 2025 industrial output had contracted (−0.9% after revision), so the comparison is easy. The breadth is still real: all 23 manufacturing groups grew, capital goods rose 22.5%, consumer durables 21.4% and consumer non-durables 11.4%. For April–October FY27, IIP grew 7.6% against 3.7% a year earlier — a better gauge of the underlying pace."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Capital goods output up 22.5% signals strong investment, consistent with GFCF growth of 10.4% in Q2.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      },
+      {
+        "text": "High output plus easing cost pressure in the November PMI supports company earnings in Q3 FY27.",
+        "type": "expected"
+      },
+      {
+        "text": "Electricity output rose 21%, reflecting strong industrial power demand.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "Consumer non-durables (FMCG-type goods) grew 11.4% in October but only 1.4% in September — the jump looks like festive stocking rather than a sustained rural recovery.",
+        "type": "observed",
+        "ev": [
+          "e2",
+          "e4"
+        ]
+      },
+      {
+        "text": "Mining output fell 0.6%, which matters for mining-dependent districts.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Consumer durables output rose 21.4% — appliances, electronics and vehicles for strong (largely urban) festive demand.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      },
+      {
+        "text": "Factory hiring supports jobs in industrial towns; the November PMI also reported faster hiring.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "NSO quick estimate: IIP +13.2% in October 2026 (index 126.3 vs 111.6); manufacturing +14.3%, electricity +21.0%, mining −0.6%. April–October FY27: +7.6% vs +3.7%.",
+      "source_name": "Business Today – NSO IIP quick estimates, Oct 2026",
+      "source_url": "https://www.businesstoday.in/india/story/indias-factory-output-grows-13-2-in-october-2026-as-manufacturing-rises-14-3-yoy-570344-2026-11-30",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Use-based: capital goods +22.5%, consumer durables +21.4%, intermediate goods +15.4%; all 23 manufacturing industry groups grew.",
+      "source_name": "The Policy Edge – IIP, Oct 2026",
+      "source_url": "https://www.policyedge.in/p/indias-industrial-output-grows-132-in-october-2026-as-all-manufacturing-groups-expand",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "research",
+      "text": "India Ratings attributed the jump to festive demand and a favourable base (October 2025 had contracted 0.9%).",
+      "source_name": "Deccan Herald – IIP, Oct 2026 (India Ratings comment)",
+      "source_url": "https://www.deccanherald.com/business/industrial-production-rises-132-per-cent-in-october-government-data-4236445",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "September 2026: consumer non-durables grew only 1.4%; intermediate goods 12.2%, capital goods 10.4%.",
+      "source_name": "The Policy Edge – IIP, Sep 2026",
+      "source_url": "https://www.policyedge.in/p/industrial-production-growth-eases-to-67-in-september-despite-strong-manufacturing-and-electricity-output",
+      "when": "Oct 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "past_cycle",
+      "text": "October 2025 output was weak because of an early festive season and heavy unseasonal rain (first reported as +0.4%, later revised).",
+      "source_name": "ICRA – IIP, Oct 2025",
+      "source_url": "https://www.icra.in/Rating/DownloadResearchSpecialCommentReport?id=6656",
+      "when": "Dec 2025"
+    }
+  ],
+  "worked_example": {
+    "title": "The base effect, in numbers",
+    "intro": "Growth = (this October's index ÷ last October's index − 1). The second row asks what growth would look like if last October had been a normal month.",
+    "columns": [
+      "Comparison",
+      "Base index",
+      "Oct 2026 index",
+      "Growth"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Oct 2026 vs actual Oct 2025",
+        "calc": {
+          "type": "pct_change",
+          "from": 111.6,
+          "to": 126.3,
+          "expect": [
+            13.17
+          ]
+        },
+        "cells": [
+          "111.6",
+          "126.3",
+          "+13.17%"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Oct 2026 vs a 'normal' Oct 2025 (illustration: 5% higher base)",
+        "calc": {
+          "type": "pct_change",
+          "from": 117.18,
+          "to": 126.3,
+          "expect": [
+            7.78
+          ]
+        },
+        "cells": [
+          "117.18",
+          "126.3",
+          "+7.78%"
+        ]
+      }
+    ],
+    "takeaway": "Same October 2026 output, very different headline: roughly 5.4 of the 13.2 percentage points come from the weak base in this illustration."
+  },
+  "gd_lines": [
+    "A 13% IIP print is a base-effect headline; the April–October average of 7.6% is the honest number.",
+    "Capital goods growing over 20% is the clearest sign the private investment cycle is turning.",
+    "Watch consumer non-durables — they tell you whether mass, largely rural, consumption is truly recovering."
+  ],
+  "caveats": [
+    "October 2026 is a quick estimate and will be revised.",
+    "IIP covers goods-producing sectors only; services, over half of GDP, are not included."
+  ],
+  "related": [
+    "iip_manufacturing_growth",
+    "pmi_manufacturing",
+    "gdp_real_growth",
+    "gfcf_real_growth"
+  ],
+  "ai_assisted": true
+}

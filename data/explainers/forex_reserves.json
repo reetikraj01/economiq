@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "indicator_id": "forex_reserves",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "India's foreign exchange reserves are the foreign assets held by RBI: foreign currency assets (mostly US-dollar bonds and deposits), gold, Special Drawing Rights (SDRs) and the reserve position with the IMF. They are the country's financial shock absorber; RBI publishes them weekly.",
+  "analogy": "They are the nation's emergency savings in foreign money — used to pay for imports and to calm the rupee in a storm.",
+  "how_it_works": [
+    "Dollar inflows (exports, FDI, portfolio investment, remittances) → RBI buys dollars → reserves rise",
+    "Outflows or pressure on the rupee → RBI sells dollars → reserves fall",
+    "Valuation: gold prices and currency movements change reserves even without RBI buying or selling",
+    "Reserves give confidence to investors and rating agencies and cover imports and short-term external debt"
+  ],
+  "how_to_read": [
+    "Import cover — months of imports the reserves could pay for — is the standard yardstick; around 6–8 months or more is usually considered comfortable for India.",
+    "Separate valuation from intervention: a fall in gold prices lowers reserves without any rupee defence.",
+    "Check RBI's forward book: net forward dollar sales are future obligations that reduce usable reserves."
+  ],
+  "reading": {
+    "value": 702.042,
+    "period": "Week ended 11 Dec 2026",
+    "headline": "$702.0 billion (week to 11 Dec 2026) — down from a record $785.7 billion in early September.",
+    "text": "Reserves fell by over $80 billion in three months as RBI sold dollars to slow the rupee's slide and as gold prices fell from their January peak (gold holdings dropped from about $137.7 billion to $95.4 billion). Governor Malhotra says reserves remain adequate: import cover is about 6.9 months even after adjusting for forward positions — close to the roughly 6.5 months of the 2013 taper tantrum, which is why markets watch this number."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Large reserves let RBI smooth the rupee's fall and reassure investors — part of why the rupee recovered from near ₹97.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      },
+      {
+        "text": "Selling dollars drains rupees from banks, which contributed to December's liquidity shortage.",
+        "type": "expected"
+      },
+      {
+        "text": "Reserve adequacy affects India's sovereign rating outlook and the cost of borrowing abroad for Indian companies.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Indirect: reserves help keep the rupee — and so the rupee cost of imported fertiliser, edible oil and fuel — from swinging wildly.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Supports stability in financial markets; a disorderly rupee fall would hit equity valuations, imported goods prices and the cost of studying abroad.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "RBI weekly data for the week to 11 Dec 2026: reserves $702.042 billion; foreign currency assets $583.709 billion; gold $95.38 billion, down from a peak of $137.68 billion on 31 Jan 2026. The week ended a four-week decline.",
+      "source_name": "DD India – RBI weekly statistical supplement, week to 11 Dec 2026",
+      "source_url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/",
+      "when": "18 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "rbi_view",
+      "text": "Governor Malhotra said reserves were adequate after they fell below $700 billion (week to 27 November) for the first time since July, from about $786 billion in early September; import cover was about 6.9 months after adjusting for forward positions, against roughly 6.5 months during the 2013 taper tantrum.",
+      "source_name": "Business Standard – Governor Malhotra on reserves",
+      "source_url": "https://www.business-standard.com/s/2gBUijD",
+      "when": "Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "RBI's half-yearly report on forex reserves management (April–September 2026) with month-end reserves: $691.1 billion at end-March 2026, $668.6 billion at end-June.",
+      "source_name": "RBI – Half-yearly report on forex reserves, Apr–Sep 2026",
+      "source_url": "https://rbi.org.in/scripts/PublicationsView.aspx?id=24125",
+      "when": "25 Nov 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "rbi_view",
+      "text": "In June 2026 the Governor put reserves at $682.3 billion, enough for about 11 months of imports — a different method and a lower import bill than in late 2026.",
+      "source_name": "TaxTMI (PTI) – Governor on reserves, 5 Jun 2026",
+      "source_url": "https://www.taxtmi.com/news?id=73188",
+      "when": "5 Jun 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "A rough import-cover check",
+    "intro": "Reserves divided by one month of imports. As a yardstick we use November 2026 imports of goods and services ($113.0 billion).",
+    "columns": [
+      "Reserves",
+      "Value (US$ bn)",
+      "Monthly imports used (US$ bn)",
+      "Months of cover"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Record high (week to 4 Sep 2026)",
+        "calc": {
+          "type": "divide",
+          "numerators": [
+            785.706
+          ],
+          "denominator": 113.02,
+          "dp": 2,
+          "expect": [
+            6.95
+          ]
+        },
+        "cells": [
+          "785.7",
+          "113.0",
+          "6.95 months"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Latest (week to 11 Dec 2026)",
+        "calc": {
+          "type": "divide",
+          "numerators": [
+            702.042
+          ],
+          "denominator": 113.02,
+          "dp": 2,
+          "expect": [
+            6.21
+          ]
+        },
+        "cells": [
+          "702.0",
+          "113.0",
+          "6.21 months"
+        ]
+      }
+    ],
+    "takeaway": "This rough measure (about 6.2 months) is lower than RBI's 6.9 months because the methods differ — RBI uses merchandise imports and adjusts for forward positions. Both point the same way: the cushion has thinned."
+  },
+  "gd_lines": [
+    "$700 billion of reserves bought India time during the oil shock, but import cover near seven months is not unlimited.",
+    "Reserves are for smoothing, not for fixing the rupee at a level — 2026 is a textbook example.",
+    "Part of the fall is gold's price drop, not intervention: always separate valuation from defence."
+  ],
+  "caveats": [
+    "Weekly reserves include valuation changes; separating intervention needs RBI's monthly data.",
+    "Our import-cover calculation is an illustration and differs from RBI's method."
+  ],
+  "related": [
+    "inr_usd",
+    "merch_trade_deficit",
+    "imports_goods_services",
+    "current_account_balance",
+    "fdi_inflows"
+  ],
+  "ai_assisted": true
+}

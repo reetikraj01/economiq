@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gva_construction_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Real value added by construction — housing, roads, railways and other buildings and infrastructure.",
+  "how_to_read": [
+    "Construction is labour-intensive: a good proxy for low-skilled and migrant employment.",
+    "It follows government capex and the real-estate cycle; check cement and steel output too."
+  ],
+  "why_it_matters": "It is a major employer of workers who move from villages to cities.",
+  "related": [
+    "capex_pct_be",
+    "gfcf_real_growth",
+    "gdp_real_growth"
+  ],
+  "ai_assisted": true
+}

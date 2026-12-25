@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "title": "Minimum Support Prices – Rabi Marketing Season 2027-28",
+  "unit": "₹ per quintal",
+  "source_name": "PIB Backgrounder – MSP for Rabi Marketing Season 2027-28",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868",
+  "publication_date": "2026-10-29",
+  "approved_on": "2026-09-30",
+  "collection_timestamp": "2026-12-23T16:20:00+05:30",
+  "notes": "Estimated payout ₹90,962 crore for 324 LMT. Cost = CACP A2+FL all-India weighted average.",
+  "rows": [
+    {
+      "crop": "Wheat",
+      "msp": 2610,
+      "cost": 1264,
+      "margin_pct": 106,
+      "msp_prev": 2585,
+      "increase": 25
+    },
+    {
+      "crop": "Barley",
+      "msp": 2286,
+      "cost": 1447,
+      "margin_pct": 58,
+      "msp_prev": 2150,
+      "increase": 136
+    },
+    {
+      "crop": "Gram",
+      "msp": 5958,
+      "cost": 3751,
+      "margin_pct": 59,
+      "msp_prev": 5875,
+      "increase": 83
+    },
+    {
+      "crop": "Lentil (masur)",
+      "msp": 7390,
+      "cost": 3854,
+      "margin_pct": 92,
+      "msp_prev": 7000,
+      "increase": 390
+    },
+    {
+      "crop": "Rapeseed & mustard",
+      "msp": 6613,
+      "cost": 3367,
+      "margin_pct": 96,
+      "msp_prev": 6200,
+      "increase": 413
+    },
+    {
+      "crop": "Safflower",
+      "msp": 7215,
+      "cost": 4810,
+      "margin_pct": 50,
+      "msp_prev": 6540,
+      "increase": 675
+    }
+  ]
+}

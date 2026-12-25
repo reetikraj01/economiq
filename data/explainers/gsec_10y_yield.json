@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gsec_10y_yield",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The yield on the benchmark 10-year Government of India bond — the anchor for long-term borrowing costs.",
+  "how_to_read": [
+    "It rises with inflation expectations, policy rates, government borrowing and global yields.",
+    "Higher yields mean lower bond prices — banks holding bonds book losses."
+  ],
+  "why_it_matters": "Home-loan, corporate-bond and infrastructure financing costs all take their cue from it.",
+  "related": [
+    "repo_rate",
+    "gross_market_borrowing",
+    "fiscal_deficit_pct_be"
+  ],
+  "ai_assisted": true
+}

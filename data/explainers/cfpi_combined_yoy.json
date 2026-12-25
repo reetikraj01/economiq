@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "indicator_id": "cfpi_combined_yoy",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The Consumer Food Price Index (CFPI) measures year-on-year inflation in the food items within the CPI basket — cereals, pulses, vegetables, fruit, milk, edible oils, spices and so on. It is the most volatile part of Indian inflation because it depends on weather, harvests, storage and trade.",
+  "analogy": "It is the inflation of the kitchen: what a family pays for the same plate of food compared with a year ago.",
+  "how_it_works": [
+    "Rainfall and temperature → crop output",
+    "Output against demand, government stocks and trade policy → mandi (wholesale) prices",
+    "Mandi prices plus transport and storage costs → retail food prices",
+    "Food is about 37% of the combined CPI basket (more in rural areas), so food prices drive headline inflation and people's inflation expectations"
+  ],
+  "how_to_read": [
+    "Look inside: a few perishables (onion, tomato, garlic) usually reverse after a new harvest; cereals and pulses are stickier.",
+    "Compare with WPI food (8.55% in Nov 2026): wholesale prices lead retail by a few weeks.",
+    "Mind the season: vegetable prices normally ease in winter, so high food inflation in November–December is a warning sign."
+  ],
+  "reading": {
+    "value": 9.04,
+    "period": "Nov 2026",
+    "headline": "9.04% in Nov 2026, up from 8.94% in October.",
+    "text": "The weak 2026 monsoon (87% of normal) hurt kharif output: the first advance estimate puts kharif foodgrain at 167.1 million tonnes against 173.3 a year earlier, with soybean down sharply. Perishables are the sharpest pressure — onions up about 118% and garlic about 66% — while rice and wheat prices are also firm. Government grain stocks, however, are at record levels, which gives it room to sell wheat and rice in the open market."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Pushes headline CPI above 6% and keeps inflation expectations high — the main reason RBI hiked.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "Raises the cost of government intervention: open-market grain sales and import measures cost money, and subsidies are already a flagged risk to the fiscal deficit.",
+        "type": "expected"
+      },
+      {
+        "text": "FMCG, food-processing and restaurant margins get squeezed by costlier inputs — edible oil, wheat, milk, sugar.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Most rural households are net buyers of food; landless labourers and marginal farmers lose purchasing power — rural food inflation is 9.20%.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "Farmers who still have produce to sell from a good harvest gain from high prices, but many sold early or lost output to the weak monsoon.",
+        "type": "expected"
+      },
+      {
+        "text": "Slower rabi sowing (wheat area about 11% lower as of 11 December) raises the risk that food prices stay high into 2027.",
+        "type": "observed",
+        "ev": [
+          "e6"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Urban food inflation is 8.75% — lower than rural, and food is a smaller share of urban budgets, so the hit to total spending is smaller.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "Restaurant, cloud-kitchen and quick-commerce grocery prices rise as input costs pass through.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "MoSPI, November 2026: CFPI (food) inflation 9.04%, headline CPI 6.17% (provisional).",
+      "source_name": "MoSPI – CPI press release, Nov 2026 (base 2024=100)",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "when": "Released 14 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Onion prices were about 117.9% and garlic about 65.8% higher than a year earlier.",
+      "source_name": "Oquilia – item-level food prices in the Nov 2026 CPI",
+      "source_url": "https://www.oquilia.com/news/retail-inflation-rises-to-6-17-percent-november-food-inflation-9-04",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Rural food inflation 9.20% against urban 8.75% in November 2026.",
+      "source_name": "Business Today – retail inflation, Nov 2026",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "First Advance Estimates 2026-27: kharif foodgrain 167.14 million tonnes (above the five-year average but well below the kharif target).",
+      "source_name": "PIB – First Advance Estimates 2026-27 (kharif)",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093",
+      "when": "26 Nov 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "Rice stocks with the government (including unmilled paddy) reached a record 66.28 million tonnes at the start of December, and wheat 42.36 million tonnes — far above the 1 January norms of 7.61 and 13.8 million tonnes.",
+      "source_name": "Business Recorder (Reuters) – India's grain stocks, 16 Dec 2026",
+      "source_url": "https://www.brecorder.com/news/40453923",
+      "when": "16 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "Rabi sowing as of 11 December was 8.66% behind last year; wheat area was down 11.25%.",
+      "source_name": "Down To Earth – rabi sowing as of 11 Dec 2026",
+      "source_url": "https://downtoearth.org.in/agriculture/rabi-sowing-falls-866-behind-last-year-wheat-and-pulses-worst-hit",
+      "when": "11 Dec 2026 data"
+    },
+    {
+      "id": "e7",
+      "kind": "observed",
+      "text": "The 2026 southwest monsoon ended with a 13% deficit (87% of the long period average).",
+      "source_name": "The Wire – IMD end-of-season monsoon statistics, 2026",
+      "source_url": "https://thewire.in/environment/indias-southwest-monsoon-begins-retreat-leaving-a-13-rainfall-deficit",
+      "when": "Early Oct 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "A family's monthly food bill, a year apart",
+    "intro": "Illustrative amounts; percentage rises are the official/national figures for November 2026.",
+    "columns": [
+      "Food spending",
+      "Nov 2025",
+      "Nov 2026",
+      "Extra per month"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Whole food basket ₹8,000 a month (9.04%)",
+        "calc": {
+          "type": "grow",
+          "amount": 8000,
+          "pcts": [
+            0,
+            9.04
+          ],
+          "expect": [
+            8000,
+            8723
+          ]
+        },
+        "cells": [
+          "₹8,000",
+          "₹8,723",
+          "+₹723"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Onions ₹200 a month (+117.87%)",
+        "calc": {
+          "type": "grow",
+          "amount": 200,
+          "pcts": [
+            0,
+            117.87
+          ],
+          "expect": [
+            200,
+            436
+          ]
+        },
+        "cells": [
+          "₹200",
+          "₹436",
+          "+₹236"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Garlic ₹100 a month (+65.84%)",
+        "calc": {
+          "type": "grow",
+          "amount": 100,
+          "pcts": [
+            0,
+            65.84
+          ],
+          "expect": [
+            100,
+            166
+          ]
+        },
+        "cells": [
+          "₹100",
+          "₹166",
+          "+₹66"
+        ]
+      }
+    ],
+    "takeaway": "Small items can carry huge percentage rises: onions alone add ₹236 a month here, while the whole food basket adds ₹723."
+  },
+  "gd_lines": [
+    "India's food inflation is a supply problem — monsoon, storage, logistics. Rate hikes cannot fix it, but they can stop it spreading to other prices.",
+    "Record rice and wheat stocks alongside 9% food inflation show the stress is in vegetables, pulses and oils, not in grain supply.",
+    "For agribusiness, the opportunity is in cold chains, dehydration and storage, which reduce the boom–bust price cycles that hurt both farmers and consumers."
+  ],
+  "caveats": [
+    "Item-level price rises are taken from news coverage of the MoSPI release; check the official annexure for exact item indices."
+  ],
+  "related": [
+    "cpi_combined_yoy",
+    "wpi_food_index_yoy",
+    "monsoon_rainfall_lpa",
+    "kharif_foodgrain_1ae",
+    "cpi_rural_yoy"
+  ],
+  "ai_assisted": true
+}

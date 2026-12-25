@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "indicator_id": "repo_rate",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The repo rate is the interest rate at which the Reserve Bank of India lends money to banks overnight, against government securities as collateral. It is India's main policy rate: the six-member Monetary Policy Committee (MPC) sets it, usually every two months, to keep CPI inflation close to 4% (tolerance band 2–6%) while supporting growth.",
+  "analogy": "Think of it as the wholesale price of money. When the wholesale price goes up, the retail price — your home-loan or business-loan rate — follows.",
+  "how_it_works": [
+    "MPC raises the repo rate (Dec 2026: 5.50% → 6.00%)",
+    "Overnight money costs banks more; the SDF floor and MSF ceiling move with it",
+    "Repo-linked (EBLR) loans reset upward at their next reset date; MCLR loans follow more slowly",
+    "Banks raise deposit rates to attract and keep funds",
+    "Borrowing gets costlier and saving more attractive, so credit-financed spending and investment slow at the margin",
+    "Demand pressure on prices eases over roughly 2–4 quarters; higher rates also give the rupee some support"
+  ],
+  "how_to_read": [
+    "Watch the size and sequence of moves, not just the level: a 50 bp hike after a 25 bp hike signals urgency.",
+    "Compare it with CPI inflation. Repo minus current inflation is a rough 'real' policy rate: 6.00% − 6.17% (Nov 2026) is slightly negative.",
+    "Read the stance and the vote: 'calibrated tightening' with a 5–1 vote means more hikes are possible but not promised.",
+    "The repo rate is not what you pay. Your loan rate = your bank's benchmark (repo-linked EBLR or MCLR) + a spread that depends on your credit risk."
+  ],
+  "reading": {
+    "value": 6,
+    "period": "Dec 2026 policy",
+    "headline": "6.00% after a 50 bp hike on 4 Dec 2026 — the second hike in a row (5.25% → 5.50% in October, → 6.00% in December).",
+    "text": "The MPC acted because CPI inflation had crossed the 6% upper tolerance limit and was spreading beyond food — it said more than half of the CPI basket was rising faster than 4%. Against current inflation of 6.17%, the repo rate is still marginally below inflation, so policy is tight in direction but not yet clearly restrictive in real terms. RBI projects CPI inflation of 6.3% in Q3 and 6.1% in Q4 of FY27 (5.3% for the full year) and has raised its FY27 growth projection to 7.5%."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Borrowing costs rise quickly for most floating-rate loans: about two-thirds of banks' floating-rate loans are linked to an external benchmark such as the repo rate, and major banks passed on the full 50 bp within a day or two.",
+        "type": "observed",
+        "ev": [
+          "e2",
+          "e3"
+        ]
+      },
+      {
+        "text": "Savers gain: banks have begun raising fixed-deposit rates, partly because loans are growing faster than deposits.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Credit-financed demand cools first — homes, vehicles, machinery. On past evidence, the main effect on inflation arrives 2–4 quarters later.",
+        "type": "expected",
+        "ev": [
+          "e7",
+          "e8"
+        ]
+      },
+      {
+        "text": "Bond yields and corporate borrowing costs tend to rise, making new projects financed with debt more expensive.",
+        "type": "expected"
+      },
+      {
+        "text": "Higher Indian interest rates make rupee assets a little more attractive to foreign investors, which supports the currency.",
+        "type": "expected"
+      },
+      {
+        "text": "RBI judged the economy could absorb a bigger hike because growth is strong — it raised its FY27 GDP projection to 7.5%.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "Small farmers' crop loans barely change: short-term KCC loans up to ₹3 lakh carry a scheme rate of 7% (4% with prompt repayment), set by the government's interest subvention scheme rather than by the repo rate.",
+        "type": "observed",
+        "ev": [
+          "e9"
+        ]
+      },
+      {
+        "text": "Credit from NBFCs and microfinance lenders gets dearer or scarcer: they borrow from banks and bond markets, so their funding cost rises with repo. Microfinance loans already cost mostly in the mid-to-high 20s per cent a year, so lenders may lend more cautiously rather than raise rates further.",
+        "type": "expected",
+        "ev": [
+          "e6",
+          "e10",
+          "e11"
+        ]
+      },
+      {
+        "text": "New tractor, two-wheeler and rural housing loans at market rates cost more — adding to an already weak rural demand picture.",
+        "type": "expected",
+        "ev": [
+          "e12",
+          "e13"
+        ]
+      },
+      {
+        "text": "The bigger rural problem now is prices and the weak monsoon, not the repo rate: rural inflation is 6.74% and RBI says rural activity remains weak in Q3. The hike tries to protect rural real incomes by cooling inflation, at the cost of a little growth.",
+        "type": "observed",
+        "ev": [
+          "e12",
+          "e14"
+        ]
+      },
+      {
+        "text": "Rural depositors (including SHG savings in banks) earn more as FD rates rise; government small-savings rates are reset quarterly and follow bond yields with a lag.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Home-loan EMIs rise: big banks raised repo-linked lending rates by the full 50 bp within days (e.g., ICICI Bank's I-EBLR 8.65% → 9.15%, Bank of Baroda 8.15% → 8.65%). On a ₹50 lakh, 20-year loan that is about ₹1,595 more a month — or a longer tenure if the bank keeps the EMI unchanged.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "MSMEs with repo-linked working-capital and term loans pay more interest just when their input costs are already high (WPI inflation 11.9%), squeezing margins.",
+        "type": "expected"
+      },
+      {
+        "text": "Housing and equity sentiment: higher rates lower the present value of future earnings and make affordable housing, where EMIs take a large share of income, harder to afford.",
+        "type": "expected"
+      },
+      {
+        "text": "Salaried savers with FDs earn more (offers of up to about 7.2% after the hike), but after 6.17% inflation the real return is only about 1%.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Urban discretionary spending on EMI — cars, consumer durables, travel — is the most rate-sensitive part of demand and is likely to slow first.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "rbi_view",
+      "text": "RBI's December 2026 policy: repo raised 50 bp to 6.00% by a 5–1 vote (one member preferred 25 bp). FY27 CPI projection raised to 5.3% (Q3 6.3%, Q4 6.1%); FY27 GDP projection raised to 7.5%. The MPC said price pressures had broadened, with over half the CPI basket above 4%.",
+      "source_name": "RBI – Monetary Policy Statement (MPC resolution), 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "At end-June 2026, 68.2% of banks' outstanding floating-rate rupee loans were linked to an external benchmark (mostly the repo rate) and 29.6% to MCLR — so most floating loans reprice quickly when repo moves.",
+      "source_name": "RBI – Lending and deposit rates of scheduled commercial banks (press release)",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63702",
+      "when": "Data for end-June 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Within a day or two of the hike, major banks raised repo-linked lending rates by the full 50 bp: ICICI Bank I-EBLR 8.65% → 9.15%; Bank of Baroda 8.15% → 8.65%; Indian Bank 8.20% → 8.70%; Bank of India 8.35% → 8.85%; Union Bank 8.25% → 8.75%.",
+      "source_name": "Daily Jagran – banks' lending-rate changes after the 4 Dec 2026 hike",
+      "source_url": "https://www.thedailyjagran.com/lite/business/news/rbi-repo-rate-hike-impact-9-major-banks-raise-lending-rates-how-much-will-your-emi-increase-10339060",
+      "when": "Bank announcements, 4–5 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "Deposit rates followed: six banks including ICICI Bank, Canara Bank, Federal Bank and Indian Overseas Bank raised FD rates between 7 and 10 December, with offers of up to 7.2%.",
+      "source_name": "Free Press Journal – banks raise FD rates after the hike",
+      "source_url": "https://freepressjournal.in/business/fd-returns-get-a-boost-after-rbi-rate-hike-icici-bank-other-lenders-offer-up-to-72-interest",
+      "when": "7–10 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "Business Standard described the move as the steepest hike since September 2022 and noted that faster repricing of repo-linked loans should support bank margins from Q4 FY27.",
+      "source_name": "Business Standard – on the 4 Dec 2026 hike",
+      "source_url": "https://www.business-standard.com/s/2gBVCJw",
+      "when": "Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "NBFCs, which lack low-cost savings deposits and depend on bank loans and bond markets, expect higher borrowing costs as banks pass on the hike.",
+      "source_name": "Business Today – NBFCs brace for higher borrowing costs",
+      "source_url": "https://www.businesstoday.in/latest/corporate/story/nbfcs-brace-for-tough-time-as-repo-rate-hike-to-push-borrowing-costs-upwards-571384-2026-12-04",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e7",
+      "kind": "past_cycle",
+      "text": "In the last tightening cycle (repo +250 bp, May 2022 – Feb 2023) banks raised repo-linked loan rates by the same amount; the average rate on fresh loans rose about 187 bp and on outstanding loans about 111 bp by September 2023.",
+      "source_name": "RBI Bulletin – monetary transmission in the 2022–23 tightening cycle",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22192",
+      "when": "2022–2023 cycle"
+    },
+    {
+      "id": "e8",
+      "kind": "past_cycle",
+      "text": "RBI's Annual Report for 2023-24 records that headline inflation moderated into the tolerance band during 2023-24 — about a year after the 2022-23 hikes.",
+      "source_name": "RBI Annual Report 2023-24",
+      "source_url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1403",
+      "when": "Published 2024"
+    },
+    {
+      "id": "e9",
+      "kind": "rule",
+      "text": "Under the Modified Interest Subvention Scheme, short-term KCC loans up to ₹3 lakh (crop and allied activities such as dairy) are given at 7%, with 1.5% subvention to lenders and a 3% incentive for prompt repayment — an effective 4%. This rate does not move with the repo rate.",
+      "source_name": "RBI circular – Modified Interest Subvention Scheme for KCC loans, FY 2025-26 (13 Jan 2026)",
+      "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13270&Mode=0",
+      "when": "Circular dated 13 Jan 2026, for FY 2025-26"
+    },
+    {
+      "id": "e10",
+      "kind": "research",
+      "text": "Interest rates disclosed by NBFC-MFIs to the industry body MFIN are mostly in the mid-to-high 20s per cent a year (several lenders at 26–29%).",
+      "source_name": "MFIN – interest rates disclosed by member lenders (May 2026)",
+      "source_url": "https://mfinindia.org/assets/upload_image/pdf/Interest%20rate%20reported%20in%20May%202026.pdf",
+      "when": "Disclosures reported in May 2026"
+    },
+    {
+      "id": "e11",
+      "kind": "observed",
+      "text": "After the October 2026 hike, Annapurna Finance's head of strategy warned that banks may tighten lending to MFIs, while Sa-Dhan's CEO expected limited immediate impact because most MFIs are well capitalised.",
+      "source_name": "NewKerala (IANS) – industry views on repo hike and MFIs",
+      "source_url": "https://www.newkerala.com/news/a/higher-repo-rate-may-constrain-mfi-credit-access-931.htm",
+      "when": "9 Oct 2026"
+    },
+    {
+      "id": "e12",
+      "kind": "rbi_view",
+      "text": "MPC minutes: rural economic activity continues to show some weakness in Q3; growth may moderate in the second half of FY27, reflecting weak rural demand.",
+      "source_name": "RBI – Minutes of the MPC meeting, 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "when": "Published 18 Dec 2026"
+    },
+    {
+      "id": "e13",
+      "kind": "observed",
+      "text": "Tractor retail sales fell 39.7% year on year in November 2026 (78,226 vs 1,29,675 units). This is NOT mainly the rate hike: November 2025 was an unusually strong base, and the weak monsoon and festive timing weighed on sales before the December hike.",
+      "source_name": "Autocar Professional – FADA retail data, Nov 2026",
+      "source_url": "https://autocarpro.in/news/india-tractor-sales-fall-3968-percent-construction-equipment-retail-rises-1581-percent-in-november-fada-136402",
+      "when": "Published 7 Dec 2026"
+    },
+    {
+      "id": "e14",
+      "kind": "observed",
+      "text": "CPI inflation in November 2026: rural 6.74%, urban 5.46%, combined 6.17% (provisional).",
+      "source_name": "MoSPI – CPI press release, Nov 2026 (base 2024=100)",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "when": "Released 14 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "What the 50 bp hike does to monthly EMIs",
+    "intro": "Standard EMI formula. Loan sizes and rates are illustrative, based on published repo-linked rates before and after the hike; your bank's rate depends on your credit score, loan type and reset date.",
+    "columns": [
+      "Loan (illustration)",
+      "Before",
+      "After",
+      "Change per month"
+    ],
+    "rows": [
+      {
+        "segment": "urban",
+        "label": "Home loan ₹50 lakh, 20 years, repo-linked: 8.50% → 9.00%",
+        "calc": {
+          "type": "emi",
+          "principal": 5000000,
+          "years": 20,
+          "rates": [
+            8.5,
+            9
+          ],
+          "expect": [
+            43391,
+            44986
+          ]
+        },
+        "cells": [
+          "₹43,391",
+          "₹44,986",
+          "+₹1,595"
+        ]
+      },
+      {
+        "segment": "urban",
+        "label": "MSME term loan ₹25 lakh, 5 years, repo-linked: 10.00% → 10.50%",
+        "calc": {
+          "type": "emi",
+          "principal": 2500000,
+          "years": 5,
+          "rates": [
+            10,
+            10.5
+          ],
+          "expect": [
+            53118,
+            53735
+          ]
+        },
+        "cells": [
+          "₹53,118",
+          "₹53,735",
+          "+₹617"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "Kisan Credit Card crop loan ₹1 lakh for one year (scheme rate 7%)",
+        "calc": {
+          "type": "interest",
+          "principal": 100000,
+          "days": 365,
+          "rates": [
+            7,
+            7
+          ],
+          "expect": [
+            7000,
+            7000
+          ]
+        },
+        "cells": [
+          "₹7,000 interest",
+          "₹7,000 interest",
+          "No change"
+        ],
+        "note": "Rate is fixed by the interest subvention scheme, not by the repo rate. Prompt repayment brings it to 4% (₹4,000)."
+      },
+      {
+        "segment": "rural",
+        "label": "Microfinance loan ₹50,000, 2 years: 26.0% → 26.5% (only if fully passed on)",
+        "calc": {
+          "type": "emi",
+          "principal": 50000,
+          "years": 2,
+          "rates": [
+            26,
+            26.5
+          ],
+          "expect": [
+            2694,
+            2706
+          ]
+        },
+        "cells": [
+          "₹2,694",
+          "₹2,706",
+          "+₹12"
+        ],
+        "note": "Many MFIs may lend less rather than raise rates; already among the costliest formal credit."
+      },
+      {
+        "segment": "rural",
+        "label": "Tractor loan ₹6 lakh, 5 years, floating (NBFC): 12.0% → 12.5%",
+        "calc": {
+          "type": "emi",
+          "principal": 600000,
+          "years": 5,
+          "rates": [
+            12,
+            12.5
+          ],
+          "expect": [
+            13347,
+            13499
+          ]
+        },
+        "cells": [
+          "₹13,347",
+          "₹13,499",
+          "+₹152"
+        ],
+        "note": "Existing fixed-rate tractor loans are unaffected; new buyers pay the higher rate."
+      }
+    ],
+    "takeaway": "For an urban home buyer the hike costs about ₹1,595 a month; for a small farmer's KCC crop loan nothing changes. That asymmetry is why rate hikes squeeze urban, credit-financed demand first, while rural households feel monetary policy mainly through prices and through NBFC and microfinance credit."
+  },
+  "gd_lines": [
+    "A 50 bp hike to 6% is RBI choosing to give up a little growth today so that inflation does not become entrenched — with growth near 8%, it has room to do that.",
+    "Monetary policy is a blunt tool against a food-price shock: it cannot make onions cheaper, but it can stop high food inflation from spilling into wages and core prices.",
+    "Transmission is faster than it used to be: about two-thirds of floating bank loans are repo-linked, so EMIs reset within a quarter.",
+    "The burden is uneven — urban borrowers and MSMEs feel the hike in EMIs, while small farmers' KCC rates are fixed by the subvention scheme. Rural India feels monetary policy mostly through inflation and NBFC credit.",
+    "In real terms policy is still close to neutral (repo 6.00% vs CPI 6.17%), so whether RBI hikes again depends on inflation peaking in Q3 as it projects."
+  ],
+  "caveats": [
+    "The December 2026 hike takes 2–4 quarters to work through; items marked 'Expected' are what theory and the 2022–23 cycle suggest, not yet measured outcomes.",
+    "Some recent rural weakness (e.g., tractor sales) reflects the weak monsoon and a high base, not the hike.",
+    "KCC subvention terms are from the FY 2025-26 scheme circular; continuation for FY 2026-27 was not separately verified."
+  ],
+  "related": [
+    "sdf_rate",
+    "msf_rate",
+    "crr",
+    "cpi_combined_yoy",
+    "bank_credit_growth",
+    "inr_usd",
+    "gsec_10y_yield"
+  ],
+  "ai_assisted": true
+}

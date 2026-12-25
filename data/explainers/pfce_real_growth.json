@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "pfce_real_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Private Final Consumption Expenditure — what households spend on goods and services; the largest part of GDP, more than half of it.",
+  "how_to_read": [
+    "The clearest measure of consumer demand.",
+    "Read with rural and urban signals (FMCG volumes, vehicle sales) to see where demand is coming from."
+  ],
+  "why_it_matters": "Most Indian companies — FMCG, autos, retail — live or die by this number.",
+  "related": [
+    "cpi_combined_yoy",
+    "gdp_real_growth",
+    "plfs_ur_cws"
+  ],
+  "ai_assisted": true
+}

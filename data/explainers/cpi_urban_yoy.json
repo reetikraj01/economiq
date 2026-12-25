@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "indicator_id": "cpi_urban_yoy",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Urban CPI inflation tracks price changes for households in towns and cities. The urban basket gives more weight to housing (rent), transport, education, health, eating out and other services, and less to food than the rural basket.",
+  "analogy": "It is the inflation of city life: rent, commuting, school fees, eating out — as well as groceries.",
+  "how_it_works": [
+    "Rents, services, transport and food prices → urban household costs",
+    "Salaries and business income against these costs → urban real income",
+    "Real income minus EMIs → spending on cars, durables, travel and eating out"
+  ],
+  "how_to_read": [
+    "Urban inflation is a better guide to services and 'core' price pressure.",
+    "Watch housing (rent) and services — they move slowly and stay high once they rise.",
+    "Compare with urban unemployment and salary growth to judge urban real incomes."
+  ],
+  "reading": {
+    "value": 5.46,
+    "period": "Nov 2026",
+    "headline": "5.46% in Nov 2026 — inside the 2–6% band, but rising steadily through 2026.",
+    "text": "Urban inflation is below rural because food weighs less in city budgets, but services are heating up: restaurants and accommodation inflation is 10.73% and urban food inflation is 8.75%. With EMIs also higher after two repo hikes, the urban middle class faces a squeeze on discretionary spending."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Services inflation is sticky — rents and wages rarely fall once they rise — so urban inflation matters for how long RBI keeps rates high.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Little direct effect; indirectly, prices of manufactured goods and services set in cities also reach rural buyers.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Urban households face a double squeeze: 5.46% inflation and higher EMIs after banks passed on the repo hikes.",
+        "type": "observed",
+        "ev": [
+          "e1",
+          "e5"
+        ]
+      },
+      {
+        "text": "Eating out, travel and hospitality get costlier (restaurants and accommodation inflation 10.73%); price-sensitive customers trade down.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      },
+      {
+        "text": "Urban demand was still strong in the festive season: consumer durables output rose 21.4% year on year in October (helped by a low base).",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Urban unemployment (6.3%) is higher than rural (3.9%); job-seekers without income feel inflation most.",
+        "type": "observed",
+        "ev": [
+          "e6"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "MoSPI, November 2026: urban CPI inflation 5.46% (October 5.42%), provisional.",
+      "source_name": "MoSPI – CPI press release, Nov 2026 (base 2024=100)",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "when": "Released 14 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Restaurants and accommodation services inflation 10.73%; food and beverages 8.64%.",
+      "source_name": "The Policy Edge – CPI release summary, Nov 2026",
+      "source_url": "https://www.policyedge.in/p/retail-inflation-edges-up-to-617-in-november-2026-as-food-inflation-reaches-904",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "rule",
+      "text": "In the 2024-base CPI, housing — now including utilities — carries a 17.67% weight in the combined index.",
+      "source_name": "ThePrint – new CPI series with 2024 base",
+      "source_url": "https://theprint.in/economy/india-unveils-new-cpi-series-with-2024-base-jan-inflation-at-2-75-pc/2853364",
+      "when": "Feb 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "IIP, October 2026: consumer durables output +21.4%, capital goods +22.5% (use-based).",
+      "source_name": "The Policy Edge – IIP, Oct 2026",
+      "source_url": "https://www.policyedge.in/p/indias-industrial-output-grows-132-in-october-2026-as-all-manufacturing-groups-expand",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "Major banks raised repo-linked lending rates by 50 bp within a day or two of the 4 December hike.",
+      "source_name": "Daily Jagran – banks' lending-rate changes after the 4 Dec 2026 hike",
+      "source_url": "https://www.thedailyjagran.com/lite/business/news/rbi-repo-rate-hike-impact-9-major-banks-raise-lending-rates-how-much-will-your-emi-increase-10339060",
+      "when": "4–5 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "PLFS, November 2026: urban unemployment 6.3%, rural 3.9% (current weekly status).",
+      "source_name": "MoSPI – PLFS Monthly Bulletin, Nov 2026",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf",
+      "when": "15 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "An urban household's monthly squeeze",
+    "intro": "Illustrative household. The loan line assumes a repo-linked loan that passed on the full 75 bp of hikes since October 2026.",
+    "columns": [
+      "Item",
+      "Before",
+      "After",
+      "Extra per month"
+    ],
+    "rows": [
+      {
+        "segment": "urban",
+        "label": "Household spending ₹40,000 a month (urban inflation 5.46%)",
+        "calc": {
+          "type": "grow",
+          "amount": 40000,
+          "pcts": [
+            0,
+            5.46
+          ],
+          "expect": [
+            40000,
+            42184
+          ]
+        },
+        "cells": [
+          "₹40,000",
+          "₹42,184",
+          "+₹2,184"
+        ]
+      },
+      {
+        "segment": "urban",
+        "label": "Home-loan EMI on ₹40 lakh, 20 years: 8.25% → 9.00% (after the Oct + Dec hikes, 75 bp)",
+        "calc": {
+          "type": "emi",
+          "principal": 4000000,
+          "years": 20,
+          "rates": [
+            8.25,
+            9
+          ],
+          "expect": [
+            34083,
+            35989
+          ]
+        },
+        "cells": [
+          "₹34,083",
+          "₹35,989",
+          "+₹1,906"
+        ]
+      }
+    ],
+    "takeaway": "Together that is about ₹4,090 more every month — inflation and interest rates hit the same urban wallet."
+  },
+  "gd_lines": [
+    "Urban inflation at 5.46% looks comfortable, but eating-out prices are rising over 10% — that sticky services part is what RBI worries about.",
+    "For the urban middle class the squeeze comes from both sides, prices and EMIs, which is why discretionary consumption slows first in a tightening cycle."
+  ],
+  "caveats": [
+    "Linking urban unemployment and durables output to urban inflation is an interpretation; they are separate indicators."
+  ],
+  "related": [
+    "cpi_combined_yoy",
+    "cpi_rural_yoy",
+    "cpi_core_yoy",
+    "repo_rate",
+    "plfs_ur_urban_cws"
+  ],
+  "ai_assisted": true
+}

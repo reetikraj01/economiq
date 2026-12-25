@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "provenance_types": {
+    "verified_company_gd": "Actual documented company GD topic (needs a source: placement report, recruiter communication)",
+    "verified_admission_gd": "Actual institute admission GD topic (needs a source)",
+    "general_theme": "General MBA discussion theme",
+    "ai_generated_practice": "AI-generated practice topic"
+  },
+  "topics": [
+    {
+      "id": "gd-rbi-hike-supply-shock",
+      "title": "Rate hikes against a supply-driven inflation shock: is the RBI right to tighten?",
+      "category": "economics",
+      "provenance": "ai_generated_practice",
+      "provenance_note": "AI-generated practice topic (built by ECONOMIQ from current data). NOT a verified previous-year company or institute GD topic.",
+      "created_date": "2026-12-23",
+      "background": "After cutting the repo rate by 125 bp in 2025, the RBI raised it to 5.50% in October and to 6.00% in December 2026 as CPI inflation crossed the 6% upper tolerance, driven first by food and energy shocks (El Niño, West Asia conflict) and then spreading more broadly.",
+      "why_now": "The December 50 bp hike is the largest single move since 2022; the next MPC meets 3–5 February 2027.",
+      "statistics": [
+        {
+          "text": "Repo rate 6.00% after a 50 bp hike on 4 Dec 2026",
+          "source_name": "RBI",
+          "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "text": "CPI inflation 6.17% in Nov 2026; food 9.04%",
+          "source_name": "MoSPI",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348"
+        },
+        {
+          "text": "Real GDP growth 7.9% in Q2 FY27",
+          "source_name": "NSO via Business Standard",
+          "source_url": "https://www.business-standard.com/s/2gAuT5A"
+        },
+        {
+          "text": "Over half the CPI basket above 4% inflation; about a third above 6%",
+          "source_name": "RBI",
+          "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        }
+      ],
+      "arguments_for": [
+        "Inflation has broadened beyond food and fuel, so second-round effects are now the risk monetary policy is designed for.",
+        "Growth is strong (7.9%), so the cost of tightening in lost output is lower now than it would be in a slowdown.",
+        "Credibility: inflation expectations de-anchor if the central bank tolerates repeated breaches of the 6% band.",
+        "Rate hikes support the rupee and limit imported inflation."
+      ],
+      "arguments_against": [
+        "Rates cannot fix a supply shock – they don't produce rain or lower crude prices.",
+        "Rural India is hit twice: a weak harvest and costlier credit for farmers, MFIs and MSMEs.",
+        "Monetary policy works with a 2–4 quarter lag; the shock may fade by then, making the hike pro-cyclical.",
+        "Fiscal tools (targeted subsidies, stock releases, import duty cuts) may be better aimed."
+      ],
+      "stakeholders": [
+        "RBI / MPC",
+        "Borrowers (home, MSME)",
+        "Banks and NBFCs",
+        "Farmers and rural households",
+        "Savers and depositors",
+        "Government (borrowing cost)"
+      ],
+      "business_implications": [
+        "EMIs on repo-linked loans rise; housing and auto demand soften at the margin.",
+        "NBFC/MFI funding costs rise faster than lending rates – margin squeeze.",
+        "Banks gain briefly on repricing but deposit competition intensifies."
+      ],
+      "rural_implications": [
+        "Costlier crop and MFI loans after a deficient monsoon.",
+        "Food inflation hurts net food-buying rural households the most."
+      ],
+      "balanced_conclusion": "Tightening is defensible once inflation broadens and growth is strong, but it should be paired with supply-side measures (food stock management, import duty calibration, targeted transfers), and the RBI should signal that the cycle is calibrated rather than open-ended.",
+      "related_sectors": [
+        "bfsi",
+        "agri"
+      ],
+      "related_article_ids": []
+    },
+    {
+      "id": "gd-milk-price-coop",
+      "title": "Milk prices up ₹4–8 a litre: should cooperatives prioritise farmer prices or consumer affordability?",
+      "category": "agriculture",
+      "provenance": "ai_generated_practice",
+      "provenance_note": "AI-generated practice topic (built by ECONOMIQ from current data). NOT a verified previous-year company or institute GD topic.",
+      "created_date": "2026-12-23",
+      "background": "After a deficient monsoon raised fodder and feed costs, Amul and Mother Dairy raised consumer milk prices twice in 2026. Amul Dairy then raised farmer procurement prices from 1 December.",
+      "why_now": "Milk inflation is feeding CPI food inflation while cooperatives argue the hikes are passed back to farmers.",
+      "statistics": [
+        {
+          "text": "Retail milk up ₹4–8/litre in FY27",
+          "source_name": "CareEdge via Moneylife",
+          "source_url": "https://www.moneylife.in/article/milk-prices-rise-by-48-a-litre-as-supply-remains-tight-even-during-winter-flush-season-careedge/82214.html"
+        },
+        {
+          "text": "Amul Taaza ₹62/l, Amul Gold ₹80/l from 12 Nov 2026",
+          "source_name": "Deccan Herald",
+          "source_url": "https://www.deccanherald.com/india/amul-raises-milk-prices-by-rs-2-4-per-litre-from-november-12-4214998"
+        },
+        {
+          "text": "Amul Dairy procurement price +₹20/kg fat from 1 Dec 2026",
+          "source_name": "DeshGujarat",
+          "source_url": "https://deshgujarat.com/2026/12/02/amul-hikes-pay-for-milk-producers-by-rs-20-per-kg-fat/"
+        },
+        {
+          "text": "Food inflation (CFPI) 9.04% in Nov 2026",
+          "source_name": "MoSPI",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348"
+        }
+      ],
+      "arguments_for": [
+        "Cooperatives exist for producers; protecting farmer prices sustains milk supply when feed costs rise.",
+        "Cheap milk today can mean less milk tomorrow if farmers sell cattle or switch.",
+        "A high farmer share of the consumer rupee is the cooperative model's core advantage over private dairies."
+      ],
+      "arguments_against": [
+        "Milk is a staple for poor consumers and children's nutrition; repeated hikes hurt the most vulnerable.",
+        "Hikes add directly to CPI, which fed into rate hikes that hurt rural borrowers too.",
+        "Efficiency gains (feed, breeding, logistics) could absorb part of the cost."
+      ],
+      "stakeholders": [
+        "Dairy farmers (many landless/women)",
+        "Cooperative unions & federations",
+        "Urban/rural consumers",
+        "Private dairies",
+        "Government (nutrition schemes)"
+      ],
+      "business_implications": [
+        "Value-added products (cheese, paneer, ghee) carry better margins than liquid milk – a mix-shift lever.",
+        "Private dairies (Heritage, Hatsun) face procurement competition."
+      ],
+      "rural_implications": [
+        "Higher procurement prices support rural incomes in a weak crop year.",
+        "Fodder banks and feed subsidies could reduce cost pressure."
+      ],
+      "balanced_conclusion": "Cooperatives should keep farmer prices remunerative but phase consumer increases, cushion staple variants, and invest in productivity so that future shocks need smaller price moves.",
+      "related_sectors": [
+        "dairy",
+        "agri",
+        "fmcg"
+      ],
+      "related_article_ids": []
+    },
+    {
+      "id": "gd-quick-commerce-kirana",
+      "title": "Quick commerce: retail revolution or a threat to the kirana economy?",
+      "category": "business",
+      "provenance": "ai_generated_practice",
+      "provenance_note": "AI-generated practice topic (built by ECONOMIQ from current data). NOT a verified previous-year company or institute GD topic.",
+      "created_date": "2026-12-23",
+      "background": "Blinkit, Zepto, Swiggy Instamart, Flipkart Minutes, BigBasket and JioMart have built thousands of dark stores, moving 10-minute delivery from metros into smaller cities.",
+      "why_now": "The sector is shifting from expansion to profitability; capex per store is rising and only Blinkit reports positive adjusted EBITDA.",
+      "statistics": [
+        {
+          "text": "Order share: Blinkit 46.6%, Zepto 32.5%, Instamart 20.9%",
+          "source_name": "Business Today",
+          "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12"
+        },
+        {
+          "text": "Capex per dark store ~₹2.5 crore (UBS)",
+          "source_name": "ANI via Asianet Newsable",
+          "source_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc"
+        },
+        {
+          "text": "Market opportunity $65–70 bn by 2030 (forecast; methodology not disclosed)",
+          "source_name": "Rubix/UBS via ANI",
+          "source_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc"
+        }
+      ],
+      "arguments_for": [
+        "Convenience and assortment for consumers; new channel for D2C and regional brands.",
+        "Formal jobs in warehousing and delivery; better inventory data for FMCG supply chains.",
+        "Kiranas can partner (as stores/fulfilment points) rather than compete."
+      ],
+      "arguments_against": [
+        "Deep discounting financed by investors may be predatory towards kiranas.",
+        "Gig-worker safety and income security concerns.",
+        "Unit economics are still unproven for most players; consolidation could reduce competition."
+      ],
+      "stakeholders": [
+        "Consumers",
+        "Kirana owners",
+        "Delivery workers",
+        "FMCG brands",
+        "Platforms & investors",
+        "Regulators (CCI, labour ministry)"
+      ],
+      "business_implications": [
+        "FMCG firms create channel-specific SKUs and trade terms.",
+        "Retail real estate demand shifts to dark-store formats."
+      ],
+      "rural_implications": [
+        "Limited near-term rural reach, but rising urban demand pulls perishables from FPOs and dairy cooperatives."
+      ],
+      "balanced_conclusion": "Quick commerce is a durable new channel, but fair-competition rules, gig-worker protections and kirana partnership models will decide whether it is inclusive.",
+      "related_sectors": [
+        "quick_commerce",
+        "retail",
+        "fmcg"
+      ],
+      "related_article_ids": []
+    },
+    {
+      "id": "gd-trade-deficit-rupee",
+      "title": "A record trade deficit and a rupee above 92: should India defend the currency?",
+      "category": "economics",
+      "provenance": "ai_generated_practice",
+      "provenance_note": "AI-generated practice topic (built by ECONOMIQ from current data). NOT a verified previous-year company or institute GD topic.",
+      "created_date": "2026-12-23",
+      "background": "Oil, gold and electronics imports pushed the November merchandise deficit to a record, while reserves have fallen from September's peak as the RBI smoothed rupee volatility.",
+      "why_now": "The rupee is near ₹92.4/US$ and the import bill keeps rising.",
+      "statistics": [
+        {
+          "text": "Merchandise trade deficit $49.63 bn in Nov 2026 (record)",
+          "source_name": "KNN India / Reuters calculation",
+          "source_url": "https://knnindia.co.in/news/newsdetails/sectors/indias-merchandise-trade-deficit-widens-to-usd-4963-billion-in-november"
+        },
+        {
+          "text": "Rupee closed at 92.40/US$ on 21 Dec 2026",
+          "source_name": "PTI via ThePrint",
+          "source_url": "https://theprint.in/economy/rupee-falls-2-paise-to-close-at-92-40-against-us-dollar/3132935/"
+        },
+        {
+          "text": "Forex reserves $702.04 bn (11 Dec) vs $785.71 bn record (4 Sep)",
+          "source_name": "RBI via DD India",
+          "source_url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/"
+        }
+      ],
+      "arguments_for": [
+        "A sharp fall raises imported inflation (fuel, edible oil, fertiliser) and the subsidy bill.",
+        "Volatility hurts firms with foreign-currency debt.",
+        "Reserves exist precisely to smooth disorderly moves."
+      ],
+      "arguments_against": [
+        "A gradual depreciation helps exporters and corrects the trade gap.",
+        "Defending a level drains reserves and tightens domestic liquidity.",
+        "Markets punish central banks that fight fundamentals."
+      ],
+      "stakeholders": [
+        "RBI",
+        "Exporters (IT, textiles, gems)",
+        "Importers & OMCs",
+        "Consumers",
+        "Foreign investors"
+      ],
+      "business_implications": [
+        "Exporters gain; importers and firms with unhedged dollar debt lose.",
+        "FMCG input costs rise for palm oil and packaging."
+      ],
+      "rural_implications": [
+        "Costlier imported fertiliser and diesel raise farm costs; farm exports (rice, spices) gain competitiveness."
+      ],
+      "balanced_conclusion": "Smooth volatility, don't defend a level: let the rupee adjust gradually, use reserves against disorderly moves, and address the structural deficit through energy diversification and export competitiveness.",
+      "related_sectors": [
+        "energy",
+        "manufacturing"
+      ],
+      "related_article_ids": []
+    },
+    {
+      "id": "gd-msp-diversification",
+      "title": "Is MSP the right tool to move farmers from wheat to oilseeds and pulses?",
+      "category": "agriculture",
+      "provenance": "ai_generated_practice",
+      "provenance_note": "AI-generated practice topic (built by ECONOMIQ from current data). NOT a verified previous-year company or institute GD topic.",
+      "created_date": "2026-12-23",
+      "background": "For RMS 2027-28 the government raised wheat MSP by just ₹25 but gave larger increases to mustard (+₹413), masur (+₹390) and safflower (+₹675), while kharif oilseed output fell sharply in the El Niño year.",
+      "why_now": "Edible-oil import dependence and a 29% fall in soybean output make crop diversification urgent.",
+      "statistics": [
+        {
+          "text": "Wheat MSP ₹2,610/qtl (+₹25); mustard ₹6,613 (+₹413)",
+          "source_name": "PIB",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868"
+        },
+        {
+          "text": "Soybean 1st AE 2026-27: 10.2 MT vs 14.3 MT",
+          "source_name": "Global Agriculture",
+          "source_url": "https://www.global-agriculture.com/india-region/indias-preliminary-foodgrain-estimates-point-to-3-6-lower-output-in-2026-27/"
+        },
+        {
+          "text": "Wheat procured in RMS 2026-27: 357.57 LMT",
+          "source_name": "PIB",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868"
+        }
+      ],
+      "arguments_for": [
+        "Price signals work: relative MSPs shape sowing decisions.",
+        "Reduces edible-oil imports and the trade deficit.",
+        "Pulses and oilseeds use less water than wheat and paddy."
+      ],
+      "arguments_against": [
+        "MSP matters only where procurement happens – oilseed procurement is thin.",
+        "Yield gaps, seed quality and market risk matter more than headline MSP.",
+        "Fiscal cost of open-ended procurement."
+      ],
+      "stakeholders": [
+        "Farmers",
+        "FCI / NAFED",
+        "Oilseed processors",
+        "Consumers",
+        "State governments"
+      ],
+      "business_implications": [
+        "Opportunity for seed, crop-protection and processing firms in oilseeds (PI Industries, Coromandel, AWL Agri)."
+      ],
+      "rural_implications": [
+        "Diversified incomes and lower water stress if procurement and markets are assured."
+      ],
+      "balanced_conclusion": "MSP is a useful signal but insufficient alone; pair it with assured procurement or price-deficiency payments, better seeds and processing linkages through FPOs.",
+      "related_sectors": [
+        "agri",
+        "food_processing"
+      ],
+      "related_article_ids": []
+    },
+    {
+      "id": "gd-credit-deposit-gap",
+      "title": "Credit growing ~20% while deposits grow ~16%: is India's lending boom sustainable?",
+      "category": "banking",
+      "provenance": "ai_generated_practice",
+      "provenance_note": "AI-generated practice topic (built by ECONOMIQ from current data). NOT a verified previous-year company or institute GD topic.",
+      "created_date": "2026-12-23",
+      "background": "Bank credit growth accelerated sharply through 2026 while deposit growth lagged, pushing banks to raise deposit rates and borrow through CDs.",
+      "why_now": "Credit growth reached 20.3% YoY at end-November 2026 as policy rates rose.",
+      "statistics": [
+        {
+          "text": "Bank credit growth 20.3% YoY (30 Nov 2026)",
+          "source_name": "RBI Weekly Statistical Supplement",
+          "source_url": "https://www.rbi.org.in/scripts/WSSView.aspx?Id=28896"
+        },
+        {
+          "text": "Deposit growth 16.4% (15 Nov 2026)",
+          "source_name": "All India Radio News (RBI data)",
+          "source_url": "https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report/"
+        }
+      ],
+      "arguments_for": [
+        "Strong credit supports investment and consumption at 7.9% growth.",
+        "Bank balance sheets are much healthier than in the 2010s."
+      ],
+      "arguments_against": [
+        "Funding gaps raise costs and can encourage riskier lending.",
+        "Rapid unsecured and MSME lending growth can turn into NPAs when rates rise."
+      ],
+      "stakeholders": [
+        "Banks",
+        "NBFCs/MFIs",
+        "RBI",
+        "Depositors",
+        "Borrowers"
+      ],
+      "business_implications": [
+        "Deposit franchises (CASA) become the key competitive asset.",
+        "NBFC funding costs rise."
+      ],
+      "rural_implications": [
+        "MFI borrowers are vulnerable if credit tightens suddenly after rapid growth."
+      ],
+      "balanced_conclusion": "Growth in credit is welcome, but RBI should lean against excess in unsecured segments while banks strengthen deposit mobilisation.",
+      "related_sectors": [
+        "bfsi"
+      ],
+      "related_article_ids": []
+    },
+    {
+      "id": "gt-coop-vs-corporate",
+      "title": "Cooperatives vs corporates: which model serves Indian agribusiness better?",
+      "category": "agriculture",
+      "provenance": "general_theme",
+      "provenance_note": "General MBA discussion theme. Not claimed to have been asked by any company or institute.",
+      "created_date": "2026-12-23",
+      "background": "",
+      "why_now": "",
+      "statistics": [],
+      "arguments_for": [],
+      "arguments_against": [],
+      "stakeholders": [],
+      "business_implications": [],
+      "rural_implications": [],
+      "balanced_conclusion": "",
+      "related_sectors": [],
+      "related_article_ids": []
+    },
+    {
+      "id": "gt-fpo-scale",
+      "title": "Can Farmer Producer Organisations achieve scale without losing their member focus?",
+      "category": "rural_development",
+      "provenance": "general_theme",
+      "provenance_note": "General MBA discussion theme. Not claimed to have been asked by any company or institute.",
+      "created_date": "2026-12-23",
+      "background": "",
+      "why_now": "",
+      "statistics": [],
+      "arguments_for": [],
+      "arguments_against": [],
+      "stakeholders": [],
+      "business_implications": [],
+      "rural_implications": [],
+      "balanced_conclusion": "",
+      "related_sectors": [],
+      "related_article_ids": []
+    },
+    {
+      "id": "gt-dpi-inclusion",
+      "title": "Digital public infrastructure (UPI, Aadhaar, ONDC): has it delivered real financial inclusion?",
+      "category": "technology",
+      "provenance": "general_theme",
+      "provenance_note": "General MBA discussion theme. Not claimed to have been asked by any company or institute.",
+      "created_date": "2026-12-23",
+      "background": "",
+      "why_now": "",
+      "statistics": [],
+      "arguments_for": [],
+      "arguments_against": [],
+      "stakeholders": [],
+      "business_implications": [],
+      "rural_implications": [],
+      "balanced_conclusion": "",
+      "related_sectors": [],
+      "related_article_ids": []
+    },
+    {
+      "id": "gt-premiumisation",
+      "title": "Premiumisation vs mass market: where should FMCG companies invest in an inflationary year?",
+      "category": "fmcg",
+      "provenance": "general_theme",
+      "provenance_note": "General MBA discussion theme. Not claimed to have been asked by any company or institute.",
+      "created_date": "2026-12-23",
+      "background": "",
+      "why_now": "",
+      "statistics": [],
+      "arguments_for": [],
+      "arguments_against": [],
+      "stakeholders": [],
+      "business_implications": [],
+      "rural_implications": [],
+      "balanced_conclusion": "",
+      "related_sectors": [],
+      "related_article_ids": []
+    },
+    {
+      "id": "gt-freebies",
+      "title": "Cash transfers and 'freebies': welfare or fiscal risk?",
+      "category": "government_policy",
+      "provenance": "general_theme",
+      "provenance_note": "General MBA discussion theme. Not claimed to have been asked by any company or institute.",
+      "created_date": "2026-12-23",
+      "background": "",
+      "why_now": "",
+      "statistics": [],
+      "arguments_for": [],
+      "arguments_against": [],
+      "stakeholders": [],
+      "business_implications": [],
+      "rural_implications": [],
+      "balanced_conclusion": "",
+      "related_sectors": [],
+      "related_article_ids": []
+    },
+    {
+      "id": "gt-esg-greenwashing",
+      "title": "ESG reporting in India: genuine change or greenwashing?",
+      "category": "sustainability",
+      "provenance": "general_theme",
+      "provenance_note": "General MBA discussion theme. Not claimed to have been asked by any company or institute.",
+      "created_date": "2026-12-23",
+      "background": "",
+      "why_now": "",
+      "statistics": [],
+      "arguments_for": [],
+      "arguments_against": [],
+      "stakeholders": [],
+      "business_implications": [],
+      "rural_implications": [],
+      "balanced_conclusion": "",
+      "related_sectors": [],
+      "related_article_ids": []
+    }
+  ]
+}

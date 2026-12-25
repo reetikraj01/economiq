@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "iip_manufacturing_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The manufacturing part of the Index of Industrial Production — the largest component by far.",
+  "how_to_read": [
+    "Check the base: a weak month a year ago inflates growth.",
+    "Compare with the manufacturing PMI and GVA manufacturing."
+  ],
+  "why_it_matters": "It is the monthly pulse of factory output.",
+  "related": [
+    "iip_growth",
+    "pmi_manufacturing",
+    "gva_manufacturing_growth"
+  ],
+  "ai_assisted": true
+}

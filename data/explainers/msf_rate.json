@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "indicator_id": "msf_rate",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The Marginal Standing Facility (MSF) is RBI's emergency overnight window: a bank that runs short of cash can borrow from RBI at the MSF rate — 25 basis points above repo (now 6.25%) — even by dipping into the government bonds it must hold to meet its statutory liquidity ratio (SLR). It is the ceiling of the interest-rate corridor.",
+  "analogy": "It is the banking system's overdraft facility: always available, but more expensive than the normal repo window.",
+  "how_it_works": [
+    "Repo moves → MSF moves with it (repo + 0.25)",
+    "A bank short of cash at the end of the day borrows at MSF if it cannot borrow more cheaply in the market",
+    "No bank pays more than MSF overnight, so MSF caps the call rate",
+    "Heavy MSF use signals a liquidity squeeze; RBI usually responds by injecting funds through VRR auctions"
+  ],
+  "how_to_read": [
+    "MSF borrowing volumes matter more than the rate: rising use means banks are short of cash.",
+    "If the call rate trades close to MSF, money is very tight; RBI typically injects liquidity to bring it back near repo.",
+    "The Bank Rate is kept equal to the MSF rate and is used mainly for penalties on reserve shortfalls."
+  ],
+  "reading": {
+    "value": 6.25,
+    "period": "Dec 2026 policy",
+    "headline": "6.25% (repo + 0.25) since 4 Dec 2026.",
+    "text": "With system liquidity in deficit in mid-December (about ₹2.85 lakh crore on 16 December), banks lean more on RBI's windows. RBI has preferred to inject funds through variable-rate repo auctions so that banks do not have to fall back on the costlier MSF, keeping overnight rates near the repo rate."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Caps how high overnight rates can go — even in a tight market, overnight money should not cost more than 6.25%.",
+        "type": "expected"
+      },
+      {
+        "text": "A higher ceiling means short-term money can get dearer in a squeeze, lifting commercial paper, CD and short-term bond yields.",
+        "type": "expected"
+      },
+      {
+        "text": "Heavy MSF use is watched by markets as an early warning of stress in bank liquidity.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "No direct effect: rural banks rarely use the MSF. Any effect comes through costlier short-term funding for NBFCs and MFIs that lend in villages.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Corporates and NBFCs raising short-term money pay more when overnight rates rise towards the ceiling — typically around tax-payment dates when liquidity tightens.",
+        "type": "expected",
+        "ev": [
+          "e2"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "rule",
+      "text": "After the 4 Dec 2026 decision: repo 6.00%, SDF 5.75%, MSF 6.25% (MSF = repo + 25 bp).",
+      "source_name": "RBI – Monetary Policy Statement (MPC resolution), 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Reuters: liquidity deficit of about ₹2.85 trillion on 16 Dec 2026 due to advance-tax outflows; RBI injected over ₹4 trillion via 14-day VRR auctions to keep the call rate near the policy rate.",
+      "source_name": "The Edge Malaysia (Reuters) – India's banking liquidity deficit",
+      "source_url": "https://theedgemalaysia.com/node/830165",
+      "when": "17 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "On 1 Dec 2026 the weighted average call rate was 5.58% — above the then repo rate of 5.50% but below the then MSF of 5.75%, i.e., in the upper half of the corridor.",
+      "source_name": "RBI – Money market operations, 1 Dec 2026",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64097",
+      "when": "Data for 1 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "Cost of an emergency ₹500 crore overnight top-up",
+    "intro": "Simple interest for one night on a 365-day year, at the rates in force after 4 Dec 2026.",
+    "columns": [
+      "Window",
+      "Rate",
+      "Interest for one night"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Borrow ₹500 crore overnight at the repo rate (6.00%)",
+        "calc": {
+          "type": "interest",
+          "principal": 5000000000,
+          "days": 1,
+          "rates": [
+            6
+          ],
+          "expect": [
+            821918
+          ]
+        },
+        "cells": [
+          "6.00%",
+          "₹8,21,918"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Borrow ₹500 crore overnight at the MSF (6.25%)",
+        "calc": {
+          "type": "interest",
+          "principal": 5000000000,
+          "days": 1,
+          "rates": [
+            6.25
+          ],
+          "expect": [
+            856164
+          ]
+        },
+        "cells": [
+          "6.25%",
+          "₹8,56,164"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Extra cost of the MSF window",
+        "calc": {
+          "type": "interest",
+          "principal": 5000000000,
+          "days": 1,
+          "rates": [
+            0.25
+          ],
+          "expect": [
+            34247
+          ]
+        },
+        "cells": [
+          "+0.25%",
+          "₹34,247"
+        ]
+      }
+    ],
+    "takeaway": "About ₹34,000 a night on ₹500 crore looks trivial, but the MSF is a penalty-style backstop: it guarantees banks can always meet payments, at a price, and so stops overnight rates from spiking."
+  },
+  "gd_lines": [
+    "The corridor (SDF 5.75% – MSF 6.25%) keeps overnight rates within 50 bp of each other, which makes the repo signal credible.",
+    "MSF is a safety valve, not a funding source; heavy use tells RBI it needs to add liquidity."
+  ],
+  "caveats": [
+    "Daily MSF borrowing volumes are not yet collected in this dashboard."
+  ],
+  "related": [
+    "repo_rate",
+    "sdf_rate",
+    "bank_rate",
+    "crr",
+    "slr"
+  ],
+  "ai_assisted": true
+}

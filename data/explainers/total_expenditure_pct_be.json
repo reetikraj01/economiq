@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "total_expenditure_pct_be",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The share of the Centre's full-year budgeted spending already spent.",
+  "how_to_read": [
+    "Compare with the share of the year that has passed.",
+    "Slow spending can make the deficit look good while delaying projects."
+  ],
+  "why_it_matters": "It shows whether the budget is being executed on time.",
+  "related": [
+    "capex_pct_be",
+    "fiscal_deficit_pct_be"
+  ],
+  "ai_assisted": true
+}

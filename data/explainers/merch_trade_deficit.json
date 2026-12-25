@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "merch_trade_deficit",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Merchandise imports minus exports for a month — goods only.",
+  "how_to_read": [
+    "Oil, gold and electronics imports drive it; it widens when crude rises or demand is strong.",
+    "The services surplus (IT and business services) offsets part of it in the current account."
+  ],
+  "why_it_matters": "A wider deficit means more demand for dollars and pressure on the rupee.",
+  "related": [
+    "inr_usd",
+    "current_account_balance",
+    "imports_goods_services"
+  ],
+  "ai_assisted": true
+}

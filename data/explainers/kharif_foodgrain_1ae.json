@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "indicator_id": "kharif_foodgrain_1ae",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Kharif foodgrain production is the total output of cereals (rice, maize, millets) and pulses from the monsoon (kharif) season. The First Advance Estimate (1st AE), released by the Agriculture Ministry as harvesting begins, is an early figure that is revised three or four times as better data arrive.",
+  "analogy": "It is the first count of the monsoon harvest — an early report card, not the final result.",
+  "how_it_works": [
+    "Monsoon rain + area sown + yields → production",
+    "Production against consumption and stocks → market prices",
+    "The government procures at MSP for the central pool (mainly rice and wheat) → ration shops and buffer stocks",
+    "Shortfalls in pulses or oilseeds → more imports"
+  ],
+  "how_to_read": [
+    "Compare like with like: this year's 1st AE against last year's 1st AE, not against final figures.",
+    "Look at the crop mix: a rice dip matters less when stocks are high; pulses and oilseed shortfalls raise imports and prices.",
+    "Advance estimates get revised, so treat a 1st AE as directional."
+  ],
+  "reading": {
+    "value": 167.14,
+    "period": "Kharif 2026-27 (1st AE)",
+    "headline": "167.1 million tonnes — about 3.6% below last year's first estimate (173.3 mt).",
+    "text": "Rice is estimated at 121.9 mt (124.8 mt a year earlier), sugarcane at 454.3 mt (475.6) and soybean at 10.2 mt (14.3) — a sharp fall in an oilseed India already imports heavily. Output is still above the five-year average, and government rice and wheat stocks are at record levels, so cereal supply is secure; the pressure points are pulses, oilseeds and vegetables."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Lower kharif output adds to food inflation, but record grain stocks limit the effect on rice and wheat prices.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "A sharp fall in soybean output raises dependence on imported edible oil and adds to the import bill.",
+        "type": "expected"
+      },
+      {
+        "text": "Agriculture's weak growth (2.1% in Q2) drags on overall GDP growth.",
+        "type": "observed",
+        "ev": [
+          "e5"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "Farm incomes fall where yields fell — especially in rain-deficient east India — though higher prices partly compensate farmers with surplus to sell.",
+        "type": "expected"
+      },
+      {
+        "text": "Soybean growers (mainly Madhya Pradesh, Maharashtra and Rajasthan) are hit hardest by the near-30% fall; lower cane volumes affect sugar mills and growers.",
+        "type": "expected"
+      },
+      {
+        "text": "Lower output reduces demand for farm labour, transport and village trade.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Urban consumers face costlier pulses and edible oils; a smaller cane crop may lift sugar prices.",
+        "type": "expected"
+      },
+      {
+        "text": "Food processors — oil mills, sugar mills, feed makers — face higher raw-material costs and lower capacity use.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "First Advance Estimates 2026-27: kharif foodgrain 167.14 mt — 9.77 mt above the five-year average but about 29 mt below the 196.21 mt kharif target; rice 121.91 mt; soybean 10.2 mt; sugarcane 454.34 mt.",
+      "source_name": "PIB – First Advance Estimates 2026-27 (kharif)",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093",
+      "when": "26 Nov 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "The 2026 monsoon ended 13% below normal, with east and northeast India at their lowest since 1901.",
+      "source_name": "The Wire – IMD end-of-season monsoon statistics, 2026",
+      "source_url": "https://thewire.in/environment/indias-southwest-monsoon-begins-retreat-leaving-a-13-rainfall-deficit",
+      "when": "Early Oct 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Government rice stocks (including unmilled paddy) were a record 66.28 mt and wheat 42.36 mt at the start of December, far above the 1 January norms of 7.61 mt and 13.8 mt.",
+      "source_name": "Business Recorder (Reuters) – India's grain stocks, 16 Dec 2026",
+      "source_url": "https://www.brecorder.com/news/40453923",
+      "when": "16 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "On 1 July 2026 the central pool held 925.85 lakh tonnes of wheat and rice, more than twice the stocking norm of 411.20 lakh tonnes.",
+      "source_name": "Business Today – central pool stocks, Jul 2026",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/global-food-security-faces-fresh-risks-but-indias-grain-buffer-offers-a-cushion-560357-2026-10-08",
+      "when": "8 Oct 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "NSO, Q2 FY27: agriculture, forestry and fishing grew 2.1% against 7.9% for GDP.",
+      "source_name": "Business Standard – NSO Q2 FY27 GDP estimates",
+      "source_url": "https://www.business-standard.com/s/2gAuT5A",
+      "when": "30 Nov 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "Year-on-year change in first estimates",
+    "intro": "Million tonnes; both columns are First Advance Estimates, so they are comparable.",
+    "columns": [
+      "Crop",
+      "2025-26 (1st AE)",
+      "2026-27 (1st AE)",
+      "Change"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Kharif foodgrain",
+        "calc": {
+          "type": "pct_change",
+          "from": 173.33,
+          "to": 167.14,
+          "expect": [
+            -3.57
+          ]
+        },
+        "cells": [
+          "173.33",
+          "167.14",
+          "−3.57%"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Kharif rice",
+        "calc": {
+          "type": "pct_change",
+          "from": 124.75,
+          "to": 121.91,
+          "expect": [
+            -2.28
+          ]
+        },
+        "cells": [
+          "124.75",
+          "121.91",
+          "−2.28%"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Soybean",
+        "calc": {
+          "type": "pct_change",
+          "from": 14.3,
+          "to": 10.2,
+          "expect": [
+            -28.67
+          ]
+        },
+        "cells": [
+          "14.30",
+          "10.20",
+          "−28.67%"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Sugarcane",
+        "calc": {
+          "type": "pct_change",
+          "from": 475.6,
+          "to": 454.34,
+          "expect": [
+            -4.47
+          ]
+        },
+        "cells": [
+          "475.60",
+          "454.34",
+          "−4.47%"
+        ]
+      }
+    ],
+    "takeaway": "Foodgrain is down modestly; soybean is down by more than a quarter — that is where the real stress is."
+  },
+  "gd_lines": [
+    "India's grain problem is composition, not quantity: surplus rice and wheat, shortages in pulses and oilseeds.",
+    "A near-30% fall in soybean output strengthens the case for the edible-oil mission and crop diversification.",
+    "With record rice stocks, the policy question is how to use them — open-market sales, exports, ethanol — not how to find more rice."
+  ],
+  "caveats": [
+    "1st AE figures will be revised; last year's rice 1st AE is stored with a data-quality note (124.75 vs 124.504 mt in different reports).",
+    "The 66.28 mt rice stock figure includes unmilled paddy."
+  ],
+  "related": [
+    "monsoon_rainfall_lpa",
+    "foodgrain_target",
+    "cfpi_combined_yoy",
+    "wheat_msp",
+    "gva_agriculture_growth"
+  ],
+  "ai_assisted": true
+}

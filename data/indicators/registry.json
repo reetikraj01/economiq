@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-23T16:20:00+05:30",
+  "indicators": [
+    {
+      "indicator_id": "gdp_real_growth",
+      "indicator_name": "Real GDP growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Year-on-year growth of output at constant 2022-23 prices. Above ~7% is strong by India's recent standards; compare with RBI's projection and the previous quarter.",
+      "snapshot": true,
+      "short": "GDP growth"
+    },
+    {
+      "indicator_id": "gdp_nominal_growth",
+      "indicator_name": "Nominal GDP growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Growth at current prices = real growth + GDP deflator. It drives tax revenue and the fiscal-deficit ratio."
+    },
+    {
+      "indicator_id": "gva_real_growth",
+      "indicator_name": "Real Gross Value Added growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Supply-side output (GDP minus net product taxes). A gap between GDP and GVA growth reflects tax and subsidy movements."
+    },
+    {
+      "indicator_id": "gva_manufacturing_growth",
+      "indicator_name": "Manufacturing GVA growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Value added by factories; links to capacity use, private capex and jobs."
+    },
+    {
+      "indicator_id": "gva_construction_growth",
+      "indicator_name": "Construction GVA growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Proxy for infrastructure and real-estate activity; labour-intensive."
+    },
+    {
+      "indicator_id": "gva_agriculture_growth",
+      "indicator_name": "Agriculture & allied GVA growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Farm, livestock, forestry and fisheries output. Weak readings feed rural demand and food inflation concerns.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "gfcf_real_growth",
+      "indicator_name": "Gross Fixed Capital Formation growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Investment in machinery, buildings and infrastructure; a lead indicator of future capacity."
+    },
+    {
+      "indicator_id": "gfce_real_growth",
+      "indicator_name": "Government Final Consumption Expenditure growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Government's consumption spending (not capex). Negative readings mean the state is not adding to demand via consumption."
+    },
+    {
+      "indicator_id": "pfce_real_growth",
+      "indicator_name": "Private Final Consumption Expenditure growth",
+      "category": "national_income",
+      "unit": "% YoY",
+      "frequency": "quarterly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Household consumption, ~55-60% of GDP; the key demand signal for FMCG, retail and autos."
+    },
+    {
+      "indicator_id": "per_capita_gdp",
+      "indicator_name": "Per capita GDP (current prices)",
+      "category": "national_income",
+      "unit": "₹",
+      "frequency": "annual",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Average income proxy; compare growth with inflation to judge real purchasing power."
+    },
+    {
+      "indicator_id": "cpi_combined_yoy",
+      "indicator_name": "CPI inflation – combined (headline)",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "RBI's target variable: 4% target with a 2–6% tolerance band (retained for Apr 2026–Mar 2031). Readings above 6% breach the band.",
+      "snapshot": true,
+      "short": "CPI inflation",
+      "target_band": [
+        2,
+        6
+      ],
+      "target": 4,
+      "modules": [
+        "monetary"
+      ]
+    },
+    {
+      "indicator_id": "cpi_rural_yoy",
+      "indicator_name": "CPI inflation – rural",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Rural price pressure. When rural exceeds urban inflation, rural real incomes and FMCG volumes come under pressure.",
+      "modules": [
+        "consumer"
+      ]
+    },
+    {
+      "indicator_id": "cpi_urban_yoy",
+      "indicator_name": "CPI inflation – urban",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Urban price pressure; relevant for discretionary spending and quick commerce.",
+      "modules": [
+        "consumer"
+      ]
+    },
+    {
+      "indicator_id": "cfpi_combined_yoy",
+      "indicator_name": "Food inflation (CFPI) – combined",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Consumer Food Price Index inflation. Food has a large CPI weight; persistent food inflation hurts poorer households most.",
+      "modules": [
+        "agriculture",
+        "consumer"
+      ]
+    },
+    {
+      "indicator_id": "cpi_core_yoy",
+      "indicator_name": "Core CPI inflation (ex food & fuel)",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "Not published by MoSPI – computed by analysts/RBI",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Underlying, demand-driven inflation. MoSPI does not publish it; add from RBI's Monetary Policy Report or a named analyst estimate, labelled as such."
+    },
+    {
+      "indicator_id": "cpi_fuel_yoy",
+      "indicator_name": "CPI fuel & light inflation",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Energy prices faced by households; volatile and influenced by administered prices."
+    },
+    {
+      "indicator_id": "wpi_headline_yoy",
+      "indicator_name": "WPI inflation – headline",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "Office of the Economic Adviser, Ministry of Commerce & Industry",
+      "official_source_url": "https://eaindustry.nic.in/",
+      "interpretation": "Wholesale/producer prices (base 2022-23). Pipeline pressure that can pass through to CPI and squeeze margins of firms that cannot reprice.",
+      "snapshot": true,
+      "short": "WPI inflation"
+    },
+    {
+      "indicator_id": "wpi_primary_yoy",
+      "indicator_name": "WPI – primary articles",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "Office of the Economic Adviser, Ministry of Commerce & Industry",
+      "official_source_url": "https://eaindustry.nic.in/",
+      "interpretation": "Farm produce, minerals and crude. Relevant for agri-input and food-processing costs.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "wpi_fuel_power_yoy",
+      "indicator_name": "WPI – fuel & power",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "Office of the Economic Adviser, Ministry of Commerce & Industry",
+      "official_source_url": "https://eaindustry.nic.in/",
+      "interpretation": "Energy at wholesale level; very high readings signal an imported energy shock."
+    },
+    {
+      "indicator_id": "wpi_manufactured_yoy",
+      "indicator_name": "WPI – manufactured products",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "Office of the Economic Adviser, Ministry of Commerce & Industry",
+      "official_source_url": "https://eaindustry.nic.in/",
+      "interpretation": "Factory-gate prices (63% weight). Tracks input-cost pressure for FMCG and industrials."
+    },
+    {
+      "indicator_id": "wpi_food_index_yoy",
+      "indicator_name": "WPI – food index",
+      "category": "inflation",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "Office of the Economic Adviser, Ministry of Commerce & Industry",
+      "official_source_url": "https://eaindustry.nic.in/",
+      "interpretation": "Food articles plus manufactured food products at wholesale.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "iip_growth",
+      "indicator_name": "Index of Industrial Production growth",
+      "category": "industry",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Factory, mining and power output (base 2022-23). Volatile month to month: base effects and festival timing matter, so read 2–3 month averages.",
+      "snapshot": true,
+      "short": "IIP growth"
+    },
+    {
+      "indicator_id": "iip_manufacturing_growth",
+      "indicator_name": "IIP – manufacturing growth",
+      "category": "industry",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Largest IIP component (~78% weight)."
+    },
+    {
+      "indicator_id": "iip_mining_growth",
+      "indicator_name": "IIP – mining growth",
+      "category": "industry",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Coal, minerals; sensitive to monsoon and demand from power/steel."
+    },
+    {
+      "indicator_id": "iip_electricity_growth",
+      "indicator_name": "IIP – electricity & gas supply growth",
+      "category": "industry",
+      "unit": "% YoY",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Power demand; weather-sensitive."
+    },
+    {
+      "indicator_id": "pmi_manufacturing",
+      "indicator_name": "HSBC India Manufacturing PMI",
+      "category": "industry",
+      "unit": "index (50 = no change)",
+      "frequency": "monthly",
+      "official_source_name": "S&P Global / HSBC India PMI",
+      "official_source_url": "https://www.pmi.spglobal.com/",
+      "interpretation": "Private survey of ~400 firms. Above 50 = expansion versus the previous month. It measures breadth, not size, of growth."
+    },
+    {
+      "indicator_id": "pmi_services",
+      "indicator_name": "HSBC India Services PMI (business activity)",
+      "category": "industry",
+      "unit": "index (50 = no change)",
+      "frequency": "monthly",
+      "official_source_name": "S&P Global / HSBC India PMI",
+      "official_source_url": "https://www.pmi.spglobal.com/",
+      "interpretation": "Private survey of services firms. Above 50 = expansion."
+    },
+    {
+      "indicator_id": "pmi_composite",
+      "indicator_name": "HSBC India Composite PMI output",
+      "category": "industry",
+      "unit": "index (50 = no change)",
+      "frequency": "monthly",
+      "official_source_name": "S&P Global / HSBC India PMI",
+      "official_source_url": "https://www.pmi.spglobal.com/",
+      "interpretation": "Weighted manufacturing + services output index."
+    },
+    {
+      "indicator_id": "plfs_ur_cws",
+      "indicator_name": "Unemployment rate (15+, CWS)",
+      "category": "employment",
+      "unit": "%",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "PLFS monthly estimate, current weekly status. Monthly series started Apr 2025, so history is short."
+    },
+    {
+      "indicator_id": "plfs_lfpr_cws",
+      "indicator_name": "Labour force participation rate (15+, CWS)",
+      "category": "employment",
+      "unit": "%",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Share of people working or seeking work. Rising LFPR with falling unemployment is a healthy combination."
+    },
+    {
+      "indicator_id": "plfs_wpr_cws",
+      "indicator_name": "Worker population ratio (15+, CWS)",
+      "category": "employment",
+      "unit": "%",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Share of the population employed."
+    },
+    {
+      "indicator_id": "plfs_ur_rural_cws",
+      "indicator_name": "Unemployment rate – rural (15+, CWS)",
+      "category": "employment",
+      "unit": "%",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Rural labour market; affected by sowing/harvest seasons and MGNREGA work.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "plfs_ur_urban_cws",
+      "indicator_name": "Unemployment rate – urban (15+, CWS)",
+      "category": "employment",
+      "unit": "%",
+      "frequency": "monthly",
+      "official_source_name": "MoSPI / NSO",
+      "official_source_url": "https://www.mospi.gov.in/",
+      "interpretation": "Urban labour market; linked to services and formal hiring."
+    },
+    {
+      "indicator_id": "fiscal_deficit_pct_be",
+      "indicator_name": "Centre's fiscal deficit – % of Budget Estimate (cumulative)",
+      "category": "fiscal",
+      "unit": "% of BE",
+      "frequency": "monthly",
+      "official_source_name": "Controller General of Accounts, Ministry of Finance",
+      "official_source_url": "https://cga.nic.in/",
+      "interpretation": "How much of the full-year deficit target has been used so far. Compare with the same month last year, not with 100%.",
+      "snapshot": true,
+      "short": "Fiscal deficit (YTD)",
+      "compare": "yoy"
+    },
+    {
+      "indicator_id": "fiscal_deficit_abs",
+      "indicator_name": "Centre's fiscal deficit – cumulative amount",
+      "category": "fiscal",
+      "unit": "₹ crore",
+      "frequency": "monthly",
+      "official_source_name": "Controller General of Accounts, Ministry of Finance",
+      "official_source_url": "https://cga.nic.in/",
+      "interpretation": "Absolute gap between expenditure and non-debt receipts, financial year to date.",
+      "compare": "yoy"
+    },
+    {
+      "indicator_id": "fiscal_deficit_target_gdp",
+      "indicator_name": "Fiscal deficit target (Budget Estimate)",
+      "category": "fiscal",
+      "unit": "% of GDP",
+      "frequency": "annual",
+      "official_source_name": "Union Budget 2026-27",
+      "official_source_url": "https://www.indiabudget.gov.in/",
+      "interpretation": "Full-year target. FY27 BE: 4.3% of GDP (₹16.96 lakh crore).",
+      "observation_kind": "target"
+    },
+    {
+      "indicator_id": "net_tax_revenue",
+      "indicator_name": "Net tax revenue to Centre (cumulative)",
+      "category": "fiscal",
+      "unit": "₹ lakh crore",
+      "frequency": "monthly",
+      "official_source_name": "Controller General of Accounts, Ministry of Finance",
+      "official_source_url": "https://cga.nic.in/",
+      "interpretation": "Tax collected after states' share. Weak tax growth with high spending widens the deficit.",
+      "compare": "yoy"
+    },
+    {
+      "indicator_id": "total_expenditure_pct_be",
+      "indicator_name": "Total expenditure – % of BE (cumulative)",
+      "category": "fiscal",
+      "unit": "% of BE",
+      "frequency": "monthly",
+      "official_source_name": "Controller General of Accounts, Ministry of Finance",
+      "official_source_url": "https://cga.nic.in/",
+      "interpretation": "Spending pace versus the full-year budget.",
+      "compare": "yoy"
+    },
+    {
+      "indicator_id": "capex_pct_be",
+      "indicator_name": "Capital expenditure – % of BE (cumulative)",
+      "category": "fiscal",
+      "unit": "% of BE",
+      "frequency": "monthly",
+      "official_source_name": "Controller General of Accounts, Ministry of Finance",
+      "official_source_url": "https://cga.nic.in/",
+      "interpretation": "Pace of infrastructure spending; front-loading supports construction, cement and steel.",
+      "compare": "yoy"
+    },
+    {
+      "indicator_id": "revenue_deficit",
+      "indicator_name": "Revenue deficit",
+      "category": "fiscal",
+      "unit": "% of GDP",
+      "frequency": "annual",
+      "official_source_name": "Controller General of Accounts, Ministry of Finance",
+      "official_source_url": "https://cga.nic.in/",
+      "interpretation": "Borrowing used for consumption rather than assets."
+    },
+    {
+      "indicator_id": "gross_market_borrowing",
+      "indicator_name": "Gross market borrowing (dated securities)",
+      "category": "fiscal",
+      "unit": "₹ lakh crore",
+      "frequency": "annual",
+      "official_source_name": "Ministry of Finance – borrowing calendar",
+      "official_source_url": "https://dea.gov.in/",
+      "interpretation": "Supply of government bonds; affects G-sec yields."
+    },
+    {
+      "indicator_id": "inr_usd",
+      "indicator_name": "Rupee per US dollar (interbank close)",
+      "category": "external",
+      "unit": "₹ per USD",
+      "frequency": "daily",
+      "official_source_name": "FBIL reference rate (official) / interbank close (market)",
+      "official_source_url": "https://www.fbil.org.in/",
+      "interpretation": "Higher number = weaker rupee. A weaker rupee raises imported inflation (oil, edible oil, fertiliser) but helps exporters. This series is the market close reported by media, not the FBIL reference rate.",
+      "snapshot": true,
+      "short": "₹ / US$"
+    },
+    {
+      "indicator_id": "forex_reserves",
+      "indicator_name": "Foreign exchange reserves",
+      "category": "external",
+      "unit": "US$ billion",
+      "frequency": "weekly",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "RBI's buffer against external shocks; falls when RBI sells dollars to steady the rupee or when gold/currency valuations drop.",
+      "snapshot": true,
+      "short": "Forex reserves"
+    },
+    {
+      "indicator_id": "merch_trade_deficit",
+      "indicator_name": "Merchandise trade deficit",
+      "category": "external",
+      "unit": "US$ billion",
+      "frequency": "monthly",
+      "official_source_name": "Department of Commerce – trade data",
+      "official_source_url": "https://commerce.gov.in/",
+      "interpretation": "Goods imports minus exports. Oil and gold drive monthly swings."
+    },
+    {
+      "indicator_id": "exports_goods_services",
+      "indicator_name": "Exports – goods + services (estimate)",
+      "category": "external",
+      "unit": "US$ billion",
+      "frequency": "monthly",
+      "official_source_name": "Department of Commerce – trade data",
+      "official_source_url": "https://commerce.gov.in/",
+      "interpretation": "Total external demand; services figures for the latest month are estimates."
+    },
+    {
+      "indicator_id": "imports_goods_services",
+      "indicator_name": "Imports – goods + services (estimate)",
+      "category": "external",
+      "unit": "US$ billion",
+      "frequency": "monthly",
+      "official_source_name": "Department of Commerce – trade data",
+      "official_source_url": "https://commerce.gov.in/",
+      "interpretation": "Total imports including services."
+    },
+    {
+      "indicator_id": "current_account_balance",
+      "indicator_name": "Current account balance",
+      "category": "external",
+      "unit": "% of GDP",
+      "frequency": "quarterly",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Trade plus services, remittances and income flows. A deficit must be financed by capital inflows."
+    },
+    {
+      "indicator_id": "fdi_inflows",
+      "indicator_name": "Gross FDI inflows",
+      "category": "external",
+      "unit": "US$ billion",
+      "frequency": "monthly",
+      "official_source_name": "DPIIT / RBI",
+      "official_source_url": "https://dpiit.gov.in/",
+      "interpretation": "Long-term foreign investment; more stable than portfolio flows."
+    },
+    {
+      "indicator_id": "repo_rate",
+      "indicator_name": "Policy repo rate",
+      "category": "monetary",
+      "unit": "%",
+      "frequency": "per-policy",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "The rate at which RBI lends to banks overnight. It is the policy signal – NOT the rate borrowers pay. Lending rates move with a lag and depend on each bank's benchmark (EBLR/MCLR) and spread.",
+      "snapshot": true,
+      "short": "Repo rate",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "sdf_rate",
+      "indicator_name": "Standing Deposit Facility rate",
+      "category": "monetary",
+      "unit": "%",
+      "frequency": "per-policy",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Floor of the policy corridor (repo − 25 bp): what banks earn on surplus funds parked with RBI.",
+      "snapshot": true,
+      "short": "SDF rate",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "msf_rate",
+      "indicator_name": "Marginal Standing Facility rate",
+      "category": "monetary",
+      "unit": "%",
+      "frequency": "per-policy",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Ceiling of the corridor (repo + 25 bp): emergency overnight borrowing for banks.",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "bank_rate",
+      "indicator_name": "Bank Rate",
+      "category": "monetary",
+      "unit": "%",
+      "frequency": "per-policy",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Aligned with MSF; used for penal rates.",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "crr",
+      "indicator_name": "Cash Reserve Ratio",
+      "category": "monetary",
+      "unit": "% of NDTL",
+      "frequency": "per-policy",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Share of deposits banks must keep with RBI, earning nothing. A cut releases liquidity; a hike absorbs it.",
+      "snapshot": true,
+      "short": "CRR",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "slr",
+      "indicator_name": "Statutory Liquidity Ratio",
+      "category": "monetary",
+      "unit": "% of NDTL",
+      "frequency": "per-policy",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Share of deposits banks must hold in liquid assets (mostly G-secs).",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "bank_credit_growth",
+      "indicator_name": "Scheduled bank credit growth",
+      "category": "monetary",
+      "unit": "% YoY",
+      "frequency": "fortnightly",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Loan growth. Credit growing much faster than deposits forces banks to raise deposit rates or borrow, squeezing margins."
+    },
+    {
+      "indicator_id": "bank_deposit_growth",
+      "indicator_name": "Aggregate deposit growth",
+      "category": "monetary",
+      "unit": "% YoY",
+      "frequency": "fortnightly",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Funding growth for banks."
+    },
+    {
+      "indicator_id": "m3_growth",
+      "indicator_name": "Broad money (M3) growth",
+      "category": "monetary",
+      "unit": "% YoY",
+      "frequency": "fortnightly",
+      "official_source_name": "Reserve Bank of India",
+      "official_source_url": "https://www.rbi.org.in/",
+      "interpretation": "Money supply; reflects bank credit and RBI's foreign-exchange operations."
+    },
+    {
+      "indicator_id": "gsec_10y_yield",
+      "indicator_name": "10-year G-sec yield",
+      "category": "monetary",
+      "unit": "%",
+      "frequency": "daily",
+      "official_source_name": "FBIL / CCIL",
+      "official_source_url": "https://www.fbil.org.in/",
+      "interpretation": "Benchmark long-term borrowing cost; prices corporate bonds and home-loan expectations.",
+      "decimals": 2
+    },
+    {
+      "indicator_id": "kharif_foodgrain_1ae",
+      "indicator_name": "Kharif foodgrain production (First Advance Estimate)",
+      "category": "agriculture",
+      "unit": "million tonnes",
+      "frequency": "seasonal",
+      "official_source_name": "Directorate of Economics & Statistics, MoAFW",
+      "official_source_url": "https://desagri.gov.in/",
+      "interpretation": "First estimate of the monsoon-season harvest. Compare with the same-stage estimate last year and with the target.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "kharif_rice_1ae",
+      "indicator_name": "Kharif rice production (First Advance Estimate)",
+      "category": "agriculture",
+      "unit": "million tonnes",
+      "frequency": "seasonal",
+      "official_source_name": "Directorate of Economics & Statistics, MoAFW",
+      "official_source_url": "https://desagri.gov.in/",
+      "interpretation": "Main kharif staple; affects FCI stocks and export policy.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "kharif_sugarcane_1ae",
+      "indicator_name": "Sugarcane production (First Advance Estimate)",
+      "category": "agriculture",
+      "unit": "million tonnes",
+      "frequency": "seasonal",
+      "official_source_name": "Directorate of Economics & Statistics, MoAFW",
+      "official_source_url": "https://desagri.gov.in/",
+      "interpretation": "Feeds sugar and ethanol blending; relevant for EID Parry and sugar mills.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "kharif_soybean_1ae",
+      "indicator_name": "Soybean production (First Advance Estimate)",
+      "category": "agriculture",
+      "unit": "million tonnes",
+      "frequency": "seasonal",
+      "official_source_name": "Directorate of Economics & Statistics, MoAFW",
+      "official_source_url": "https://desagri.gov.in/",
+      "interpretation": "Key kharif oilseed; shortfalls raise edible-oil import dependence and soymeal prices.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "foodgrain_target",
+      "indicator_name": "Foodgrain production target (full year)",
+      "category": "agriculture",
+      "unit": "million tonnes",
+      "frequency": "annual",
+      "official_source_name": "Directorate of Economics & Statistics, MoAFW",
+      "official_source_url": "https://desagri.gov.in/",
+      "interpretation": "Government's production goal; revised during the year.",
+      "observation_kind": "target",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "foodgrain_total_estimate",
+      "indicator_name": "Total foodgrain production (latest estimate)",
+      "category": "agriculture",
+      "unit": "million tonnes",
+      "frequency": "annual",
+      "official_source_name": "Directorate of Economics & Statistics, MoAFW",
+      "official_source_url": "https://desagri.gov.in/",
+      "interpretation": "Full crop-year output (Jul–Jun).",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "monsoon_rainfall_lpa",
+      "indicator_name": "Southwest monsoon rainfall (Jun–Sep)",
+      "category": "agriculture",
+      "unit": "% of LPA",
+      "frequency": "seasonal",
+      "official_source_name": "India Meteorological Department",
+      "official_source_url": "https://mausam.imd.gov.in/",
+      "interpretation": "Below 90% of the long-period average = 'deficient'; 90–95% = 'below normal'; 96–104% = 'normal'.",
+      "modules": [
+        "agriculture"
+      ]
+    },
+    {
+      "indicator_id": "wheat_msp",
+      "indicator_name": "Wheat MSP",
+      "category": "agriculture",
+      "unit": "₹ per quintal",
+      "frequency": "annual",
+      "official_source_name": "Commission for Agricultural Costs & Prices / CCEA",
+      "official_source_url": "https://cacp.da.gov.in/",
+      "interpretation": "Support price for the rabi marketing season named in the reference period.",
+      "modules": [
+        "agriculture"
+      ]
+    }
+  ]
+}

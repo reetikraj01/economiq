@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gdp_real_growth",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Real GDP growth is the percentage increase in the total value of goods and services produced in India, measured at constant prices (so inflation is removed), compared with the same quarter a year earlier. The National Statistics Office (NSO) publishes it quarterly; the new series uses 2022-23 as its base year.",
+  "analogy": "If India produced 100 units of output last year and 107.9 this year, real growth is 7.9% — whatever happened to prices.",
+  "how_it_works": [
+    "Demand side: GDP = household consumption (PFCE) + investment (GFCF) + government consumption (GFCE) + exports − imports",
+    "Supply side: value added by agriculture, industry and services (GVA) + net product taxes",
+    "Real = constant prices; nominal = current prices; the gap between them is the GDP deflator, an economy-wide inflation measure",
+    "Growth → jobs, incomes, tax revenue and company earnings"
+  ],
+  "how_to_read": [
+    "Check what is driving growth: private consumption and investment are more durable than government spending or inventories.",
+    "Compare real (7.9%) with nominal (12.5%) growth — the gap is inflation across the whole economy.",
+    "Compare agriculture with industry and services: a strong headline can hide a weak farm sector.",
+    "First estimates get revised; don't over-read one quarter."
+  ],
+  "reading": {
+    "value": 7.9,
+    "period": "Q2 FY27 (Jul–Sep 2026)",
+    "headline": "7.9% in Q2 FY27 — strong, and slightly above the 7.8% of Q1.",
+    "text": "RBI attributes Q2 growth to private consumption and fixed investment plus a sharp rebound in merchandise exports. Investment (GFCF) grew 10.4%, manufacturing value added 9.3% and construction 9.8%, while agriculture grew only 2.1% and government consumption fell 0.9%. RBI has raised its FY27 projection to 7.5% but expects some slowdown in the second half because of weak rural demand."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Strong growth gave RBI room to raise rates against inflation without fearing a slump.",
+        "type": "observed",
+        "ev": [
+          "e2",
+          "e3"
+        ]
+      },
+      {
+        "text": "Nominal growth of 12.5% lifts tax revenue and helps keep deficit and debt ratios in check.",
+        "type": "expected"
+      },
+      {
+        "text": "Investment-led growth (GFCF +10.4%) supports capacity, construction and capital-goods jobs.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "The rural share of the boom is thin: agriculture grew only 2.1% in Q2 and the monsoon was 13% deficient, so farm incomes lag.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "Construction growth (9.8%) supports work for rural migrants in cities and on rural infrastructure projects.",
+        "type": "expected"
+      },
+      {
+        "text": "RBI explicitly expects weak rural demand to slow growth in the second half of FY27.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Manufacturing and services expansion supports urban jobs: urban unemployment eased to 6.3% in November 2026 from 6.7% a year earlier.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Corporate earnings and equity markets benefit from strong volume growth, even as higher rates raise borrowing costs.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "NSO, Q2 FY27: real GDP growth 7.9%, nominal 12.5%; GFCF 10.4%, manufacturing GVA 9.3%, construction 9.8%, agriculture 2.1%, government consumption −0.9%.",
+      "source_name": "Business Standard – NSO Q2 FY27 GDP estimates",
+      "source_url": "https://www.business-standard.com/s/2gAuT5A",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "rbi_view",
+      "text": "MPC minutes: Q2 growth was supported by private consumption, fixed investment and a sharp rebound in merchandise exports; growth may moderate in H2 FY27, reflecting weak rural demand.",
+      "source_name": "RBI – Minutes of the MPC meeting, 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "when": "18 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "rbi_view",
+      "text": "RBI raised its FY27 GDP growth projection to 7.5% (from 7.1%) while hiking the repo rate by 50 bp.",
+      "source_name": "RBI – Monetary Policy Statement (MPC resolution), 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "PLFS: urban unemployment 6.3% in November 2026 against 6.7% in November 2025.",
+      "source_name": "MoSPI – PLFS Monthly Bulletin, Nov 2026",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf",
+      "when": "15 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "Real versus nominal growth on ₹100 of output",
+    "intro": "Index last year's output to 100 and apply the Q2 FY27 growth rates.",
+    "columns": [
+      "Measure",
+      "Q2 FY26",
+      "Q2 FY27",
+      "Growth"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Real GDP — output at constant prices",
+        "calc": {
+          "type": "grow",
+          "amount": 100,
+          "pcts": [
+            0,
+            7.9
+          ],
+          "dp": 1,
+          "expect": [
+            100,
+            107.9
+          ]
+        },
+        "cells": [
+          "100.0",
+          "107.9",
+          "+7.9%"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Nominal GDP — output at current prices",
+        "calc": {
+          "type": "grow",
+          "amount": 100,
+          "pcts": [
+            0,
+            12.5
+          ],
+          "dp": 1,
+          "expect": [
+            100,
+            112.5
+          ]
+        },
+        "cells": [
+          "100.0",
+          "112.5",
+          "+12.5%"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Implied GDP deflator — prices across the whole economy",
+        "calc": {
+          "type": "real_change",
+          "nominal_pct": 12.5,
+          "inflation_pct": 7.9,
+          "expect": [
+            4.26
+          ]
+        },
+        "cells": [
+          "—",
+          "—",
+          "≈ 4.26%"
+        ]
+      }
+    ],
+    "takeaway": "The economy-wide price rise implied by GDP data (about 4.3%) is lower than CPI (6.2%) and far below WPI (11.9%) — different baskets tell different stories."
+  },
+  "gd_lines": [
+    "Near-8% growth with 6% inflation is a classic overheating mix — which is why RBI tightened despite strong growth.",
+    "Growth is investment- and industry-led while agriculture lags at 2.1% — the headline hides a rural slowdown.",
+    "Nominal growth of 12.5% is what matters for tax revenue and debt sustainability."
+  ],
+  "caveats": [
+    "Q2 FY27 is a first estimate; NSO revises quarterly numbers.",
+    "New base year (2022-23): older growth rates are not strictly comparable."
+  ],
+  "related": [
+    "gva_real_growth",
+    "gfcf_real_growth",
+    "pfce_real_growth",
+    "gva_agriculture_growth",
+    "iip_growth",
+    "repo_rate"
+  ],
+  "ai_assisted": true
+}

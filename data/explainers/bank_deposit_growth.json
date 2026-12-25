@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "bank_deposit_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Year-on-year growth in aggregate deposits of scheduled commercial banks.",
+  "how_to_read": [
+    "Compare with credit growth; a large gap pushes deposit rates up.",
+    "Households now also choose equities and mutual funds, which compete with deposits."
+  ],
+  "why_it_matters": "Deposits are the raw material for bank lending.",
+  "related": [
+    "bank_credit_growth",
+    "repo_rate",
+    "m3_growth"
+  ],
+  "ai_assisted": true
+}

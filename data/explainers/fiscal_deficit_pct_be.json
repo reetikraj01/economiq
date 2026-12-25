@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "indicator_id": "fiscal_deficit_pct_be",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The fiscal deficit is how much more the central government spends than it earns (excluding borrowing) in a year. The '% of Budget Estimate' figure shows how much of the full-year deficit target has been used up so far, counting cumulatively from April. The Controller General of Accounts (CGA) publishes it every month.",
+  "analogy": "Like checking in October how much of a year's planned overdraft a household has already used.",
+  "how_it_works": [
+    "Revenue (taxes, dividends, disinvestment) minus total spending (revenue + capital) = the deficit",
+    "The deficit is financed by borrowing, mainly government bonds",
+    "More borrowing → more bonds to sell → upward pressure on yields → costlier credit for everyone",
+    "Quality matters: capital spending builds assets and future growth; subsidies and interest do not"
+  ],
+  "how_to_read": [
+    "Pace check: by October, 7 of 12 months (58%) have passed — using less than 58% of the target means the government is roughly on track.",
+    "Compare with the same month last year: 56.3% now against 52.6% a year earlier.",
+    "Look at the mix: is capital spending on schedule (57.7%)? Are taxes keeping up? Are subsidies overshooting?",
+    "Tax receipts are lumpy (advance tax in June, September, December and March), so don't extrapolate month by month."
+  ],
+  "reading": {
+    "value": 56.3,
+    "period": "Apr–Oct FY27",
+    "headline": "56.3% of the full-year target used in April–October FY27 (₹9.54 lakh crore of ₹16.96 lakh crore).",
+    "text": "That is roughly in line with the calendar (58% of the year has passed) but higher than 52.6% a year earlier. Capital spending is on track at 57.7% of budget. The risk is subsidies: costlier imported energy and fertiliser have pushed fertiliser and LPG subsidies above budget, which could make the 4.3%-of-GDP target harder. Strong nominal GDP growth (12.5% in Q2) helps, because the target is a ratio."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "If the deficit overshoots, the government borrows more, pushing up bond yields — adding to the tightening already coming from RBI.",
+        "type": "expected"
+      },
+      {
+        "text": "Capital spending on schedule (57.7% of budget) supports construction, steel and cement demand and the investment cycle.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      },
+      {
+        "text": "Government consumption fell 0.9% in Q2 — the Centre is restraining day-to-day spending, which also restrains demand.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      }
+    ],
+    "rural": [
+      {
+        "text": "Fertiliser, food and LPG subsidies cushion rural households from the energy and food shock — this is where extra spending is going.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "Rural roads, housing and irrigation depend on capital budgets staying on track through the rest of the year.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Higher government borrowing can lift home and business loan rates indirectly through bond yields.",
+        "type": "expected"
+      },
+      {
+        "text": "Infrastructure capex — metros, highways, railways — supports urban construction jobs.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "CGA, April–October FY27: fiscal deficit ₹9,54,370 crore, 56.3% of the full-year Budget Estimate of ₹16.96 lakh crore (4.3% of GDP). Higher-than-budgeted fertiliser and LPG subsidies are flagged as a risk.",
+      "source_name": "Free Press Journal (IANS) – CGA accounts, Apr–Oct FY27",
+      "source_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Capital expenditure reached 57.7% of BE and total expenditure 54.3% by October; net tax revenue ₹13.57 lakh crore.",
+      "source_name": "Free Press Journal (IANS) – CGA accounts, Apr–Oct FY27",
+      "source_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "NSO, Q2 FY27: government final consumption expenditure fell 0.9% while GDP grew 7.9%.",
+      "source_name": "Business Standard – NSO Q2 FY27 GDP estimates",
+      "source_url": "https://www.business-standard.com/s/2gAuT5A",
+      "when": "30 Nov 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "Is the government on pace?",
+    "intro": "All amounts in ₹ lakh crore. A simple straight-line check; real receipts and spending are lumpy.",
+    "columns": [
+      "Measure",
+      "₹ lakh crore",
+      "Note"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Full-year deficit target (Budget Estimate)",
+        "cells": [
+          "16.96",
+          "4.3% of GDP"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Used in April–October (reported ₹9,54,370 crore)",
+        "calc": {
+          "type": "multiply",
+          "base": 16.96,
+          "factors": [
+            0.563
+          ],
+          "dp": 2,
+          "expect": [
+            9.55
+          ]
+        },
+        "cells": [
+          "9.55",
+          "56.3% of target"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "'Even pace' after 7 of 12 months",
+        "calc": {
+          "type": "multiply",
+          "base": 16.96,
+          "factors": [
+            0.5833333333333334
+          ],
+          "dp": 2,
+          "expect": [
+            9.89
+          ]
+        },
+        "cells": [
+          "9.89",
+          "58.3% of target"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Left for November–March if the target holds",
+        "calc": {
+          "type": "subtract",
+          "a": 16.96,
+          "b": 9.5437,
+          "dp": 2,
+          "expect": [
+            7.42
+          ]
+        },
+        "cells": [
+          "7.42",
+          "≈ 1.48 a month"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Average deficit per month so far",
+        "calc": {
+          "type": "divide",
+          "numerators": [
+            9.5437
+          ],
+          "denominator": 7,
+          "dp": 2,
+          "expect": [
+            1.36
+          ]
+        },
+        "cells": [
+          "1.36",
+          "per month, Apr–Oct"
+        ]
+      }
+    ],
+    "takeaway": "The government has used slightly less than an even share of its annual deficit, so the target is reachable — unless subsidies overshoot or tax growth slows in the last quarter."
+  },
+  "gd_lines": [
+    "India's fiscal deficit is on pace, but composition matters: capex is on track while energy and fertiliser subsidies are the risk.",
+    "A ratio target helps in inflationary times — high nominal growth makes 4.3% of GDP easier to hit even if the rupee amount rises.",
+    "This year fiscal and monetary policy pull in the same direction: restraint in government consumption plus rate hikes."
+  ],
+  "caveats": [
+    "Monthly fiscal data is cumulative and lumpy; tax inflows bunch in quarter-end months.",
+    "Absolute values are from CGA as reported by IANS; the ₹16.96 lakh crore BE comes from the same report."
+  ],
+  "related": [
+    "fiscal_deficit_abs",
+    "capex_pct_be",
+    "net_tax_revenue",
+    "gsec_10y_yield",
+    "fiscal_deficit_target_gdp"
+  ],
+  "ai_assisted": true
+}

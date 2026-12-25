@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "indicator_id": "bank_rate",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The rate at which RBI lends to banks without repo collateral. It is aligned with the MSF rate and used mainly to calculate penal interest on shortfalls in reserve requirements.",
+  "how_to_read": [
+    "It moves with the MSF rate; it is not a separate policy signal."
+  ],
+  "why_it_matters": "Mostly technical — the repo rate is the signal to watch.",
+  "related": [
+    "msf_rate",
+    "repo_rate"
+  ],
+  "ai_assisted": true
+}

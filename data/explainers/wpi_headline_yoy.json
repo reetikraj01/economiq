@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "indicator_id": "wpi_headline_yoy",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Wholesale Price Index (WPI) inflation measures the year-on-year change in prices at the first point of bulk sale — what producers and traders pay — for primary articles (food, minerals, crude oil), fuel and power, and manufactured products. It excludes services. The Ministry of Commerce publishes it monthly (base 2022-23).",
+  "analogy": "CPI is what you pay at the shop; WPI is roughly what the shop and the factory paid before you.",
+  "how_it_works": [
+    "Global crude, metal and commodity prices plus the rupee → wholesale input costs",
+    "Higher input costs squeeze producers' margins",
+    "Firms pass part of the cost on to consumers over a few months → CPI, especially goods",
+    "Some of the shock is absorbed by the government (fuel taxes, fertiliser subsidies) or by company profits"
+  ],
+  "how_to_read": [
+    "WPI far above CPI means firms are absorbing costs: expect either margin pressure in company results or later retail price rises.",
+    "Read the components: fuel & power (14.11% weight), the food index (24.99%), and manufactured products (the largest group).",
+    "WPI reacts more to global commodity prices and the rupee than CPI does."
+  ],
+  "reading": {
+    "value": 11.92,
+    "period": "Nov 2026",
+    "headline": "11.92% in Nov 2026, easing from 12.29% in October — the highest readings of the new 2022-23 series.",
+    "text": "The surge is mainly energy: fuel & power inflation is 31.22%, and crude petroleum & natural gas prices are about 52% above a year ago after the West Asia conflict lifted oil prices and weakened the rupee. Brent fell roughly $20 a barrel by mid-November, which is why WPI eased slightly. WPI inflation has averaged 10.43% in April–November, against −0.30% a year earlier."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Company margins are under pressure: wholesale input costs are rising about twice as fast as consumer prices, which should show in Q3 FY27 results of oil-, chemical- and metal-intensive businesses.",
+        "type": "expected"
+      },
+      {
+        "text": "Part of this will reach retail prices with a lag — one reason RBI projects CPI inflation above 6% in Q3.",
+        "type": "expected",
+        "ev": [
+          "e8"
+        ]
+      },
+      {
+        "text": "Government finances: costlier imported energy and fertiliser raise subsidy bills — fertiliser and LPG subsidies are flagged as a risk to the fiscal deficit target.",
+        "type": "observed",
+        "ev": [
+          "e7"
+        ]
+      },
+      {
+        "text": "High wholesale prices inflate nominal GDP and some tax collections, even as real activity is unchanged.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Diesel for pumps and tractors and transport to mandis cost more, squeezing farm margins.",
+        "type": "expected"
+      },
+      {
+        "text": "Fertiliser prices to farmers are largely controlled (urea), so the government absorbs much of the shock through subsidy rather than farmers paying more.",
+        "type": "expected"
+      },
+      {
+        "text": "WPI food inflation of 8.55% signals continued pressure on village retail food prices.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Manufacturers, especially MSMEs with little pricing power, face higher raw material and energy bills.",
+        "type": "expected"
+      },
+      {
+        "text": "Logistics costs rise, lifting delivery costs for e-commerce and quick commerce.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "WPI inflation 11.92% in November 2026 (index 113.6, base 2022-23); fuel & power, with a 14.11% weight, at 31.22%.",
+      "source_name": "Free Press Journal – WPI, Nov 2026",
+      "source_url": "https://freepressjournal.in/business/wpi-eases-to-1192-in-nov-as-fuel-manufactured-product-prices-drive-moderation",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "Fuel & power inflation eased from 32.84% to 31.22%, mainly on lower inflation in crude petroleum and natural gas.",
+      "source_name": "Swarajya – WPI, Nov 2026",
+      "source_url": "https://swarajyamag.com/economy/indias-wholesale-inflation-eases-to-1192-per-cent-in-november-as-fuel-and-manufacturing-price-pressures-moderate",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Crude petroleum & natural gas: 51.92% in November against 70.80% in October.",
+      "source_name": "Lapaas Voice – WPI fuel components, Nov 2026",
+      "source_url": "https://lapaasvoice.com/indias-wholesale-inflation-falls-to-11-92-in-november-as-fuel-costs-ease/",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "The WPI food index (24.99% weight) recorded 8.55% inflation in November.",
+      "source_name": "Business Today – WPI, Nov 2026",
+      "source_url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "April–November FY27 WPI inflation averaged 10.43% against −0.30% a year earlier.",
+      "source_name": "The Policy Edge – WPI release summary, Nov 2026",
+      "source_url": "https://www.policyedge.in/p/wholesale-inflation-eases-to-1192-in-november-2026-as-fuel-pressure-persists",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "research",
+      "text": "Brickwork Ratings noted Brent had fallen by about $20 a barrel by mid-November, which, if sustained, should ease WPI and later CPI; India Ratings tied fuel inflation to the prolonged West Asia crisis.",
+      "source_name": "The Pioneer (Brickwork Ratings commentary), 17 Nov 2026",
+      "source_url": "https://www.brickworkratings.com/media/ThePioneer-17Nov2026.pdf",
+      "when": "17 Nov 2026"
+    },
+    {
+      "id": "e7",
+      "kind": "observed",
+      "text": "CGA data coverage flags higher-than-budgeted fertiliser and LPG subsidies as a risk to the FY27 fiscal deficit.",
+      "source_name": "Free Press Journal (IANS) – CGA accounts, Apr–Oct FY27",
+      "source_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e8",
+      "kind": "rbi_view",
+      "text": "RBI projects CPI inflation at 6.3% in Q3 and 6.1% in Q4 FY27.",
+      "source_name": "RBI – Monetary Policy Statement (MPC resolution), 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "How a wholesale shock reaches a product's costs",
+    "intro": "Take ₹100 of a manufacturer's input costs split across the three WPI groups (illustrative split, not official weights) and apply each group's November 2026 inflation.",
+    "columns": [
+      "Input cost item",
+      "Nov 2025",
+      "Nov 2026",
+      "Change"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Fuel & power: ₹15 (+31.22%)",
+        "calc": {
+          "type": "grow",
+          "amount": 15,
+          "pcts": [
+            0,
+            31.22
+          ],
+          "dp": 2,
+          "expect": [
+            15,
+            19.68
+          ]
+        },
+        "cells": [
+          "₹15.00",
+          "₹19.68",
+          "+₹4.68"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Manufactured inputs: ₹60 (+9.05%)",
+        "calc": {
+          "type": "grow",
+          "amount": 60,
+          "pcts": [
+            0,
+            9.05
+          ],
+          "dp": 2,
+          "expect": [
+            60,
+            65.43
+          ]
+        },
+        "cells": [
+          "₹60.00",
+          "₹65.43",
+          "+₹5.43"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Primary articles: ₹25 (+9.35%)",
+        "calc": {
+          "type": "grow",
+          "amount": 25,
+          "pcts": [
+            0,
+            9.35
+          ],
+          "dp": 2,
+          "expect": [
+            25,
+            27.34
+          ]
+        },
+        "cells": [
+          "₹25.00",
+          "₹27.34",
+          "+₹2.34"
+        ]
+      }
+    ],
+    "takeaway": "The same inputs now cost about ₹112.45 instead of ₹100. If the firm cannot raise its selling price, its margin absorbs that ₹12.45."
+  },
+  "gd_lines": [
+    "A 12% WPI with 6% CPI tells you corporate India is absorbing an energy shock in its margins — watch Q3 results.",
+    "WPI is India's imported-inflation gauge: oil, the rupee and global metals show up here first.",
+    "When wholesale inflation stays far above retail for months, either margins crack or retail prices follow."
+  ],
+  "caveats": [
+    "The 2022-23 base WPI is not strictly comparable with the old 2011-12 series; the year-ago −0.32% (Nov 2025) was on the old base."
+  ],
+  "related": [
+    "wpi_fuel_power_yoy",
+    "wpi_food_index_yoy",
+    "wpi_manufactured_yoy",
+    "cpi_combined_yoy",
+    "inr_usd"
+  ],
+  "ai_assisted": true
+}

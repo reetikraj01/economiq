@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "wpi_manufactured_yoy",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "WPI inflation for manufactured products — the largest WPI group (processed food, chemicals, metals, textiles, machinery).",
+  "how_to_read": [
+    "It is close to 'core' wholesale inflation and shows input-cost pressure for industry.",
+    "Compare with the PMI's input and output price readings."
+  ],
+  "why_it_matters": "It signals pressure on company margins and future retail prices of goods.",
+  "related": [
+    "wpi_headline_yoy",
+    "pmi_manufacturing",
+    "cpi_core_yoy"
+  ],
+  "ai_assisted": true
+}

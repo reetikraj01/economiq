@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "indicator_id": "plfs_ur_cws",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The unemployment rate (UR) is the share of people in the labour force — working or actively looking for work — who could not find work. The monthly PLFS figure uses Current Weekly Status (CWS): a person counts as unemployed if they did not work even one hour in the reference week but sought or were available for work. It covers people aged 15 and above.",
+  "analogy": "Of every 100 people who want a job this week, how many could not get even one hour of work?",
+  "how_it_works": [
+    "Population aged 15+ → labour force (LFPR) = working + seeking work",
+    "Worker population ratio (WPR) = share of the population actually working",
+    "Unemployment rate = unemployed ÷ labour force",
+    "A low UR with low participation can hide discouraged people who stopped looking"
+  ],
+  "how_to_read": [
+    "Read UR with LFPR and WPR: a falling UR is good news only if WPR is also rising.",
+    "The CWS definition is strict — one hour of work in a week counts as employed — so it understates underemployment.",
+    "Urban UR is more meaningful for formal job markets; rural UR is low partly because family farms and self-employment absorb workers.",
+    "Monthly PLFS estimates are recent (from 2025); compare with the same month a year earlier rather than the previous month."
+  ],
+  "reading": {
+    "value": 4.7,
+    "period": "Nov 2026",
+    "headline": "4.7% in Nov 2026 — unchanged from a year earlier and the lowest in 12 months.",
+    "text": "Rural unemployment is 3.9% and urban 6.3% (down from 4.2% and 6.7% a year ago). Labour force participation rose to 56.3% and the worker population ratio to 53.7%, so more people are both looking for and finding work. Strong growth is showing up in jobs, though not dramatically."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "A stable, low unemployment rate alongside rising participation supports household incomes and consumption.",
+        "type": "observed",
+        "ev": [
+          "e1",
+          "e2"
+        ]
+      },
+      {
+        "text": "A tight labour market can push up wages and services inflation — one more thing RBI watches.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Rural unemployment fell to 3.9%, but low rural unemployment often reflects work on family farms or low-paid casual work — underemployment is the bigger issue.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "A weak monsoon and slow rabi sowing reduce farm workdays; demand for MGNREGA work usually rises in such years.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Urban unemployment of 6.3% is higher, especially among young and educated job-seekers; manufacturing hiring helps.",
+        "type": "observed",
+        "ev": [
+          "e1",
+          "e3"
+        ]
+      },
+      {
+        "text": "Higher EMIs and inflation weigh more heavily on urban households if job growth slows.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "PLFS, November 2026 (CWS, age 15+): unemployment 4.7%; LFPR 56.3%; WPR 53.7%; rural UR 3.9%; urban UR 6.3%.",
+      "source_name": "MoSPI – PLFS Monthly Bulletin, Nov 2026",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf",
+      "when": "15 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "PLFS, November 2025 (stored in this dashboard): unemployment 4.7%; LFPR 55.8%; rural UR 4.2%; urban UR 6.7%.",
+      "source_name": "MoSPI – PLFS Monthly Bulletin, Nov 2026",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf",
+      "when": "Bulletin series"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "The November 2026 manufacturing PMI reported faster hiring, including technical and quality-assurance roles.",
+      "source_name": "Free Press Journal – Manufacturing PMI, Nov 2026",
+      "source_url": "https://www.freepressjournal.in/business/indias-manufacturing-pmi-climbs-to-9-month-high-of-557-robust-demand-powers-factory-momentum",
+      "when": "1 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "Rebuilding the unemployment rate from LFPR and WPR",
+    "intro": "Start with 1,000 people aged 15+ and apply the November 2026 rates.",
+    "columns": [
+      "Step",
+      "Result"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "In the labour force (LFPR 56.3%)",
+        "calc": {
+          "type": "multiply",
+          "base": 1000,
+          "factors": [
+            0.563
+          ],
+          "expect": [
+            563
+          ]
+        },
+        "cells": [
+          "563 people"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Actually working (WPR 53.7%)",
+        "calc": {
+          "type": "multiply",
+          "base": 1000,
+          "factors": [
+            0.537
+          ],
+          "expect": [
+            537
+          ]
+        },
+        "cells": [
+          "537 people"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Unemployed = labour force − working",
+        "calc": {
+          "type": "subtract",
+          "a": 563,
+          "b": 537,
+          "expect": [
+            26
+          ]
+        },
+        "cells": [
+          "26 people"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Unemployment rate = unemployed ÷ labour force",
+        "calc": {
+          "type": "ur_from",
+          "lfpr": 56.3,
+          "wpr": 53.7,
+          "expect": [
+            4.62
+          ]
+        },
+        "cells": [
+          "4.62%"
+        ]
+      }
+    ],
+    "takeaway": "This gives about 4.6%, close to the reported 4.7% — the small difference comes from rounding in the published LFPR and WPR."
+  },
+  "gd_lines": [
+    "India's unemployment rate is low at 4.7%, but the real issue is job quality — underemployment and low-wage informal work.",
+    "Read UR with LFPR: rising participation with a stable UR is genuinely good news.",
+    "Urban youth unemployment, not the headline rate, is the number that matters most for policy."
+  ],
+  "caveats": [
+    "Monthly PLFS estimates have a short history; seasonal patterns are not yet well established.",
+    "Figures as reported from the MoSPI bulletin via PTI."
+  ],
+  "related": [
+    "plfs_lfpr_cws",
+    "plfs_wpr_cws",
+    "plfs_ur_rural_cws",
+    "plfs_ur_urban_cws",
+    "gdp_real_growth"
+  ],
+  "ai_assisted": true
+}

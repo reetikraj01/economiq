@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "articles": [
+    {
+      "article_id": "a_6936d6c52fdc",
+      "headline": "Rupee falls 2 paise to close at 92.40 against US dollar",
+      "publisher": "ThePrint (PTI)",
+      "article_url": "https://theprint.in/economy/rupee-falls-2-paise-to-close-at-92-40-against-us-dollar/3132935/",
+      "canonical_url": "https://theprint.in/economy/rupee-falls-2-paise-to-close-at-92-40-against-us-dollar/3132935",
+      "publication_timestamp": "2026-12-21T17:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "The rupee ended at 92.40 per dollar, slipping for a fourth session on firm crude prices, a strong dollar and weak equities.",
+      "key_figures": [
+        "₹92.40/US$",
+        "Dollar index ~106.3"
+      ],
+      "business_implications": "A weaker rupee raises landed costs of crude, edible oils and fertilisers – watch fertiliser subsidy needs and FMCG input costs.",
+      "related_companies": [],
+      "related_sectors": [
+        "energy",
+        "fmcg"
+      ],
+      "importance_score": 68,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_320e3fa10133",
+      "headline": "India's forex reserves rise $3.45 billion to $702 billion, end four-week decline",
+      "publisher": "DD India",
+      "article_url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/",
+      "canonical_url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline",
+      "publication_timestamp": "2026-12-18T19:27:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "Reserves rose to $702.04 bn in the week to 11 December, ending a four-week slide. They remain well below September's record $785.7 bn, which had been lifted by a special diaspora deposit swap.",
+      "key_figures": [
+        "Reserves $702.04 bn",
+        "FCA $583.71 bn",
+        "Record $785.71 bn (4 Sep 2026)"
+      ],
+      "business_implications": "RBI still has a large buffer to smooth rupee volatility, but the drawdown since September shows it has been defending the currency.",
+      "related_companies": [],
+      "related_sectors": [
+        "bfsi"
+      ],
+      "importance_score": 70,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_5d405879a05e",
+      "headline": "India's unemployment rate eases to 4.7 pc in Nov: Govt data",
+      "publisher": "People Matters (PTI)",
+      "article_url": "https://www.peoplematters.in/news/recruiting-and-onboarding/indias-unemployment-rate-eases-to-47-pc-in-nov-govt-data-53972",
+      "canonical_url": "https://peoplematters.in/news/recruiting-and-onboarding/indias-unemployment-rate-eases-to-47-pc-in-nov-govt-data-53972",
+      "publication_timestamp": "2026-12-15T18:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "employment",
+      "summary": "PLFS monthly data show unemployment (15+, CWS) easing to 4.7% in November from 4.9%, with labour-force participation up to 56.3%. Rural unemployment fell to 3.9% and urban to 6.3%.",
+      "key_figures": [
+        "Unemployment 4.7%",
+        "LFPR 56.3%",
+        "Rural UR 3.9%",
+        "Urban UR 6.3%"
+      ],
+      "business_implications": "Rabi sowing lifted rural work; the rate is unchanged from a year earlier, so the improvement is seasonal more than structural.",
+      "related_companies": [],
+      "related_sectors": [
+        "agri",
+        "csr_development"
+      ],
+      "importance_score": 66,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_5413e90dbbee",
+      "headline": "India's Merchandise Trade Deficit Widens to USD 49.63 Billion in November",
+      "publisher": "KNN India",
+      "article_url": "https://knnindia.co.in/news/newsdetails/sectors/indias-merchandise-trade-deficit-widens-to-usd-4963-billion-in-november",
+      "canonical_url": "https://knnindia.co.in/news/newsdetails/sectors/indias-merchandise-trade-deficit-widens-to-usd-4963-billion-in-november",
+      "publication_timestamp": "2026-12-14T17:23:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "trade",
+      "summary": "The goods trade deficit hit a record $49.63 bn in November (from $39.88 bn), driven by petroleum, gold, silver and electronics imports. Services exports partly cushioned the overall gap.",
+      "key_figures": [
+        "Merchandise deficit $49.63 bn (record)",
+        "Combined deficit $33.54 bn",
+        "Imports (goods+services) +41.5% YoY"
+      ],
+      "business_implications": "A wider current-account gap adds pressure on the rupee and imported inflation (edible oil, fertiliser, crude). Exporters benefit from rupee weakness; importers and OMCs lose.",
+      "related_companies": [
+        "bpcl"
+      ],
+      "related_sectors": [
+        "energy",
+        "manufacturing"
+      ],
+      "importance_score": 82,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_7a23f8b7d6cb",
+      "headline": "Retail inflation based on Consumer Price Index in November, 2026 is 6.17%",
+      "publisher": "Press Information Bureau (MoSPI)",
+      "article_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348",
+      "canonical_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348",
+      "publication_timestamp": "2026-12-14T16:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "Headline CPI inflation (base 2024) rose to 6.17% in November from 6.09% in October – above the RBI's 6% upper tolerance for a second month. Food inflation reached 9.04%, and rural inflation (6.74%) ran well ahead of urban (5.46%).",
+      "key_figures": [
+        "CPI 6.17%",
+        "Food (CFPI) 9.04%",
+        "Rural 6.74%",
+        "Urban 5.46%"
+      ],
+      "business_implications": "Rural inflation above urban squeezes rural real incomes – watch FMCG mass-brand volumes and down-trading. Keeps the RBI in tightening mode into the February 2027 meeting.",
+      "related_companies": [],
+      "related_sectors": [
+        "fmcg",
+        "agri",
+        "bfsi"
+      ],
+      "importance_score": 92,
+      "verification_status": "official_source",
+      "source_tier": 1,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_6fe9de5a7d7b",
+      "headline": "Wholesale inflation eases to 11.92% in November from 12.29% in October",
+      "publisher": "DD India",
+      "article_url": "https://ddindia.co.in/2026/12/wholesale-inflation-eases-to-11-92-in-november-from-12-29-in-october/",
+      "canonical_url": "https://ddindia.co.in/2026/12/wholesale-inflation-eases-to-11-92-in-november-from-12-29-in-october",
+      "publication_timestamp": "2026-12-14T12:59:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "WPI inflation (base 2022-23) eased to 11.92% in November, with fuel and power still above 31% and manufactured products near 9%. The WPI food index was 8.55%.",
+      "key_figures": [
+        "WPI 11.92%",
+        "Fuel & power 31.22%",
+        "Manufactured 9.05%",
+        "Food index 8.55%"
+      ],
+      "business_implications": "Input-cost pressure remains severe for manufacturers; FMCG and food processors face margin squeeze unless they take price increases, which risks volume.",
+      "related_companies": [],
+      "related_sectors": [
+        "manufacturing",
+        "fmcg",
+        "energy"
+      ],
+      "importance_score": 80,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_475fb4c058e1",
+      "headline": "Blinkit vs Zepto vs Instamart: Who gets the most orders from each dark store",
+      "publisher": "Business Today",
+      "article_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+      "canonical_url": "https://businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12",
+      "publication_timestamp": "2026-12-12T06:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "quick_commerce",
+      "summary": "A scorecard ahead of New Year's Eve: Blinkit leads on orders and store count, Zepto on orders per store, and only Blinkit reports positive adjusted EBITDA among the three.",
+      "key_figures": [
+        "Order share: Blinkit 46.6%, Zepto 32.5%, Instamart 20.9%",
+        "Dark stores (Mar 2026): Blinkit 2,243, Instamart 1,143, Zepto 1,139"
+      ],
+      "business_implications": "Scale and density are deciding profitability. For FMCG brands, quick commerce is now a must-win channel with its own pack sizes and trade terms.",
+      "related_companies": [
+        "eternal-blinkit",
+        "zepto",
+        "swiggy-instamart"
+      ],
+      "related_sectors": [
+        "quick_commerce",
+        "fmcg",
+        "retail"
+      ],
+      "importance_score": 74,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_4e4455b28320",
+      "headline": "Bank credit grows 19.3% year-on-year till mid-November 2026: RBI report",
+      "publisher": "All India Radio News",
+      "article_url": "https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report/",
+      "canonical_url": "https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report",
+      "publication_timestamp": "2026-12-04T20:31:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "banking",
+      "summary": "RBI data show bank credit up 19.3% year on year as of 15 November against 16.4% deposit growth; M3 money supply grew 16.2%.",
+      "key_figures": [
+        "Credit +19.3%",
+        "Deposits +16.4%",
+        "M3 +16.2%"
+      ],
+      "business_implications": "A 3-point credit–deposit gap keeps banks competing for deposits; liquidity-light banks and NBFCs face higher funding costs.",
+      "related_companies": [
+        "icici-bank",
+        "axis-bank",
+        "idfc-first-bank"
+      ],
+      "related_sectors": [
+        "bfsi"
+      ],
+      "importance_score": 66,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_c876152e133e",
+      "headline": "Monetary Policy Statement, 2026-27: Resolution of the MPC, December 2 to 4, 2026",
+      "publisher": "Reserve Bank of India",
+      "article_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "canonical_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "publication_timestamp": "2026-12-04T10:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "banking",
+      "summary": "The MPC raised the repo rate by 50 bp to 6.00% and kept its 'calibrated tightening' stance. It lifted its FY27 inflation projection to 5.3% and its growth projection to 7.5%.",
+      "key_figures": [
+        "Repo 6.00% (+50 bp)",
+        "SDF 5.75%, MSF 6.25%",
+        "CPI FY27 proj. 5.3%",
+        "GDP FY27 proj. 7.5%",
+        "Vote 5–1"
+      ],
+      "business_implications": "Second hike in two meetings. Repo-linked loan rates reset higher; NBFCs and MFIs face costlier funding; deposit rates likely to stay elevated as banks chase funds.",
+      "related_companies": [
+        "icici-bank",
+        "axis-bank",
+        "idfc-first-bank",
+        "lt-finance"
+      ],
+      "related_sectors": [
+        "bfsi"
+      ],
+      "importance_score": 95,
+      "verification_status": "official_source",
+      "source_tier": 1,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_9d68b68b2206",
+      "headline": "India's services activity hits five-month high but hiring stalls, PMI shows",
+      "publisher": "Deccan Herald (Reuters)",
+      "article_url": "https://www.deccanherald.com/business/indias-services-activity-hits-five-month-high-but-hiring-stalls-pmi-shows-4240397",
+      "canonical_url": "https://deccanherald.com/business/indias-services-activity-hits-five-month-high-but-hiring-stalls-pmi-shows-4240397",
+      "publication_timestamp": "2026-12-03T14:18:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "The final services PMI rose to 56.0 in November, overturning a flash estimate that had shown a dip; the composite index reached a five-month high of 56.6.",
+      "key_figures": [
+        "Services PMI 56.0",
+        "Composite 56.6"
+      ],
+      "business_implications": "Activity is firm but hiring has stalled – a soft spot for urban discretionary demand.",
+      "related_companies": [],
+      "related_sectors": [
+        "technology"
+      ],
+      "importance_score": 52,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_645f8ec8c577",
+      "headline": "Quick commerce industry turns capital intensive amid rising demand",
+      "publisher": "Asianet Newsable (ANI)",
+      "article_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc",
+      "canonical_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc",
+      "publication_timestamp": "2026-12-02T12:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "quick_commerce",
+      "summary": "Citing UBS research, a Rubix report says the capex per dark store at Blinkit and Instamart has risen to about ₹2.5 crore as players build larger, more automated stores; the market opportunity is put at $65–70 bn by 2030.",
+      "key_figures": [
+        "Capex per dark store ~₹2.5 crore (UBS)",
+        "$65–70 bn opportunity by 2030 (forecast)"
+      ],
+      "business_implications": "Higher fixed costs raise the bar for new entrants and favour well-funded players; expect consolidation pressure on smaller platforms.",
+      "related_companies": [
+        "eternal-blinkit",
+        "swiggy-instamart"
+      ],
+      "related_sectors": [
+        "quick_commerce",
+        "retail"
+      ],
+      "importance_score": 60,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_a0a8232c79c1",
+      "headline": "Amul hikes pay for milk producers by Rs. 20 per Kg fat",
+      "publisher": "DeshGujarat",
+      "article_url": "https://deshgujarat.com/2026/12/02/amul-hikes-pay-for-milk-producers-by-rs-20-per-kg-fat/",
+      "canonical_url": "https://deshgujarat.com/2026/12/02/amul-hikes-pay-for-milk-producers-by-rs-20-per-kg-fat",
+      "publication_timestamp": "2026-12-02T00:00:00+05:30",
+      "publication_time_precision": "date",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "agriculture",
+      "summary": "Amul Dairy (Kaira union, Anand) raised its milk procurement price by ₹20 per kg of fat from 1 December 2026.",
+      "key_figures": [
+        "+₹20 per kg fat",
+        "Effective 1 Dec 2026"
+      ],
+      "business_implications": "Cooperatives are passing November's consumer price hike back to farmers – a live example of the cooperative model's farmer-share logic, useful for IRMA interviews.",
+      "related_companies": [
+        "amul-gcmmf"
+      ],
+      "related_sectors": [
+        "dairy",
+        "agri"
+      ],
+      "importance_score": 76,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_ce9169bfb4a9",
+      "headline": "India's manufacturing activity reaches nine-month high in November",
+      "publisher": "All India Radio News",
+      "article_url": "https://newsonair.gov.in/indias-manufacturing-activity-reaches-nine-month-high-in-november/",
+      "canonical_url": "https://newsonair.gov.in/indias-manufacturing-activity-reaches-nine-month-high-in-november",
+      "publication_timestamp": "2026-12-01T16:11:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "The HSBC India Manufacturing PMI rose to 55.7 in November from 54.7, the highest since February, on stronger demand and supply conditions.",
+      "key_figures": [
+        "Manufacturing PMI 55.7"
+      ],
+      "business_implications": "Factory demand remains firm despite rate hikes – supportive for industrial lenders and B2B platforms such as OfBusiness.",
+      "related_companies": [
+        "ofbusiness"
+      ],
+      "related_sectors": [
+        "manufacturing"
+      ],
+      "importance_score": 58,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_ae3a8632ae19",
+      "headline": "India's Fiscal Deficit At ₹9.54 Lakh Crore In April-October, Reaches 56.3 Per Cent Of FY27 Target",
+      "publisher": "Free Press Journal (IANS)",
+      "article_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
+      "canonical_url": "https://freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
+      "publication_timestamp": "2026-11-30T18:03:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "policy",
+      "summary": "The Centre used 56.3% of its full-year deficit target in seven months, against 52.6% a year earlier, as spending ran ahead of tax receipts.",
+      "key_figures": [
+        "Deficit ₹9.54 lakh crore",
+        "56.3% of BE (52.6% last year)",
+        "Target 4.3% of GDP"
+      ],
+      "business_implications": "Higher fertiliser and LPG subsidies (from the energy shock) are the main fiscal risk; watch for capex compression in Q4 if receipts disappoint.",
+      "related_companies": [],
+      "related_sectors": [
+        "infrastructure",
+        "agri"
+      ],
+      "importance_score": 70,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_6b78b0cc5d06",
+      "headline": "India's factory output grows 13.2% in October 2026 as manufacturing rises 14.3% YoY",
+      "publisher": "Business Today",
+      "article_url": "https://www.businesstoday.in/india/story/indias-factory-output-grows-13-2-in-october-2026-as-manufacturing-rises-14-3-yoy-570344-2026-11-30",
+      "canonical_url": "https://businesstoday.in/india/story/indias-factory-output-grows-13-2-in-october-2026-as-manufacturing-rises-14-3-yoy-570344-2026-11-30",
+      "publication_timestamp": "2026-11-30T18:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "IIP growth jumped to 13.2% in October from 6.3% in September, helped by festive demand and a very low base (October 2025 had contracted). Mining remained negative.",
+      "key_figures": [
+        "IIP 13.2%",
+        "Manufacturing 14.3%",
+        "Electricity 21%",
+        "Apr–Oct 7.6%"
+      ],
+      "business_implications": "Treat the spike with caution: economists expect a taper in November as the base turns adverse. Capital goods and consumer durables grew strongly.",
+      "related_companies": [],
+      "related_sectors": [
+        "manufacturing",
+        "automobile"
+      ],
+      "importance_score": 72,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_40bdb1e588ea",
+      "headline": "India GDP grows 7.9% in Q2 FY27 as manufacturing, services stay strong",
+      "publisher": "Business Standard",
+      "article_url": "https://www.business-standard.com/s/2gAuT5A",
+      "canonical_url": "https://business-standard.com/s/2gAuT5A",
+      "publication_timestamp": "2026-11-30T16:12:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "macro",
+      "summary": "Real GDP grew 7.9% in July–September, up from 7.8% in the June quarter. Manufacturing grew 9.3% and construction 9.8%, while agriculture slowed to 2.1% amid the deficient monsoon.",
+      "key_figures": [
+        "GDP 7.9%",
+        "GVA 7.8%",
+        "Manufacturing 9.3%",
+        "Agriculture 2.1%",
+        "GFCF 10.4%"
+      ],
+      "business_implications": "A growth–inflation mix of strong growth and weak farm output strengthened the case for the December hike. A weak farm sector is a risk for rural consumption in H2.",
+      "related_companies": [],
+      "related_sectors": [
+        "manufacturing",
+        "agri",
+        "infrastructure"
+      ],
+      "importance_score": 85,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_49ccccb3ca61",
+      "headline": "Final estimates 2025-26 and First Advance Estimates of kharif crops 2026-27 released",
+      "publisher": "Press Information Bureau (Ministry of Agriculture)",
+      "article_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093",
+      "canonical_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093",
+      "publication_timestamp": "2026-11-26T00:00:00+05:30",
+      "publication_time_precision": "date",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "agriculture",
+      "summary": "Kharif foodgrain output for 2026-27 is first estimated at 167.14 MT despite El Niño and a weak monsoon. That is above the five-year average but about 29 MT short of the 196.21 MT target, with rice, soybean and sugarcane lower.",
+      "key_figures": [
+        "Kharif foodgrain 167.14 MT",
+        "Rice 121.91 MT",
+        "Soybean 10.2 MT (−29%)",
+        "Oilseeds 23.9 MT"
+      ],
+      "business_implications": "Lower oilseed output means more edible-oil imports (AWL Agri Business, Adani-linked supply chains); weaker soybean hits feed costs for poultry (Godrej Agrovet). Food inflation risk persists.",
+      "related_companies": [
+        "awl-agri",
+        "godrej-agrovet",
+        "eid-parry"
+      ],
+      "related_sectors": [
+        "agri",
+        "food_processing"
+      ],
+      "importance_score": 78,
+      "verification_status": "official_source",
+      "source_tier": 1,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_eb5057e560a3",
+      "headline": "Milk Prices Rise by ₹4-₹8 a Litre as Supply Remains Tight Even During Winter Flush Season: CareEdge",
+      "publisher": "Moneylife",
+      "article_url": "https://www.moneylife.in/article/milk-prices-rise-by-48-a-litre-as-supply-remains-tight-even-during-winter-flush-season-careedge/82214.html",
+      "canonical_url": "https://moneylife.in/article/milk-prices-rise-by-48-a-litre-as-supply-remains-tight-even-during-winter-flush-season-careedge/82214.html",
+      "publication_timestamp": "2026-11-18T00:00:00+05:30",
+      "publication_time_precision": "date",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "agriculture",
+      "summary": "CareEdge Ratings says retail milk prices have risen by ₹4–8 per litre in FY27 across two rounds, as supply stays tight even in the winter flush season.",
+      "key_figures": [
+        "+₹4–8/l in FY27 (CareEdge)",
+        "Nov round: +₹2–6/l"
+      ],
+      "business_implications": "Tight milk supply after a weak monsoon (fodder stress) supports farmer prices but squeezes processors that cannot pass on costs.",
+      "related_companies": [
+        "heritage-foods",
+        "amul-gcmmf"
+      ],
+      "related_sectors": [
+        "dairy"
+      ],
+      "importance_score": 58,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_89fda8762c05",
+      "headline": "Amul raises milk prices by Rs 2-4 per litre from November 12",
+      "publisher": "Deccan Herald",
+      "article_url": "https://www.deccanherald.com/india/amul-raises-milk-prices-by-rs-2-4-per-litre-from-november-12-4214998",
+      "canonical_url": "https://deccanherald.com/india/amul-raises-milk-prices-by-rs-2-4-per-litre-from-november-12-4214998",
+      "publication_timestamp": "2026-11-11T21:00:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "fmcg",
+      "summary": "Amul and Mother Dairy raised pouch-milk prices by ₹2–4 per litre from 12 November, citing costlier fodder, cattle feed, packaging and fuel; Amul Taaza now costs ₹62/litre and Amul Gold ₹80/litre.",
+      "key_figures": [
+        "Amul Taaza ₹62/l (+₹2)",
+        "Amul Gold ₹80/l (+₹4)",
+        "Second hike of 2026 (first in May)"
+      ],
+      "business_implications": "Milk is a large CPI component; the hike feeds directly into food inflation. Dairy processors may see a mix shift towards value-added products.",
+      "related_companies": [
+        "amul-gcmmf",
+        "mother-dairy"
+      ],
+      "related_sectors": [
+        "dairy",
+        "fmcg"
+      ],
+      "importance_score": 64,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_5dff71553e54",
+      "headline": "Minimum Support Price for Rabi: Marketing Season 2027-28",
+      "publisher": "Press Information Bureau",
+      "article_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868",
+      "canonical_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868",
+      "publication_timestamp": "2026-10-29T11:06:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "agriculture",
+      "summary": "A PIB backgrounder on the rabi MSPs approved on 30 September: wheat rises ₹25 to ₹2,610 per quintal while oilseeds and pulses get bigger increases (mustard +₹413, masur +₹390, safflower +₹675).",
+      "key_figures": [
+        "Wheat ₹2,610/qtl (+₹25)",
+        "Mustard ₹6,613 (+₹413)",
+        "Payout ~₹90,962 crore"
+      ],
+      "business_implications": "The government is nudging farmers from wheat towards oilseeds and pulses to cut import dependence – relevant for edible-oil and agri-input firms.",
+      "related_companies": [
+        "coromandel",
+        "pi-industries"
+      ],
+      "related_sectors": [
+        "agri"
+      ],
+      "importance_score": 50,
+      "verification_status": "official_source",
+      "source_tier": 1,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    },
+    {
+      "article_id": "a_b27799b41ed9",
+      "headline": "HUL Q2 results: Net profit rises 4% to ₹2,790 crore, volume growth at 7%",
+      "publisher": "Business Standard",
+      "article_url": "https://www.business-standard.com/s/2gA9FdN",
+      "canonical_url": "https://business-standard.com/s/2gA9FdN",
+      "publication_timestamp": "2026-10-28T23:30:00+05:30",
+      "publication_time_precision": "time",
+      "collection_timestamp": "2026-12-23T16:20:00+05:30",
+      "category": "fmcg",
+      "summary": "Hindustan Unilever reported 15% underlying sales growth with 7% underlying volume growth in July–September 2026, led by Home Care; management saw rural demand improving quarter after quarter.",
+      "key_figures": [
+        "USG 15%",
+        "UVG 7%",
+        "Net profit ₹2,790 crore (+4%)",
+        "Home Care USG 22%"
+      ],
+      "business_implications": "Benchmark for FMCG demand: volume-led growth despite inflation suggests resilient mass consumption so far; watch whether price increases in H2 slow volumes.",
+      "related_companies": [
+        "hul"
+      ],
+      "related_sectors": [
+        "fmcg"
+      ],
+      "importance_score": 55,
+      "verification_status": "established_media",
+      "source_tier": 3,
+      "origin": "manual_research",
+      "is_recycled": false,
+      "recycled_reason": ""
+    }
+  ]
+}

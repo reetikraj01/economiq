@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "indicator_id": "inr_usd",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The rupee–dollar rate shows how many rupees one US dollar costs in the interbank market. A higher number means a weaker rupee. The rate is market-determined, but RBI intervenes — buying or selling dollars from its reserves — to curb excessive volatility.",
+  "analogy": "It is the price tag on a dollar. When the tag goes up, everything India buys in dollars costs more in rupees.",
+  "how_it_works": [
+    "Dollar demand (oil, gold and electronics imports; foreign investors leaving) vs dollar supply (exports, remittances, FDI, foreign investors arriving)",
+    "More demand than supply → the rupee weakens",
+    "RBI sells dollars from its reserves to slow the fall — which also drains rupee liquidity from banks",
+    "A weaker rupee makes imports (oil, edible oil, fertiliser, electronics) costlier → inflation; exporters earn more rupees"
+  ],
+  "how_to_read": [
+    "Look at the trend and volatility, not a single day: RBI targets disorderly moves, not a level.",
+    "Read it with forex reserves and the trade deficit to see the pressure behind the move.",
+    "A 1% weaker rupee raises the rupee cost of every dollar-priced import by about 1%."
+  ],
+  "reading": {
+    "value": 92.4,
+    "period": "21 Dec 2026",
+    "headline": "₹92.40 per dollar on 21 Dec 2026 — about 3% weaker than a year earlier (₹89.65), but well off the record lows near ₹97 earlier in 2026.",
+    "text": "The rupee hit record lows between May and October as the West Asia conflict pushed crude above $100 a barrel and foreign investors pulled money out. RBI sold dollars heavily and offered oil importers a special credit line. Cheaper oil since mid-October has helped the rupee recover, but November's record merchandise trade deficit of $49.6 billion shows the pressure has not gone away."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Imported inflation: crude oil, gold, electronics and edible oils cost more in rupees — part of why WPI inflation is near 12%.",
+        "type": "observed",
+        "ev": [
+          "e2"
+        ]
+      },
+      {
+        "text": "Exporters (IT services, pharma, engineering, textiles) earn more rupees per dollar, though rising input and freight costs eat into the gain for smaller firms.",
+        "type": "observed",
+        "ev": [
+          "e3",
+          "e5"
+        ]
+      },
+      {
+        "text": "RBI's dollar sales to defend the rupee reduced forex reserves and drained rupee liquidity from the banking system.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Companies with unhedged dollar loans see their repayment burden rise in rupee terms.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Fertiliser and edible-oil import bills rise — fertiliser mostly through a bigger government subsidy, edible oil directly in village kitchens.",
+        "type": "expected"
+      },
+      {
+        "text": "Farm exporters (rice, spices, marine products, cotton) become more competitive, supporting prices for exportable crops.",
+        "type": "expected"
+      },
+      {
+        "text": "Households receiving remittances from abroad — common in Kerala, UP and Bihar — get more rupees for every dollar or dirham sent home.",
+        "type": "observed",
+        "ev": [
+          "e6"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Imported electronics, foreign travel and overseas education become costlier for urban families.",
+        "type": "expected"
+      },
+      {
+        "text": "IT and export-oriented jobs benefit from better margins, while import-dependent manufacturing (electronics assembly, chemicals) faces higher costs.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "Interbank close: ₹92.40 per dollar on 21 December 2026 (₹89.65 on 22 December 2025).",
+      "source_name": "ThePrint (PTI) – rupee close, 21 Dec 2026",
+      "source_url": "https://theprint.in/economy/rupee-falls-2-paise-to-close-at-92-40-against-us-dollar/3132935/",
+      "when": "21 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "The rupee fell close to 8% in 2026 to a record low around ₹96.90, as crude prices rose and Strait of Hormuz disruptions intensified; exporters delayed converting dollars while importers rushed to hedge.",
+      "source_name": "Outlook Business – the rupee's 2026 slide",
+      "source_url": "https://www.outlookbusiness.com/economy-and-policy/rupee-nears-97-against-dollar-whats-driving-the-fall-and-how-india-is-fighting-back",
+      "when": "Oct 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "The rupee came close to its record low of ₹96.96 on 9 October, then gained about 2% the following week; the weak rupee was lifting exporters' revenue and raising costs for import-dependent firms.",
+      "source_name": "Trendlyne – the rupee's slide and corporate earnings",
+      "source_url": "https://trendlyne.com/posts/5904724/the-rupees-slide-costly-for-the-rbi-confusing-for-earnings",
+      "when": "Oct 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "Reuters: RBI spent billions of dollars to stabilise the currency, curbed speculative trading and offered a special credit line to oil importers to ease dollar demand.",
+      "source_name": "The Daily Star (Reuters) – India steadies the rupee, May 2026",
+      "source_url": "https://www.thedailystar.net/business/news/india-scrambles-steady-rupee-oil-shock-bites-4177641",
+      "when": "17 May 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "research",
+      "text": "Smaller exporters face surging input, freight and packaging costs, so depreciation no longer guarantees higher profits.",
+      "source_name": "Outlook Business – weak rupee and exporters",
+      "source_url": "https://www.outlookbusiness.com/economy-and-policy/weak-rupee-india-exporters-geopolitics-freight-costs-msmes",
+      "when": "2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "Bloomberg: with the rupee at record lows, UAE-based Indians got one of the best exchange rates in years for remittances; foreign investors had pulled nearly $20 billion from Indian equities in the first four months of 2026.",
+      "source_name": "Gulf News (Bloomberg) – rupee record low and remittances",
+      "source_url": "https://gulfnews.com/business/markets/indian-rupee-hits-new-record-below-26-as-oil-surge-boosts-uae-remittance-value-1.500538193",
+      "when": "May 2026"
+    },
+    {
+      "id": "e7",
+      "kind": "observed",
+      "text": "Merchandise trade deficit reached a record $49.63 billion in November 2026 as petroleum, gold, silver and electronics imports surged.",
+      "source_name": "KNN India (Reuters calculation) – merchandise trade, Nov 2026",
+      "source_url": "https://knnindia.co.in/news/newsdetails/sectors/indias-merchandise-trade-deficit-widens-to-usd-4963-billion-in-november",
+      "when": "14 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "What the rupee's move does to everyday dollar prices",
+    "intro": "Simple conversion at the two closing rates; ignores taxes, margins and hedging.",
+    "columns": [
+      "Item",
+      "At ₹89.65/$ (Dec 2025)",
+      "At ₹92.40/$ (Dec 2026)",
+      "Difference"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "One barrel of crude oil at $85",
+        "calc": {
+          "type": "multiply",
+          "base": 85,
+          "factors": [
+            89.65,
+            92.4
+          ],
+          "dp": 0,
+          "expect": [
+            7620,
+            7854
+          ]
+        },
+        "cells": [
+          "₹7,620",
+          "₹7,854",
+          "+₹234"
+        ]
+      },
+      {
+        "segment": "urban",
+        "label": "A $1,000 imported laptop or phone (before taxes)",
+        "calc": {
+          "type": "multiply",
+          "base": 1000,
+          "factors": [
+            89.65,
+            92.4
+          ],
+          "dp": 0,
+          "expect": [
+            89650,
+            92400
+          ]
+        },
+        "cells": [
+          "₹89,650",
+          "₹92,400",
+          "+₹2,750"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "A $500 remittance from a family member in the Gulf",
+        "calc": {
+          "type": "multiply",
+          "base": 500,
+          "factors": [
+            89.65,
+            92.4
+          ],
+          "dp": 0,
+          "expect": [
+            44825,
+            46200
+          ]
+        },
+        "cells": [
+          "₹44,825",
+          "₹46,200",
+          "+₹1,375"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "Basmati rice export earning $1,000 per tonne",
+        "calc": {
+          "type": "multiply",
+          "base": 1000,
+          "factors": [
+            89.65,
+            92.4
+          ],
+          "dp": 0,
+          "expect": [
+            89650,
+            92400
+          ]
+        },
+        "cells": [
+          "₹89,650",
+          "₹92,400",
+          "+₹2,750"
+        ]
+      }
+    ],
+    "takeaway": "The same 3.1% move is a cost for importers and a gain for exporters and remittance families — who wins depends on which side of the dollar you stand."
+  },
+  "gd_lines": [
+    "A weaker rupee is neither good nor bad in itself — but India is a net importer, so depreciation mostly adds to inflation and the oil bill.",
+    "RBI targets volatility, not a level: it spent reserves to slow the slide towards ₹97, not to reverse it.",
+    "For agribusiness, a weaker rupee helps rice, spice and marine exporters but raises the edible-oil and fertiliser import bill."
+  ],
+  "caveats": [
+    "Record-low levels come from news reports; intraday and closing records differ slightly (₹96.70–96.96 reported)."
+  ],
+  "related": [
+    "forex_reserves",
+    "merch_trade_deficit",
+    "wpi_fuel_power_yoy",
+    "repo_rate",
+    "current_account_balance"
+  ],
+  "ai_assisted": true
+}

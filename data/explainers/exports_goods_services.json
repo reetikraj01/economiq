@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "exports_goods_services",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The monthly value of goods exports plus estimated services exports.",
+  "how_to_read": [
+    "Services figures are estimates and get revised.",
+    "Goods exports matter for manufacturing jobs; services for IT and global capability centres."
+  ],
+  "why_it_matters": "Exports earn the dollars that pay for India's imports.",
+  "related": [
+    "merch_trade_deficit",
+    "inr_usd"
+  ],
+  "ai_assisted": true
+}

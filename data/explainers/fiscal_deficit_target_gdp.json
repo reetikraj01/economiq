@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "fiscal_deficit_target_gdp",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The full-year fiscal deficit target set in the Union Budget, as a percentage of GDP (4.3% for FY27).",
+  "how_to_read": [
+    "It is a ratio, so higher nominal GDP makes it easier to meet.",
+    "From FY27 the government's medium-term anchor is the debt-to-GDP ratio, with the annual deficit as the operating target."
+  ],
+  "why_it_matters": "It sets how much the Centre borrows and signals fiscal discipline to markets.",
+  "related": [
+    "fiscal_deficit_pct_be",
+    "gdp_nominal_growth"
+  ],
+  "ai_assisted": true
+}

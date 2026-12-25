@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "plfs_lfpr_cws",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Labour Force Participation Rate: the share of people aged 15+ who are working or looking for work.",
+  "how_to_read": [
+    "Rising LFPR means more people entering the job market, especially women.",
+    "Low female participation has long been India's biggest labour-market gap."
+  ],
+  "why_it_matters": "It shows how much of India's population is actually in the workforce.",
+  "related": [
+    "plfs_ur_cws",
+    "plfs_wpr_cws"
+  ],
+  "ai_assisted": true
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "indicator_id": "cpi_rural_yoy",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Rural CPI inflation tracks the price changes faced by households in villages, using a basket weighted by rural spending patterns. Food has a larger share in the rural basket than in the urban one, so rural inflation reacts more to food prices. The new 2024 series also covers rural housing for the first time.",
+  "analogy": "It answers one question: how much more does a village household pay this year for the same things it bought last year?",
+  "how_it_works": [
+    "Food, fuel, transport and other prices → rural household costs",
+    "Rural incomes (crop prices, wages, MGNREGA, transfers) set against these costs → real rural income",
+    "Real rural income → demand for FMCG, two-wheelers, tractors and rural housing"
+  ],
+  "how_to_read": [
+    "Compare with urban CPI: a gap above one percentage point means price pressure is concentrated where incomes are lower.",
+    "Read it with rural wages and the monsoon: if wages grow more slowly than rural inflation, rural demand weakens.",
+    "Rural food inflation is the biggest single driver; check CFPI-rural first."
+  ],
+  "reading": {
+    "value": 6.74,
+    "period": "Nov 2026",
+    "headline": "6.74% in Nov 2026 — 1.28 percentage points above urban inflation, the widest gap this year.",
+    "text": "Rural food inflation is 9.20%, and rural prices are rising faster than urban prices in 9 of 12 broad categories. Together with a 13% monsoon deficit, lower kharif output and slower rabi sowing, this is why RBI describes rural activity as weak in Q3 FY27."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Weak rural demand is the main drag RBI sees on growth in the second half of FY27.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Companies with rural-heavy sales — FMCG, two-wheelers, tractors, agri-inputs — face pressure on volumes.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Real incomes of farm labourers and small farmers fall as food and transport costs rise faster than earnings (see the worked example).",
+        "type": "expected"
+      },
+      {
+        "text": "Big-ticket rural purchases are weak: tractor retail sales fell about 40% year on year in November — mostly because of the weak monsoon and a very high base, not interest rates.",
+        "type": "observed",
+        "ev": [
+          "e5"
+        ]
+      },
+      {
+        "text": "Higher MSPs and better farm cash flows still support rural demand in places, but lower reservoir levels and slow rabi sowing are the risks industry is watching.",
+        "type": "observed",
+        "ev": [
+          "e6"
+        ]
+      },
+      {
+        "text": "Free grain under the food security scheme and MSP procurement cushion the poorest households against cereal price rises.",
+        "type": "expected"
+      }
+    ],
+    "urban": [
+      {
+        "text": "Indirect: weak rural demand slows sales for urban-based manufacturers, and families of migrant workers find that money sent home buys less.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "observed",
+      "text": "MoSPI, November 2026: rural CPI inflation 6.74% (urban 5.46%, combined 6.17%), provisional.",
+      "source_name": "MoSPI – CPI press release, Nov 2026 (base 2024=100)",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "when": "Released 14 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "The 1.28-point rural–urban gap was the widest this year; rural inflation exceeded urban in 9 of 12 categories covering about 87% of the rural basket.",
+      "source_name": "ThePrint – rural–urban inflation gap, Nov 2026",
+      "source_url": "https://theprint.in/economy/inflation-rises-for-10th-straight-month-breaches-rbi-band-again-rural-urban-gap-at-its-widest/3126382/",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Rural food inflation 9.20% (urban 8.75%); rural inflation up from 6.63% in October.",
+      "source_name": "Business Today – retail inflation, Nov 2026",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "rbi_view",
+      "text": "MPC minutes: rural activity shows some weakness in Q3; growth may moderate in H2 FY27 reflecting weak rural demand.",
+      "source_name": "RBI – Minutes of the MPC meeting, 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "when": "18 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "FADA: tractor retail sales fell 39.7% year on year in November 2026 (78,226 vs 1,29,675 units). November 2025 was an exceptionally strong month (+56.5% YoY), so the base is high.",
+      "source_name": "Autocar Professional – FADA retail data, Nov 2026",
+      "source_url": "https://autocarpro.in/news/india-tractor-sales-fall-3968-percent-construction-equipment-retail-rises-1581-percent-in-november-fada-136402",
+      "when": "7 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "Mahindra's farm equipment business: higher MSPs and improved farm cash flows support rural demand, while lower reservoir levels and slower rabi sowing are key areas to watch.",
+      "source_name": "Krishi Jagran – Mahindra FEB tractor sales, Nov 2026",
+      "source_url": "https://krishijagran.com/news/mahindra-farm-equipment-business-sells-38-558-tractors-in-november-2026/?amp=1",
+      "when": "1 Dec 2026"
+    },
+    {
+      "id": "e7",
+      "kind": "rule",
+      "text": "In the 2024-base CPI, rural areas still carry more weight than urban areas in the combined index, though less than in the old series.",
+      "source_name": "Business Standard – rural weight in the new CPI",
+      "source_url": "https://www.business-standard.com/economy/news/news-volatile-items-have-less-weight-in-new-cpi-series-126021201554_1.html",
+      "when": "12 Feb 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "Real wage check for a rural worker",
+    "intro": "Illustrative daily wages. Real change = how much more (or less) the new wage buys after 6.74% rural inflation.",
+    "columns": [
+      "Case",
+      "Daily wage, Nov 2025",
+      "Daily wage, Nov 2026",
+      "Real change"
+    ],
+    "rows": [
+      {
+        "segment": "rural",
+        "label": "Wage raised 5%",
+        "calc": {
+          "type": "real_change",
+          "nominal_pct": 5,
+          "inflation_pct": 6.74,
+          "expect": [
+            -1.63
+          ]
+        },
+        "cells": [
+          "₹400",
+          "₹420",
+          "−1.63%"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "Wage raised 8%",
+        "calc": {
+          "type": "real_change",
+          "nominal_pct": 8,
+          "inflation_pct": 6.74,
+          "expect": [
+            1.18
+          ]
+        },
+        "cells": [
+          "₹400",
+          "₹432",
+          "+1.18%"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "Wage unchanged",
+        "calc": {
+          "type": "real_change",
+          "nominal_pct": 0,
+          "inflation_pct": 6.74,
+          "expect": [
+            -6.31
+          ]
+        },
+        "cells": [
+          "₹400",
+          "₹400",
+          "−6.31%"
+        ]
+      }
+    ],
+    "takeaway": "A rural worker needs a raise of at least 6.74% just to stand still. Much of India's rural demand story comes down to this arithmetic."
+  },
+  "gd_lines": [
+    "India has a two-speed price problem: 6.74% rural inflation against 5.46% urban hits the households least able to absorb it.",
+    "A weak monsoon is a double hit for rural India — lower output and higher prices — which is why RBI flags rural demand as the soft spot.",
+    "The policy answer here is mostly fiscal and supply-side — food distribution, MGNREGA, procurement and stock releases — not interest rates."
+  ],
+  "caveats": [
+    "Rural wage data is not yet collected in this dashboard; the worked example uses illustrative wages."
+  ],
+  "related": [
+    "cpi_combined_yoy",
+    "cpi_urban_yoy",
+    "cfpi_combined_yoy",
+    "monsoon_rainfall_lpa",
+    "plfs_ur_rural_cws"
+  ],
+  "ai_assisted": true
+}

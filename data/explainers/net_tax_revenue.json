@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "net_tax_revenue",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Taxes the Centre keeps after handing states their share (devolution), cumulative from April.",
+  "how_to_read": [
+    "Compare its growth with nominal GDP growth (tax buoyancy).",
+    "Direct taxes bunch around advance-tax dates in June, September, December and March."
+  ],
+  "why_it_matters": "Revenue strength decides whether spending plans and deficit targets hold.",
+  "related": [
+    "fiscal_deficit_pct_be",
+    "gdp_nominal_growth"
+  ],
+  "ai_assisted": true
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "indicator_id": "sdf_rate",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The Standing Deposit Facility (SDF) rate is the interest RBI pays banks that park surplus money with it overnight — without RBI having to give them bonds as collateral. It is the floor of RBI's interest-rate corridor and is set 25 basis points below the repo rate (now 5.75%). It was introduced in April 2022, replacing the fixed-rate reverse repo as the floor.",
+  "analogy": "If the repo rate is what RBI charges to lend, the SDF rate is what it pays to take back spare cash — a savings account for banks at RBI.",
+  "how_it_works": [
+    "Repo moves → SDF moves with it (repo − 0.25)",
+    "A bank with spare cash chooses: lend it to other banks overnight, or park it at the SDF risk-free",
+    "No bank lends overnight for less than the SDF rate, so SDF becomes the floor for overnight rates",
+    "With surplus liquidity the call rate drifts towards SDF; with a shortage it rises towards repo or MSF",
+    "Overnight rates feed into T-bill, commercial paper and certificate-of-deposit rates, and then into short-term loan and deposit pricing"
+  ],
+  "how_to_read": [
+    "Read SDF together with the liquidity position: in surplus, SDF is effectively the operating rate; in deficit, it hardly matters.",
+    "Watch the weighted average call rate (WACR): near SDF, money is cheaper than the repo signal suggests; near or above repo, money is tight.",
+    "Large SDF balances mean banks have more cash than they can lend profitably."
+  ],
+  "reading": {
+    "value": 5.75,
+    "period": "Dec 2026 policy",
+    "headline": "5.75% (repo 6.00% − 0.25) since 4 Dec 2026.",
+    "text": "Liquidity has swung from surplus to deficit. On 1 December banks were still parking ₹77,579 crore at the SDF and the call rate was 5.58% — already in the upper half of the then corridor. By mid-December the banking system was short of about ₹2.85 lakh crore because of advance-tax outflows. In a deficit the SDF floor matters little: overnight rates are pulled towards the 6.00% repo rate, and RBI has been injecting money through variable-rate repo (VRR) auctions to keep them there."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "A higher SDF raises the floor for all short-term money-market rates — call money, T-bills, commercial paper — so short-term borrowing for companies and government costs more.",
+        "type": "expected"
+      },
+      {
+        "text": "Because liquidity has moved into deficit, the effective cost of money for banks is near the repo rate, not the SDF — the real tightening is larger than the 50 bp move in SDF alone.",
+        "type": "observed",
+        "ev": [
+          "e2",
+          "e3"
+        ]
+      },
+      {
+        "text": "Liquid and overnight mutual funds earn slightly more, since their returns track overnight and very short-term rates.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Indirect only: regional rural banks and cooperative banks with surplus funds earn a little more on what they park; their lending rates follow their own costs, not SDF directly.",
+        "type": "expected"
+      },
+      {
+        "text": "When money is tight, banks favour higher-yielding loans and NBFC/MFI funding through bank lines and commercial paper gets costlier and scarcer — this is how a tight money market reaches rural borrowers.",
+        "type": "expected",
+        "ev": [
+          "e5"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Corporate treasuries and fintech lenders that fund themselves with commercial paper see higher costs within days.",
+        "type": "expected"
+      },
+      {
+        "text": "Short-term deposit and CD rates rise as banks compete for funds when liquidity is in deficit.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      },
+      {
+        "text": "Yields on liquid funds and overnight funds — used by urban savers and companies to park cash — move up.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "rule",
+      "text": "The SDF rate is set at repo − 25 bp; after the 4 Dec 2026 decision SDF = 5.75% and MSF = 6.25%.",
+      "source_name": "RBI – Monetary Policy Statement (MPC resolution), 2–4 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "when": "4 Dec 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "RBI money-market operations for 1 Dec 2026: banks placed ₹77,579 crore under the SDF at 5.25%; the weighted average call rate was 5.58%. Net durable liquidity was in surplus at ₹6,30,863 crore as of 15 Nov 2026.",
+      "source_name": "RBI – Money market operations, 1 Dec 2026",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64097",
+      "when": "Data for 1 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Reuters: the banking system's liquidity deficit reached about ₹2.85 trillion on 16 Dec — the widest in roughly two years — mainly due to advance-tax outflows. RBI had injected over ₹4 trillion through 14-day VRR auctions; Governor Malhotra aims to keep the call rate close to the policy rate.",
+      "source_name": "The Edge Malaysia (Reuters) – India's banking liquidity deficit",
+      "source_url": "https://theedgemalaysia.com/node/830165",
+      "when": "17 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "Several banks raised FD rates between 7 and 10 December, with offers of up to 7.2%.",
+      "source_name": "Free Press Journal – banks raise FD rates after the hike",
+      "source_url": "https://freepressjournal.in/business/fd-returns-get-a-boost-after-rbi-rate-hike-icici-bank-other-lenders-offer-up-to-72-interest",
+      "when": "7–10 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "After the October hike, a microfinance executive (Annapurna Finance) warned that a higher repo rate tends to create a liquidity crunch for MFIs as banks tighten lending.",
+      "source_name": "NewKerala (IANS) – industry views on repo hike and MFIs",
+      "source_url": "https://www.newkerala.com/news/a/higher-repo-rate-may-constrain-mfi-credit-access-931.htm",
+      "when": "9 Oct 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "What a bank earns by parking ₹1,000 crore at the SDF",
+    "intro": "Simple interest on a 365-day year. SDF was 5.25% before the December decision and 5.75% after it.",
+    "columns": [
+      "Case",
+      "SDF 5.25%",
+      "SDF 5.75%",
+      "Difference"
+    ],
+    "rows": [
+      {
+        "segment": "overall",
+        "label": "Bank parks ₹1,000 crore for one night",
+        "calc": {
+          "type": "interest",
+          "principal": 10000000000,
+          "days": 1,
+          "rates": [
+            5.25,
+            5.75
+          ],
+          "expect": [
+            1438356,
+            1575342
+          ]
+        },
+        "cells": [
+          "₹14.38 lakh",
+          "₹15.75 lakh",
+          "+₹1.37 lakh"
+        ]
+      },
+      {
+        "segment": "overall",
+        "label": "Bank parks ₹1,000 crore for 14 days",
+        "calc": {
+          "type": "interest",
+          "principal": 10000000000,
+          "days": 14,
+          "rates": [
+            5.25,
+            5.75
+          ],
+          "expect": [
+            20136986,
+            22054795
+          ]
+        },
+        "cells": [
+          "₹201.37 lakh",
+          "₹220.55 lakh",
+          "+₹19.18 lakh"
+        ]
+      }
+    ],
+    "takeaway": "Parking at the SDF instead of lending at the 6.00% repo rate costs a bank about ₹68,493 per ₹1,000 crore per night — small per day, but banks move lakhs of crores, so this floor sets the minimum return on idle cash across the system."
+  },
+  "gd_lines": [
+    "The SDF made the bottom of RBI's corridor collateral-free: banks can park cash without RBI needing bonds — a key liquidity tool since 2022.",
+    "The policy rate is only half the story; liquidity decides which end of the corridor money actually trades at.",
+    "In December 2026 the system swung from surplus to a deficit of about ₹2.85 lakh crore, so the effective tightening was bigger than the headline 50 bp."
+  ],
+  "caveats": [
+    "Liquidity numbers change daily; those quoted are snapshots for specific dates from RBI and Reuters.",
+    "This dashboard stores the SDF rate per policy decision; daily SDF balances and call rates are not yet collected."
+  ],
+  "related": [
+    "repo_rate",
+    "msf_rate",
+    "crr",
+    "bank_deposit_growth",
+    "gsec_10y_yield"
+  ],
+  "ai_assisted": true
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "wpi_food_index_yoy",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Combines WPI food articles and manufactured food products (about a quarter of the index).",
+  "how_to_read": [
+    "It leads CPI food inflation by a few weeks.",
+    "The gap with CPI food reflects retail and logistics margins."
+  ],
+  "why_it_matters": "It is an early warning for kitchen budgets and FMCG input costs.",
+  "related": [
+    "cfpi_combined_yoy",
+    "wpi_primary_yoy"
+  ],
+  "ai_assisted": true
+}

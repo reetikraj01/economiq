@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gva_agriculture_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Real value added by agriculture, forestry, livestock and fishing.",
+  "how_to_read": [
+    "It swings with the monsoon; livestock and fisheries now give it a steadier base than crops alone.",
+    "Agriculture employs a far larger share of workers than its share of output, so small growth changes matter a lot for rural incomes."
+  ],
+  "why_it_matters": "It is the clearest single measure of the farm economy's health.",
+  "related": [
+    "monsoon_rainfall_lpa",
+    "kharif_foodgrain_1ae",
+    "cpi_rural_yoy"
+  ],
+  "ai_assisted": true
+}

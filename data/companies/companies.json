@@ -1,0 +1,1683 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-23",
+  "companies": [
+    {
+      "id": "icici-bank",
+      "name": "ICICI Bank",
+      "aliases": [
+        "ICICI"
+      ],
+      "sector": "bfsi",
+      "listing": "NSE: ICICIBANK",
+      "ownership": "Private sector bank",
+      "business_model": "Universal bank earning net interest income on retail, business-banking and corporate loans plus fee income; group includes insurance, AMC and broking arms.",
+      "products": "Retail loans, SME/business banking, corporate banking, cards, transaction banking",
+      "revenue_sources": "Net interest income; fees; treasury",
+      "market_position": "One of India's two largest private banks by assets",
+      "competitors": [
+        "HDFC Bank",
+        "Axis Bank",
+        "Kotak Mahindra Bank",
+        "SBI"
+      ],
+      "challenges": "Deposit competition as credit outpaces deposits; unsecured-loan asset quality in a rate-hike cycle",
+      "regulatory_exposure": "RBI (banking), SEBI and IRDAI (subsidiaries)",
+      "gd_themes": [
+        "Credit–deposit gap",
+        "Digital banking vs branch banking",
+        "Priority-sector lending"
+      ],
+      "ir_url": "https://www.icicibank.com/about-us/investor-relations",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "axis-bank",
+      "name": "Axis Bank",
+      "aliases": [
+        "Axis"
+      ],
+      "sector": "bfsi",
+      "listing": "NSE: AXISBANK",
+      "ownership": "Private sector bank",
+      "business_model": "Universal bank; strong in retail, SME and corporate lending, cards and payments; acquired Citibank India's consumer business (2023).",
+      "products": "Retail loans, cards, SME and corporate banking, wealth",
+      "revenue_sources": "Net interest income; fees",
+      "market_position": "Third-largest private bank",
+      "competitors": [
+        "ICICI Bank",
+        "HDFC Bank",
+        "Kotak Mahindra Bank"
+      ],
+      "challenges": "Funding costs; integrating acquired cards franchise; unsecured asset quality",
+      "regulatory_exposure": "RBI",
+      "gd_themes": [
+        "Credit cards and household debt",
+        "Bank consolidation"
+      ],
+      "ir_url": "https://www.axisbank.com/shareholders-corner",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "idfc-first-bank",
+      "name": "IDFC First Bank",
+      "aliases": [
+        "IDFC First"
+      ],
+      "sector": "bfsi",
+      "listing": "NSE: IDFCFIRSTB",
+      "ownership": "Private sector bank",
+      "business_model": "Retail-heavy universal bank formed from IDFC Bank and Capital First (2018); building a deposit franchise to fund retail, rural and MSME lending.",
+      "products": "Retail and rural loans, MSME loans, cards, savings accounts",
+      "revenue_sources": "Net interest income (high-yield retail book); fees",
+      "market_position": "Mid-sized, fast-growing private bank",
+      "competitors": [
+        "AU Small Finance Bank",
+        "Bandhan Bank",
+        "RBL Bank",
+        "Kotak"
+      ],
+      "challenges": "Cost of deposits; microfinance stress; cost-to-income ratio",
+      "regulatory_exposure": "RBI",
+      "gd_themes": [
+        "Rural credit and MFIs",
+        "Customer-friendly banking"
+      ],
+      "ir_url": "https://www.idfcfirstbank.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "npci",
+      "name": "National Payments Corporation of India (NPCI)",
+      "aliases": [
+        "NPCI",
+        "UPI"
+      ],
+      "sector": "bfsi",
+      "listing": "Unlisted (not-for-profit)",
+      "ownership": "Promoted by RBI and Indian Banks' Association",
+      "business_model": "Not-for-profit operator of India's retail payment rails; earns limited switching fees from banks.",
+      "products": "UPI, RuPay, IMPS, NACH, FASTag (NETC), AePS, Bharat BillPay",
+      "revenue_sources": "Transaction/switching fees",
+      "market_position": "Operator of the dominant retail payment infrastructure",
+      "competitors": [
+        "Visa",
+        "Mastercard (cards)"
+      ],
+      "challenges": "UPI market-concentration limits for third-party apps; zero-MDR funding of UPI",
+      "regulatory_exposure": "RBI (Payment and Settlement Systems Act)",
+      "gd_themes": [
+        "Digital public infrastructure",
+        "Should UPI carry charges?",
+        "UPI internationalisation"
+      ],
+      "ir_url": "https://www.npci.org.in/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "yubi",
+      "name": "Yubi (CredAvenue)",
+      "aliases": [
+        "Yubi",
+        "CredAvenue"
+      ],
+      "sector": "bfsi",
+      "listing": "Unlisted",
+      "ownership": "Private (VC-backed)",
+      "business_model": "Technology platform matching borrowers (NBFCs, corporates, MSMEs) with lenders and investors; earns platform fees.",
+      "products": "Debt marketplace, co-lending, securitisation, bond investing platform",
+      "revenue_sources": "Platform/transaction fees",
+      "market_position": "Leading debt-marketplace platform",
+      "competitors": [
+        "Bank treasury desks",
+        "Other fintech debt platforms"
+      ],
+      "challenges": "Credit-cycle exposure of clients; monetisation",
+      "regulatory_exposure": "RBI (for lending partners), SEBI (bonds)",
+      "gd_themes": [
+        "Fintech in credit markets",
+        "Co-lending model"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "smfg-india-credit",
+      "name": "SMFG India Credit",
+      "aliases": [
+        "SMFG",
+        "Fullerton India"
+      ],
+      "sector": "bfsi",
+      "listing": "Unlisted",
+      "ownership": "Subsidiary of Sumitomo Mitsui Financial Group (Japan)",
+      "business_model": "NBFC (formerly Fullerton India) lending to MSMEs, salaried individuals and rural customers.",
+      "products": "MSME loans, personal loans, rural/group loans, home loans (via SMFG Grihashakti)",
+      "revenue_sources": "Net interest income",
+      "market_position": "Large foreign-owned NBFC",
+      "competitors": [
+        "Bajaj Finance",
+        "L&T Finance",
+        "Shriram Finance"
+      ],
+      "challenges": "Funding costs; rural asset quality",
+      "regulatory_exposure": "RBI (NBFC scale-based regulation)",
+      "gd_themes": [
+        "Foreign capital in Indian NBFCs",
+        "Rural credit"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "vivriti-capital",
+      "name": "Vivriti Capital",
+      "aliases": [
+        "Vivriti"
+      ],
+      "sector": "bfsi",
+      "listing": "Unlisted",
+      "ownership": "Private",
+      "business_model": "NBFC providing structured debt to mid-market enterprises, NBFCs and MFIs; associated asset-management arm.",
+      "products": "Term loans, supply-chain finance, structured debt to financial institutions",
+      "revenue_sources": "Net interest income; fees",
+      "market_position": "Mid-market debt specialist",
+      "competitors": [
+        "Northern Arc",
+        "Yubi",
+        "Banks"
+      ],
+      "challenges": "Concentration to smaller NBFCs/MFIs in a tightening cycle",
+      "regulatory_exposure": "RBI",
+      "gd_themes": [
+        "Financing the missing middle (MSMEs)"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "satya-microcapital",
+      "name": "Satya MicroCapital",
+      "aliases": [
+        "Satya"
+      ],
+      "sector": "bfsi",
+      "listing": "Unlisted",
+      "ownership": "Private",
+      "business_model": "NBFC-MFI giving collateral-free joint-liability-group loans, mainly to rural women.",
+      "products": "Microloans, MSME loans",
+      "revenue_sources": "Net interest income",
+      "market_position": "Mid-sized NBFC-MFI",
+      "competitors": [
+        "CreditAccess Grameen",
+        "Spandana",
+        "Bandhan Bank"
+      ],
+      "challenges": "Over-indebtedness after the 2024–25 MFI stress; rising funding costs",
+      "regulatory_exposure": "RBI (microfinance directions)",
+      "gd_themes": [
+        "Microfinance: empowerment or debt trap?"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "navadhan",
+      "name": "Navadhan",
+      "aliases": [
+        "Navadhan"
+      ],
+      "sector": "bfsi",
+      "listing": "Unlisted",
+      "ownership": "Private",
+      "business_model": "Financial-services firm (profile to be verified – add business model from the company's website or recruiter material).",
+      "products": "To be verified",
+      "revenue_sources": "To be verified",
+      "market_position": "To be verified",
+      "competitors": [],
+      "challenges": "To be verified",
+      "regulatory_exposure": "RBI (if an NBFC)",
+      "gd_themes": [
+        "Rural finance"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "phonepe",
+      "name": "PhonePe",
+      "aliases": [
+        "PhonePe"
+      ],
+      "sector": "bfsi",
+      "listing": "Listing status: verify",
+      "ownership": "Walmart-backed",
+      "business_model": "Consumer payments app (UPI) monetised via merchant services, insurance and investment distribution, lending distribution and an app store.",
+      "products": "UPI payments, merchant QR/devices, insurance broking, mutual funds/stockbroking, lending distribution",
+      "revenue_sources": "Merchant payments; distribution commissions",
+      "market_position": "Largest UPI app by volume",
+      "competitors": [
+        "Google Pay",
+        "Paytm",
+        "Bank apps"
+      ],
+      "challenges": "UPI market-share caps; monetising zero-MDR UPI",
+      "regulatory_exposure": "RBI, NPCI, IRDAI, SEBI",
+      "gd_themes": [
+        "UPI concentration risk",
+        "Fintech regulation"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "lt-finance",
+      "name": "L&T Finance",
+      "aliases": [
+        "L&T Finance",
+        "LTF"
+      ],
+      "sector": "bfsi",
+      "listing": "NSE: LTF",
+      "ownership": "Larsen & Toubro group",
+      "business_model": "Retail-focused NBFC ('retailisation'): rural and urban consumer lending.",
+      "products": "Farm-equipment (tractor) finance, two-wheeler loans, rural group loans, home loans, personal loans",
+      "revenue_sources": "Net interest income",
+      "market_position": "Top-10 NBFC; leader in tractor finance",
+      "competitors": [
+        "Mahindra Finance",
+        "Bajaj Finance",
+        "Shriram Finance"
+      ],
+      "challenges": "Rural/MFI asset quality; funding costs after RBI hikes",
+      "regulatory_exposure": "RBI",
+      "gd_themes": [
+        "Rural consumption and credit",
+        "Farm mechanisation finance"
+      ],
+      "ir_url": "https://www.ltfs.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "amul-gcmmf",
+      "name": "Amul (GCMMF)",
+      "aliases": [
+        "Amul",
+        "GCMMF"
+      ],
+      "sector": "dairy",
+      "listing": "Cooperative",
+      "ownership": "Farmer-owned: Gujarat district milk unions",
+      "business_model": "Apex marketing federation of Gujarat's district milk unions (Anand pattern: village societies → district unions → state federation); returns most of the consumer rupee to farmers.",
+      "products": "Milk, butter, cheese, ghee, ice cream, paneer, milk powders, chocolates",
+      "revenue_sources": "Sale of dairy products under Amul and Sagar brands",
+      "market_position": "India's largest dairy brand; ₹1 lakh crore brand turnover in 2025-26 (Deccan Herald)",
+      "competitors": [
+        "Mother Dairy",
+        "Nandini (KMF)",
+        "Hatsun",
+        "Heritage Foods",
+        "Nestlé"
+      ],
+      "challenges": "Feed/fodder inflation after a weak monsoon; balancing farmer and consumer prices",
+      "regulatory_exposure": "FSSAI; Cooperative Societies Acts; Ministry of Cooperation",
+      "gd_themes": [
+        "Cooperatives vs corporates",
+        "Milk price policy",
+        "White Revolution 2.0"
+      ],
+      "ir_url": "https://amul.com/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "nddb",
+      "name": "National Dairy Development Board (NDDB)",
+      "aliases": [
+        "NDDB"
+      ],
+      "sector": "dairy",
+      "listing": "Statutory body",
+      "ownership": "Government of India (NDDB Act, 1987)",
+      "business_model": "Development institution for dairy cooperatives: technical services, breeding, feed, project finance; owns Mother Dairy and other subsidiaries.",
+      "products": "Cooperative development, animal breeding/genetics, feed and fodder programmes, dairy plant services",
+      "revenue_sources": "Grants, services, subsidiary income",
+      "market_position": "Apex development body for Indian dairying (Anand)",
+      "competitors": [],
+      "challenges": "Fodder scarcity; productivity of indigenous cattle",
+      "regulatory_exposure": "Ministry of Fisheries, Animal Husbandry & Dairying",
+      "gd_themes": [
+        "White Revolution 2.0",
+        "Animal genetics and productivity"
+      ],
+      "ir_url": "https://www.nddb.coop/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "mother-dairy",
+      "name": "Mother Dairy Fruit & Vegetable",
+      "aliases": [
+        "Mother Dairy",
+        "Safal",
+        "Dhara"
+      ],
+      "sector": "dairy",
+      "listing": "Unlisted",
+      "ownership": "Wholly owned by NDDB",
+      "business_model": "Procures milk via cooperatives and producer companies; sells dairy, fruits & vegetables (Safal) and edible oils (Dhara).",
+      "products": "Liquid milk, curd, ice cream, Safal F&V, Dhara oils",
+      "revenue_sources": "Product sales",
+      "market_position": "Market leader in liquid milk in Delhi-NCR",
+      "competitors": [
+        "Amul",
+        "Private dairies"
+      ],
+      "challenges": "Procurement costs; competition in value-added dairy",
+      "regulatory_exposure": "FSSAI; NDDB oversight",
+      "gd_themes": [
+        "Milk price policy",
+        "F&V supply chains"
+      ],
+      "ir_url": "https://www.motherdairy.com/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "banas-dairy",
+      "name": "Banas Dairy",
+      "aliases": [
+        "Banas"
+      ],
+      "sector": "dairy",
+      "listing": "Cooperative",
+      "ownership": "Banaskantha District Cooperative Milk Producers' Union (GCMMF member)",
+      "business_model": "District milk union procuring from village societies, processing at Palanpur and other plants, marketing via Amul; diversified into honey, potato processing and bio-CNG from cattle dung.",
+      "products": "Milk and milk products (Amul brand), honey, bio-CNG",
+      "revenue_sources": "Product sales through GCMMF",
+      "market_position": "One of the largest milk unions in the GCMMF system",
+      "competitors": [
+        "Other district unions",
+        "Private dairies"
+      ],
+      "challenges": "Water stress in north Gujarat; feed costs",
+      "regulatory_exposure": "Gujarat Cooperative Societies Act; FSSAI",
+      "gd_themes": [
+        "Circular economy in dairy (bio-CNG)",
+        "Women in dairy cooperatives"
+      ],
+      "ir_url": "https://www.banasdairy.coop/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "dabur",
+      "name": "Dabur India",
+      "aliases": [
+        "Dabur"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: DABUR",
+      "ownership": "Promoter (Burman family)",
+      "business_model": "Ayurvedic and natural-products FMCG with deep rural distribution and an international business.",
+      "products": "Chyawanprash, honey, Real juices, Dabur Red toothpaste, Vatika, Hajmola, Honitus",
+      "revenue_sources": "Healthcare, home & personal care, foods; international",
+      "market_position": "Leader in Ayurvedic health supplements and natural oral care",
+      "competitors": [
+        "Patanjali",
+        "HUL",
+        "Emami",
+        "Colgate"
+      ],
+      "challenges": "Rural inflation; input costs (honey, packaging)",
+      "regulatory_exposure": "FSSAI, AYUSH (drugs & cosmetics)",
+      "gd_themes": [
+        "Ayurveda as a business",
+        "Rural demand"
+      ],
+      "ir_url": "https://www.dabur.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "godrej-agrovet",
+      "name": "Godrej Agrovet",
+      "aliases": [
+        "Godrej Agrovet",
+        "Creamline"
+      ],
+      "sector": "agri",
+      "listing": "NSE: GODREJAGRO",
+      "ownership": "Godrej Industries",
+      "business_model": "Diversified agribusiness from farm inputs to consumer foods.",
+      "products": "Animal feed, crop protection (Astec LifeSciences), oil-palm plantations and processing, dairy (Creamline – Godrej Jersey), poultry & processed foods",
+      "revenue_sources": "Feed, oil palm, dairy, crop protection, foods",
+      "market_position": "Large compound-feed and oil-palm player",
+      "competitors": [
+        "Cargill",
+        "Avanti Feeds",
+        "Suguna",
+        "Venky's"
+      ],
+      "challenges": "Soymeal and maize costs (soybean −29% in 2026-27 1st AE); weather risk",
+      "regulatory_exposure": "FSSAI; Insecticides Act",
+      "gd_themes": [
+        "Oil-palm mission",
+        "Feed security"
+      ],
+      "ir_url": "https://www.godrejagrovet.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "pi-industries",
+      "name": "PI Industries",
+      "aliases": [
+        "PI Industries"
+      ],
+      "sector": "agri",
+      "listing": "NSE: PIIND",
+      "ownership": "Promoter (Singhal family)",
+      "business_model": "Agrochemical custom synthesis and manufacturing (CSM) for global innovators plus a domestic branded crop-protection business; pharma CDMO foray.",
+      "products": "CSM/export molecules, branded insecticides/fungicides/herbicides, biologicals",
+      "revenue_sources": "Exports (CSM), domestic agri brands",
+      "market_position": "Leading Indian agrochemical CSM player",
+      "competitors": [
+        "UPL",
+        "Bayer CropScience",
+        "Dhanuka",
+        "Rallis"
+      ],
+      "challenges": "Global agrochemical destocking; Chinese competition; monsoon",
+      "regulatory_exposure": "Insecticides Act, CIB&RC",
+      "gd_themes": [
+        "India as a chemistry hub (China+1)"
+      ],
+      "ir_url": "https://www.piindustries.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "coromandel",
+      "name": "Coromandel International",
+      "aliases": [
+        "Coromandel"
+      ],
+      "sector": "agri",
+      "listing": "NSE: COROMANDEL",
+      "ownership": "Murugappa group (subsidiary of EID Parry)",
+      "business_model": "Phosphatic fertilisers plus crop protection, specialty nutrients and rural retail; expanding agrochemicals via acquisition (NACL Industries).",
+      "products": "DAP and NPK complexes, crop protection, specialty nutrients, Mana Gromor retail",
+      "revenue_sources": "Fertiliser sales (subsidy-linked), crop protection",
+      "market_position": "Leading private phosphatic-fertiliser company",
+      "competitors": [
+        "Chambal Fertilisers",
+        "IFFCO",
+        "Paradeep Phosphates"
+      ],
+      "challenges": "Imported raw-material costs (rock phosphate, phosphoric acid) with a weaker rupee; subsidy timing",
+      "regulatory_exposure": "Fertiliser Control Order; nutrient-based subsidy",
+      "gd_themes": [
+        "Fertiliser subsidy reform",
+        "Soil health"
+      ],
+      "ir_url": "https://www.coromandel.biz/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "awl-agri",
+      "name": "AWL Agri Business (formerly Adani Wilmar)",
+      "aliases": [
+        "Adani Wilmar",
+        "AWL",
+        "Fortune"
+      ],
+      "sector": "food_processing",
+      "listing": "NSE: AWL",
+      "ownership": "Wilmar International and public (Adani group exited in 2025)",
+      "business_model": "Edible oils and staples sold under the Fortune brand plus industry essentials.",
+      "products": "Edible oils, wheat flour, rice, pulses, besan, oleochemicals",
+      "revenue_sources": "Edible oils (largest), foods, industry essentials",
+      "market_position": "Leading edible-oil brand",
+      "competitors": [
+        "Patanjali Foods",
+        "Cargill",
+        "Marico (Saffola)"
+      ],
+      "challenges": "Edible-oil import costs with a weaker rupee; low oilseed output in 2026-27",
+      "regulatory_exposure": "FSSAI; edible-oil import duties",
+      "gd_themes": [
+        "Edible-oil self-reliance",
+        "National Mission on Edible Oils"
+      ],
+      "ir_url": "https://www.awl.co.in/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "heritage-foods",
+      "name": "Heritage Foods",
+      "aliases": [
+        "Heritage"
+      ],
+      "sector": "dairy",
+      "listing": "NSE: HERITGFOOD",
+      "ownership": "Promoter",
+      "business_model": "Private dairy procuring directly from farmers in southern and western India; shifting mix to value-added products.",
+      "products": "Milk, curd, paneer, ice cream, flavoured milk",
+      "revenue_sources": "Liquid milk; value-added products",
+      "market_position": "Large private dairy in south India",
+      "competitors": [
+        "Hatsun Agro",
+        "Amul",
+        "Nandini",
+        "Dodla"
+      ],
+      "challenges": "Procurement price inflation; competing with cooperatives for milk",
+      "regulatory_exposure": "FSSAI",
+      "gd_themes": [
+        "Private vs cooperative dairy"
+      ],
+      "ir_url": "https://www.heritagefoods.in/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "eid-parry",
+      "name": "EID Parry",
+      "aliases": [
+        "EID Parry",
+        "Parry"
+      ],
+      "sector": "food_processing",
+      "listing": "NSE: EIDPARRY",
+      "ownership": "Murugappa group",
+      "business_model": "Sugar and distillery (ethanol) business; holds a controlling stake in Coromandel International; nutraceuticals.",
+      "products": "Sugar, ethanol, nutraceuticals (spirulina)",
+      "revenue_sources": "Sugar, distillery; subsidiary consolidation",
+      "market_position": "Major southern sugar player",
+      "competitors": [
+        "Balrampur Chini",
+        "Shree Renuka",
+        "Triveni"
+      ],
+      "challenges": "Cane availability (sugarcane −4.5% in 2026-27 1st AE); ethanol pricing",
+      "regulatory_exposure": "Sugar control orders; FRP; ethanol blending policy",
+      "gd_themes": [
+        "Ethanol blending and food security"
+      ],
+      "ir_url": "https://www.eidparry.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "reliance-retail",
+      "name": "Reliance Retail",
+      "aliases": [
+        "Reliance Retail",
+        "JioMart"
+      ],
+      "sector": "retail",
+      "listing": "Unlisted subsidiary of Reliance Industries",
+      "ownership": "Reliance Industries",
+      "business_model": "Omnichannel retailer across grocery, electronics, fashion and lifestyle, plus own FMCG brands and JioMart.",
+      "products": "Smart/Fresh grocery, Reliance Digital, Trends, AJIO, JioMart, Reliance Consumer Products (Campa)",
+      "revenue_sources": "Retail sales; consumer brands",
+      "market_position": "India's largest retailer by revenue",
+      "competitors": [
+        "DMart",
+        "Tata (Trent, BigBasket)",
+        "Amazon",
+        "Flipkart"
+      ],
+      "challenges": "Store productivity; quick-commerce competition",
+      "regulatory_exposure": "FDI in retail rules; FSSAI",
+      "gd_themes": [
+        "Organised retail vs kirana",
+        "Quick commerce"
+      ],
+      "ir_url": "https://www.ril.com/investors",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "flipkart",
+      "name": "Flipkart",
+      "aliases": [
+        "Flipkart",
+        "Flipkart Minutes",
+        "Myntra"
+      ],
+      "sector": "ecommerce",
+      "listing": "Unlisted",
+      "ownership": "Walmart",
+      "business_model": "Marketplace e-commerce with fashion (Myntra), value (Shopsy), quick commerce (Flipkart Minutes) and fintech (super.money).",
+      "products": "Marketplace, Myntra, Flipkart Minutes, Cleartrip, super.money",
+      "revenue_sources": "Commissions, advertising, logistics",
+      "market_position": "Leading e-commerce marketplace",
+      "competitors": [
+        "Amazon",
+        "Meesho",
+        "Reliance (AJIO/JioMart)"
+      ],
+      "challenges": "Profitability; quick-commerce investment",
+      "regulatory_exposure": "FDI e-commerce rules (marketplace model), CCI",
+      "gd_themes": [
+        "E-commerce regulation",
+        "Quick commerce"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "bigbasket",
+      "name": "BigBasket",
+      "aliases": [
+        "BigBasket",
+        "BB Now"
+      ],
+      "sector": "ecommerce",
+      "listing": "Unlisted",
+      "ownership": "Tata Digital",
+      "business_model": "Online grocery with quick delivery (BB Now) and subscription milk/daily needs (BB Daily).",
+      "products": "Groceries, fresh produce, BB Now, BB Daily",
+      "revenue_sources": "Product margins, advertising",
+      "market_position": "Large online grocer",
+      "competitors": [
+        "Blinkit",
+        "Zepto",
+        "Instamart",
+        "JioMart"
+      ],
+      "challenges": "Catching up in quick commerce",
+      "regulatory_exposure": "FDI rules (inventory model under Tata ownership)",
+      "gd_themes": [
+        "Quick commerce",
+        "Fresh supply chains from FPOs"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte India",
+      "aliases": [
+        "Deloitte"
+      ],
+      "sector": "consulting",
+      "listing": "Partnership/LLP",
+      "ownership": "Member of Deloitte global network",
+      "business_model": "Professional services: audit & assurance, consulting, tax, risk and financial advisory, including government & public services and agri programmes.",
+      "products": "Consulting, audit, tax, risk & financial advisory",
+      "revenue_sources": "Professional fees",
+      "market_position": "Big Four firm",
+      "competitors": [
+        "EY",
+        "KPMG",
+        "PwC",
+        "Grant Thornton Bharat"
+      ],
+      "challenges": "Talent costs; audit regulation",
+      "regulatory_exposure": "ICAI, NFRA (audit)",
+      "gd_themes": [
+        "Consulting in government schemes",
+        "AI and the future of consulting"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "ey",
+      "name": "EY India",
+      "aliases": [
+        "EY",
+        "Ernst & Young"
+      ],
+      "sector": "consulting",
+      "listing": "Partnership/LLP",
+      "ownership": "Member of EY global network",
+      "business_model": "Assurance, consulting, tax and strategy & transactions; large government & public sector practice.",
+      "products": "Consulting, assurance, tax, transactions",
+      "revenue_sources": "Professional fees",
+      "market_position": "Big Four firm",
+      "competitors": [
+        "Deloitte",
+        "KPMG",
+        "PwC"
+      ],
+      "challenges": "Talent; pricing pressure",
+      "regulatory_exposure": "ICAI, NFRA",
+      "gd_themes": [
+        "Consulting in public policy"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "grant-thornton",
+      "name": "Grant Thornton Bharat",
+      "aliases": [
+        "Grant Thornton"
+      ],
+      "sector": "consulting",
+      "listing": "Partnership/LLP",
+      "ownership": "Member of Grant Thornton International",
+      "business_model": "Advisory, assurance and tax with a mid-market and government-advisory focus.",
+      "products": "Advisory, assurance, tax, government advisory",
+      "revenue_sources": "Professional fees",
+      "market_position": "Large non-Big-Four firm",
+      "competitors": [
+        "Big Four",
+        "BDO India"
+      ],
+      "challenges": "Competing with Big Four for talent and mandates",
+      "regulatory_exposure": "ICAI",
+      "gd_themes": [
+        "Mid-market growth"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "baif",
+      "name": "BAIF Development Research Foundation",
+      "aliases": [
+        "BAIF"
+      ],
+      "sector": "csr_development",
+      "listing": "Non-profit",
+      "ownership": "Public charitable trust (Pune, founded 1967)",
+      "business_model": "Development organisation implementing livelihood programmes with government, CSR and donor funding.",
+      "products": "Livestock development and breeding services, wadi (tree-based farming), watershed, women's empowerment",
+      "revenue_sources": "Grants, CSR and government projects",
+      "market_position": "One of India's largest rural-livelihood NGOs",
+      "competitors": [
+        "Other large NGOs (PRADAN, Seva Mandir)"
+      ],
+      "challenges": "Funding volatility; measuring impact",
+      "regulatory_exposure": "FCRA, CSR rules (Companies Act s.135)",
+      "gd_themes": [
+        "CSR effectiveness",
+        "Livestock-based livelihoods"
+      ],
+      "ir_url": "https://baif.org.in/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "sambodhi",
+      "name": "Sambodhi Research and Communications",
+      "aliases": [
+        "Sambodhi"
+      ],
+      "sector": "csr_development",
+      "listing": "Private",
+      "ownership": "Private",
+      "business_model": "Research, monitoring and evaluation firm for government, donors and CSR programmes.",
+      "products": "Impact evaluations, surveys, MEL systems, research",
+      "revenue_sources": "Project fees",
+      "market_position": "Established development-sector research firm",
+      "competitors": [
+        "IDinsight",
+        "J-PAL South Asia",
+        "Consulting firms' social practices"
+      ],
+      "challenges": "Donor funding cycles",
+      "regulatory_exposure": "FCRA (for foreign-funded work)",
+      "gd_themes": [
+        "Evidence-based policy"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "boehringer-ingelheim",
+      "name": "Boehringer Ingelheim India",
+      "aliases": [
+        "Boehringer"
+      ],
+      "sector": "pharma",
+      "listing": "Unlisted (German parent)",
+      "ownership": "Boehringer Ingelheim (family-owned, Germany)",
+      "business_model": "Research-driven pharma with human-pharma and animal-health businesses.",
+      "products": "Respiratory, cardio-metabolic and diabetes medicines; animal health (livestock vaccines)",
+      "revenue_sources": "Product sales",
+      "market_position": "Global innovator present in India",
+      "competitors": [
+        "Novartis",
+        "Sanofi",
+        "Zoetis (animal health)"
+      ],
+      "challenges": "Price controls (NLEM/DPCO); patent cliffs",
+      "regulatory_exposure": "CDSCO, NPPA (pricing)",
+      "gd_themes": [
+        "Animal health and dairy productivity",
+        "Drug price control"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "cipla-health",
+      "name": "Cipla Health",
+      "aliases": [
+        "Cipla Health",
+        "Cipla"
+      ],
+      "sector": "healthcare",
+      "listing": "Unlisted subsidiary of Cipla",
+      "ownership": "Cipla Ltd",
+      "business_model": "Consumer-healthcare arm of Cipla selling OTC and wellness brands through pharmacy and FMCG channels.",
+      "products": "OTC and wellness brands (e.g. Nicotex, Cipladine, Omnigel)",
+      "revenue_sources": "Product sales",
+      "market_position": "Growing consumer-health player",
+      "competitors": [
+        "Dabur",
+        "Himalaya",
+        "Sun Pharma consumer",
+        "Mankind"
+      ],
+      "challenges": "Building FMCG-style distribution",
+      "regulatory_exposure": "CDSCO, FSSAI (nutraceuticals)",
+      "gd_themes": [
+        "Self-medication and OTC regulation"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "redcliffe-hygiene",
+      "name": "Redcliffe Hygiene",
+      "aliases": [
+        "Redcliffe"
+      ],
+      "sector": "fmcg",
+      "listing": "Unlisted",
+      "ownership": "Private",
+      "business_model": "Hygiene/personal-care products company (profile to be verified from recruiter material).",
+      "products": "To be verified",
+      "revenue_sources": "To be verified",
+      "market_position": "To be verified",
+      "competitors": [],
+      "challenges": "To be verified",
+      "regulatory_exposure": "FSSAI/CDSCO as applicable",
+      "gd_themes": [
+        "Hygiene and health in rural India"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "tata-steel",
+      "name": "Tata Steel",
+      "aliases": [
+        "Tata Steel"
+      ],
+      "sector": "manufacturing",
+      "listing": "NSE: TATASTEEL",
+      "ownership": "Tata group",
+      "business_model": "Integrated steelmaker in India and Europe.",
+      "products": "Flat and long steel products, ferro-alloys",
+      "revenue_sources": "Steel sales",
+      "market_position": "Among India's largest steelmakers",
+      "competitors": [
+        "JSW Steel",
+        "SAIL",
+        "AM/NS India"
+      ],
+      "challenges": "Coking-coal costs; European restructuring; cheap imports",
+      "regulatory_exposure": "Mines & minerals law; safeguard duties; emissions norms",
+      "gd_themes": [
+        "Green steel and CBAM",
+        "Infrastructure demand"
+      ],
+      "ir_url": "https://www.tatasteel.com/investors/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "bpcl",
+      "name": "Bharat Petroleum (BPCL)",
+      "aliases": [
+        "BPCL",
+        "Bharat Petroleum"
+      ],
+      "sector": "energy",
+      "listing": "NSE: BPCL",
+      "ownership": "Government of India (Maharatna PSU)",
+      "business_model": "Refining and fuel marketing; LPG; petrochemicals; city gas.",
+      "products": "Petrol, diesel, LPG (Bharatgas), lubricants, petrochemicals",
+      "revenue_sources": "Fuel and LPG sales; refining margins",
+      "market_position": "Second-largest oil marketing company",
+      "competitors": [
+        "IOCL",
+        "HPCL",
+        "Reliance, Nayara"
+      ],
+      "challenges": "Under-recoveries when retail prices lag crude (WPI fuel +31%); LPG subsidy dependence",
+      "regulatory_exposure": "MoPNG pricing; PNGRB",
+      "gd_themes": [
+        "Fuel pricing and the energy shock",
+        "Energy transition"
+      ],
+      "ir_url": "https://www.bharatpetroleum.in/our-financials.aspx",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "suzuki-rnd",
+      "name": "Suzuki R&D Center India",
+      "aliases": [
+        "Suzuki",
+        "Maruti Suzuki"
+      ],
+      "sector": "automobile",
+      "listing": "Unlisted",
+      "ownership": "Suzuki Motor Corporation",
+      "business_model": "Automotive R&D and engineering arm of Suzuki in India, working alongside Maruti Suzuki.",
+      "products": "Vehicle engineering, design, testing",
+      "revenue_sources": "Intra-group services",
+      "market_position": "Suzuki's India engineering hub",
+      "competitors": [
+        "Hyundai, Tata, Mahindra R&D centres"
+      ],
+      "challenges": "EV/hybrid transition",
+      "regulatory_exposure": "Vehicle homologation and emission norms",
+      "gd_themes": [
+        "EVs vs hybrids for India"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "ofbusiness",
+      "name": "OfBusiness (OFB Tech)",
+      "aliases": [
+        "OfBusiness",
+        "Oxyzo"
+      ],
+      "sector": "manufacturing",
+      "listing": "Unlisted",
+      "ownership": "Private (VC-backed)",
+      "business_model": "B2B commerce for raw materials to SMEs plus SME credit through its NBFC (Oxyzo).",
+      "products": "Steel, polymers, agri commodities procurement; SME credit",
+      "revenue_sources": "Commerce margins; lending income",
+      "market_position": "Leading B2B raw-material platform",
+      "competitors": [
+        "Moglix",
+        "Udaan",
+        "Infra.Market"
+      ],
+      "challenges": "Commodity-price volatility; SME credit risk",
+      "regulatory_exposure": "RBI (Oxyzo NBFC)",
+      "gd_themes": [
+        "Formalising MSME supply chains"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "shakti-pumps",
+      "name": "Shakti Pumps",
+      "aliases": [
+        "Shakti Pumps"
+      ],
+      "sector": "manufacturing",
+      "listing": "NSE: SHAKTIPUMP",
+      "ownership": "Promoter",
+      "business_model": "Maker of submersible and solar water pumps, a major supplier under the PM-KUSUM scheme; exports.",
+      "products": "Solar pumps, submersible pumps, motors, inverters",
+      "revenue_sources": "Government scheme orders; exports; retail",
+      "market_position": "Leading solar-pump manufacturer",
+      "competitors": [
+        "CRI Pumps",
+        "Kirloskar Brothers",
+        "Oswal"
+      ],
+      "challenges": "Dependence on PM-KUSUM tender cycles; receivables",
+      "regulatory_exposure": "MNRE scheme guidelines",
+      "gd_themes": [
+        "Solar irrigation and groundwater",
+        "PM-KUSUM"
+      ],
+      "ir_url": "https://www.shaktipumps.com/investors/",
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "atomberg",
+      "name": "Atomberg Technologies",
+      "aliases": [
+        "Atomberg"
+      ],
+      "sector": "manufacturing",
+      "listing": "Unlisted",
+      "ownership": "Private (VC-backed)",
+      "business_model": "Consumer-appliance brand built on energy-efficient BLDC motors, sold online and offline.",
+      "products": "BLDC ceiling fans, mixer grinders, smart locks, water purifiers",
+      "revenue_sources": "Product sales",
+      "market_position": "Fast-growing premium fan brand",
+      "competitors": [
+        "Crompton",
+        "Havells",
+        "Orient",
+        "Usha"
+      ],
+      "challenges": "Scaling offline distribution; component costs",
+      "regulatory_exposure": "BEE star labelling, BIS",
+      "gd_themes": [
+        "Energy efficiency",
+        "D2C brand building"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "documented_2023_25",
+        "note": "Named in the recruiter list of the user's Corporate Recruitment Intelligence brief (TSU/IRMA 2023–25 ecosystem). Past participation does not guarantee future recruitment."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "hul",
+      "name": "Hindustan Unilever",
+      "aliases": [
+        "HUL",
+        "Hindustan Unilever"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: HINDUNILVR",
+      "ownership": "Unilever plc",
+      "business_model": "India's largest FMCG company with a very wide distribution reach; ice-cream business demerged in 2025.",
+      "products": "Surf Excel, Rin, Vim (Home Care); Dove, Lakmé, Pond's (Beauty & Wellbeing); Lux, Lifebuoy (Personal Care); Brooke Bond, Horlicks (Foods)",
+      "revenue_sources": "Home Care, Beauty & Wellbeing, Personal Care, Foods",
+      "market_position": "Market leader in many categories",
+      "competitors": [
+        "P&G",
+        "ITC",
+        "Dabur",
+        "Godrej Consumer",
+        "Nirma"
+      ],
+      "challenges": "Input inflation; balancing price and volume",
+      "regulatory_exposure": "FSSAI; Legal Metrology; GST",
+      "gd_themes": [
+        "Premiumisation vs mass",
+        "Rural demand"
+      ],
+      "ir_url": "https://www.hul.co.in/investor-relations/",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "itc",
+      "name": "ITC",
+      "aliases": [
+        "ITC",
+        "Aashirvaad"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: ITC",
+      "ownership": "Widely held (BAT is the largest shareholder)",
+      "business_model": "Conglomerate: cigarettes, FMCG foods and personal care, agri-business (including e-Choupal), paperboards and packaging; hotels demerged in 2025.",
+      "products": "Aashirvaad, Sunfeast, Bingo, Yippee; cigarettes; agri commodities; paperboards",
+      "revenue_sources": "Cigarettes (largest profit pool), FMCG, agri, paper",
+      "market_position": "Leading staples and snacks player; largest cigarette company",
+      "competitors": [
+        "HUL",
+        "Nestlé",
+        "Britannia",
+        "Adani/AWL"
+      ],
+      "challenges": "Tobacco taxation; FMCG margins",
+      "regulatory_exposure": "Tobacco laws; FSSAI",
+      "gd_themes": [
+        "Sin taxes",
+        "Agri value chains (e-Choupal)"
+      ],
+      "ir_url": "https://www.itcportal.com/investor/",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "marico",
+      "name": "Marico",
+      "aliases": [
+        "Marico",
+        "Parachute",
+        "Saffola"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: MARICO",
+      "ownership": "Promoter (Mariwala family)",
+      "business_model": "Hair-care and edible-oil FMCG with growing foods and digital-first brands; international business in Bangladesh, Vietnam and others.",
+      "products": "Parachute, Saffola, Nihar, Livon, Set Wet",
+      "revenue_sources": "Coconut oil, Saffola, value-added hair oils, international",
+      "market_position": "Leader in coconut oil",
+      "competitors": [
+        "Dabur",
+        "Emami",
+        "AWL Agri (edible oil)"
+      ],
+      "challenges": "Copra price volatility",
+      "regulatory_exposure": "FSSAI",
+      "gd_themes": [
+        "Commodity risk in FMCG"
+      ],
+      "ir_url": "https://marico.com/investors",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "britannia",
+      "name": "Britannia Industries",
+      "aliases": [
+        "Britannia"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: BRITANNIA",
+      "ownership": "Wadia group",
+      "business_model": "Bakery and dairy foods company with wide rural reach.",
+      "products": "Good Day, Marie Gold, NutriChoice, bread, cake, rusk, cheese (Britannia Bel)",
+      "revenue_sources": "Biscuits, adjacent bakery, dairy",
+      "market_position": "Leader in biscuits",
+      "competitors": [
+        "Parle",
+        "ITC",
+        "Mondelez"
+      ],
+      "challenges": "Wheat, sugar, milk and palm-oil costs",
+      "regulatory_exposure": "FSSAI",
+      "gd_themes": [
+        "Pack-size (bridge packs) strategy"
+      ],
+      "ir_url": "https://www.britannia.co.in/investors",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "nestle-india",
+      "name": "Nestlé India",
+      "aliases": [
+        "Nestle",
+        "Nestlé",
+        "Maggi"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: NESTLEIND",
+      "ownership": "Nestlé S.A.",
+      "business_model": "Packaged foods and beverages with direct milk procurement (e.g. Moga, Punjab).",
+      "products": "Maggi, Nescafé, KitKat, Munch, Cerelac, milk products",
+      "revenue_sources": "Milk products & nutrition, prepared dishes, confectionery, beverages",
+      "market_position": "Leader in instant noodles and infant nutrition",
+      "competitors": [
+        "HUL",
+        "ITC",
+        "Mondelez",
+        "Amul"
+      ],
+      "challenges": "Milk and coffee costs; urban demand moderation",
+      "regulatory_exposure": "FSSAI",
+      "gd_themes": [
+        "Nutrition labelling",
+        "Dairy procurement"
+      ],
+      "ir_url": "https://www.nestle.in/investors",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "gcpl",
+      "name": "Godrej Consumer Products",
+      "aliases": [
+        "Godrej Consumer",
+        "GCPL"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: GODREJCP",
+      "ownership": "Godrej group",
+      "business_model": "Household and personal-care FMCG in India, Indonesia, Africa and Latin America.",
+      "products": "Good Knight, HIT, Cinthol, Godrej No.1, hair colour",
+      "revenue_sources": "Home care, personal care; international",
+      "market_position": "Leader in household insecticides",
+      "competitors": [
+        "Reckitt",
+        "HUL",
+        "Jyothy Labs"
+      ],
+      "challenges": "International volatility; palm-oil costs",
+      "regulatory_exposure": "Insecticides Act; FSSAI",
+      "gd_themes": [
+        "Emerging-market FMCG"
+      ],
+      "ir_url": "https://godrejcp.com/investors",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "tata-consumer",
+      "name": "Tata Consumer Products",
+      "aliases": [
+        "Tata Consumer",
+        "Tata Tea"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: TATACONSUM",
+      "ownership": "Tata group",
+      "business_model": "Beverages and foods company expanding into premium foods via acquisitions.",
+      "products": "Tata Tea, Tata Salt, Tata Sampann, Himalayan, Ching's (Capital Foods), Organic India, Tata Starbucks (JV)",
+      "revenue_sources": "India beverages and foods; international beverages",
+      "market_position": "Leader in branded salt; major tea brand",
+      "competitors": [
+        "HUL",
+        "ITC",
+        "Nestlé"
+      ],
+      "challenges": "Tea prices; integrating acquisitions",
+      "regulatory_exposure": "FSSAI",
+      "gd_themes": [
+        "Premium foods",
+        "Acquisition-led growth"
+      ],
+      "ir_url": "https://www.tataconsumer.com/investors",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "emami",
+      "name": "Emami",
+      "aliases": [
+        "Emami",
+        "Navratna",
+        "Zandu"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: EMAMILTD",
+      "ownership": "Promoter",
+      "business_model": "Personal-care and Ayurvedic healthcare FMCG.",
+      "products": "Navratna, BoroPlus, Zandu, Kesh King",
+      "revenue_sources": "Personal care, healthcare",
+      "market_position": "Leader in cooling oils and antiseptic creams",
+      "competitors": [
+        "Dabur",
+        "HUL",
+        "Marico"
+      ],
+      "challenges": "Seasonality (summer/winter brands); rural demand",
+      "regulatory_exposure": "FSSAI, AYUSH",
+      "gd_themes": [
+        "Ayurveda as a business"
+      ],
+      "ir_url": "https://www.emamiltd.in/investors/",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "colgate",
+      "name": "Colgate-Palmolive (India)",
+      "aliases": [
+        "Colgate"
+      ],
+      "sector": "fmcg",
+      "listing": "NSE: COLPAL",
+      "ownership": "Colgate-Palmolive Company (US)",
+      "business_model": "Oral-care focused FMCG with personal-care products.",
+      "products": "Toothpaste, toothbrushes, Palmolive personal care",
+      "revenue_sources": "Oral care",
+      "market_position": "Market leader in toothpaste",
+      "competitors": [
+        "HUL (Pepsodent, Closeup)",
+        "Dabur",
+        "Patanjali"
+      ],
+      "challenges": "Urban slowdown; premiumisation pace",
+      "regulatory_exposure": "FSSAI/CDSCO",
+      "gd_themes": [
+        "Category penetration in rural India"
+      ],
+      "ir_url": "https://www.colgatepalmolive.co.in/investors",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "eternal-blinkit",
+      "name": "Eternal (Zomato, Blinkit)",
+      "aliases": [
+        "Eternal",
+        "Blinkit",
+        "Zomato"
+      ],
+      "sector": "quick_commerce",
+      "listing": "NSE: ETERNAL",
+      "ownership": "Widely held",
+      "business_model": "Consumer internet group: food delivery (Zomato), quick commerce (Blinkit), going-out (District) and B2B supplies (Hyperpure).",
+      "products": "Blinkit, Zomato, District, Hyperpure",
+      "revenue_sources": "Commissions, delivery fees, advertising, inventory margins",
+      "market_position": "Quick-commerce leader by orders and stores",
+      "competitors": [
+        "Swiggy",
+        "Zepto",
+        "Flipkart Minutes",
+        "BigBasket",
+        "Amazon Now"
+      ],
+      "challenges": "Dark-store capex; competitive intensity; gig-worker regulation",
+      "regulatory_exposure": "CCI; FDI rules; state gig-worker laws",
+      "gd_themes": [
+        "Quick commerce vs kirana",
+        "Gig economy"
+      ],
+      "ir_url": "https://www.eternal.com/investor-relations/",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "swiggy-instamart",
+      "name": "Swiggy (Instamart)",
+      "aliases": [
+        "Swiggy",
+        "Instamart"
+      ],
+      "sector": "quick_commerce",
+      "listing": "NSE: SWIGGY",
+      "ownership": "Widely held",
+      "business_model": "Food delivery plus quick commerce (Instamart) and dining-out services.",
+      "products": "Swiggy food delivery, Instamart, Dineout",
+      "revenue_sources": "Commissions, delivery fees, advertising",
+      "market_position": "Number three in quick commerce by orders",
+      "competitors": [
+        "Eternal",
+        "Zepto",
+        "Flipkart Minutes"
+      ],
+      "challenges": "Instamart losses; competing on store density",
+      "regulatory_exposure": "CCI; FDI; gig-worker laws",
+      "gd_themes": [
+        "Quick commerce profitability"
+      ],
+      "ir_url": "https://www.swiggy.com/corporate/investor-relations/",
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "zepto",
+      "name": "Zepto",
+      "aliases": [
+        "Zepto"
+      ],
+      "sector": "quick_commerce",
+      "listing": "Unlisted (IPO filed confidentially, per YourStory, Jan 2026)",
+      "ownership": "Private (VC-backed)",
+      "business_model": "Pure-play quick commerce with high orders per dark store; café format.",
+      "products": "Zepto app, Zepto Café",
+      "revenue_sources": "Product margins, delivery fees, advertising",
+      "market_position": "Number two in quick commerce by orders",
+      "competitors": [
+        "Blinkit",
+        "Instamart",
+        "Flipkart Minutes"
+      ],
+      "challenges": "Path to profitability; capital needs",
+      "regulatory_exposure": "CCI; FDI (inventory model questions)",
+      "gd_themes": [
+        "Quick commerce funding model"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    },
+    {
+      "id": "amazon-india",
+      "name": "Amazon India",
+      "aliases": [
+        "Amazon"
+      ],
+      "sector": "ecommerce",
+      "listing": "Unlisted in India",
+      "ownership": "Amazon.com",
+      "business_model": "Marketplace e-commerce, grocery (Amazon Fresh), quick commerce (Amazon Now), Prime and payments.",
+      "products": "Marketplace, Fresh, Now, Prime, Amazon Pay",
+      "revenue_sources": "Commissions, advertising, logistics, subscriptions",
+      "market_position": "Leading e-commerce marketplace",
+      "competitors": [
+        "Flipkart",
+        "Reliance",
+        "Meesho"
+      ],
+      "challenges": "Regulatory scrutiny; quick-commerce catch-up",
+      "regulatory_exposure": "FDI e-commerce rules; CCI",
+      "gd_themes": [
+        "E-commerce regulation"
+      ],
+      "ir_url": null,
+      "recruitment": {
+        "status": "not_in_brief",
+        "note": "Not in the user's recruiter brief. Tracked for industry intelligence; this does not mean the company has never recruited from TSU/IRMA."
+      },
+      "latest_results": null,
+      "profile_basis": "Qualitative profile compiled from general knowledge at build time (Dec 2026). Verify against the latest annual report before quoting; numbers are only shown where a source is attached."
+    }
+  ]
+}

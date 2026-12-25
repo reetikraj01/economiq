@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gva_manufacturing_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Real value added by manufacturing — factory output minus the cost of inputs, at constant prices.",
+  "how_to_read": [
+    "Compare with IIP manufacturing (volume) and the PMI (breadth of expansion).",
+    "Value added can rise when input costs fall, even if output volumes are flat."
+  ],
+  "why_it_matters": "Manufacturing creates formal jobs and drives exports and investment.",
+  "related": [
+    "iip_manufacturing_growth",
+    "pmi_manufacturing",
+    "gva_real_growth"
+  ],
+  "ai_assisted": true
+}

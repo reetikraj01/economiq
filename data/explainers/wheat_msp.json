@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "indicator_id": "wheat_msp",
+  "depth": "full",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The Minimum Support Price (MSP) for wheat is the price at which the government, through FCI and state agencies, promises to buy wheat from farmers. The Cabinet fixes it every year on the recommendation of the Commission for Agricultural Costs and Prices (CACP), before sowing, for the next marketing season — RMS 2027-28 means wheat harvested and sold in spring 2027.",
+  "analogy": "It is a price floor the government guarantees — but only where it actually buys.",
+  "how_it_works": [
+    "CACP estimates the cost of production (A2+FL: paid-out costs plus the value of family labour)",
+    "The government fixes MSP — current policy is at least 1.5 times this cost",
+    "Agencies procure at MSP, mostly in Punjab, Haryana, Madhya Pradesh, Uttar Pradesh and Rajasthan",
+    "Procured wheat feeds the ration system (free grain), buffer stocks and open-market sales that cap prices"
+  ],
+  "how_to_read": [
+    "Compare the increase with inflation: a rise below CPI inflation is a real cut.",
+    "Compare with other crops' MSP increases — relative MSPs signal what the government wants farmers to grow.",
+    "MSP matters most where procurement actually happens; elsewhere market prices rule."
+  ],
+  "reading": {
+    "value": 2610,
+    "period": "RMS 2027-28",
+    "headline": "₹2,610 per quintal — up only ₹25 (0.97%) from ₹2,585.",
+    "text": "That is the smallest rise among rabi crops: mustard rose ₹413, lentil ₹390 and safflower ₹675. The signal is deliberate — with record wheat stocks, the government is nudging farmers towards oilseeds and pulses that India imports. The margin over cost is still large (106% over the A2+FL cost of ₹1,264), but with CPI inflation at 6.17% the wheat MSP has fallen in real terms."
+  },
+  "impact": {
+    "overall": [
+      {
+        "text": "Keeps procurement costs and the food subsidy bill in check while fuel and fertiliser subsidies are already under pressure.",
+        "type": "expected"
+      },
+      {
+        "text": "Signals diversification away from wheat towards oilseeds and pulses, which could reduce import dependence over time.",
+        "type": "observed",
+        "ev": [
+          "e1"
+        ]
+      },
+      {
+        "text": "MSP sets a floor under wheat prices; large government stocks and open-market sales cap prices from above.",
+        "type": "expected"
+      }
+    ],
+    "rural": [
+      {
+        "text": "Wheat farmers in procurement states see almost no rise in their guaranteed price while input and living costs rise — a real income squeeze (see the worked example).",
+        "type": "expected"
+      },
+      {
+        "text": "Wheat sowing is already lagging (area −11% as of 11 December); some farmers may shift land to mustard, where both MSP and market prices are more attractive.",
+        "type": "observed",
+        "ev": [
+          "e3"
+        ]
+      },
+      {
+        "text": "Industry still cites higher MSPs across crops as a support for rural demand — but wheat's tiny rise adds little.",
+        "type": "observed",
+        "ev": [
+          "e4"
+        ]
+      }
+    ],
+    "urban": [
+      {
+        "text": "Keeps a lid on wheat and atta prices over time, which benefits urban consumers.",
+        "type": "expected"
+      },
+      {
+        "text": "Flour mills and biscuit makers get more predictable wheat costs.",
+        "type": "expected"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "kind": "rule",
+      "text": "MSP for RMS 2027-28: wheat ₹2,610 (+₹25), cost (A2+FL) ₹1,264, margin 106%; barley +₹136, gram +₹83, lentil +₹390, rapeseed & mustard +₹413, safflower +₹675. Approved by the Cabinet on 30 Sep 2026.",
+      "source_name": "PIB Backgrounder – MSP for Rabi Marketing Season 2027-28",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868",
+      "when": "29 Oct 2026"
+    },
+    {
+      "id": "e2",
+      "kind": "observed",
+      "text": "CPI inflation was 6.17% in November 2026 (rural 6.74%).",
+      "source_name": "MoSPI – CPI press release, Nov 2026 (base 2024=100)",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e3",
+      "kind": "observed",
+      "text": "Wheat sown on 249.30 lakh hectares as of 11 December, against 280.90 lakh hectares a year earlier (−11.25%).",
+      "source_name": "JM Financial (UPAg data) – rabi acreage, 11 Dec 2026",
+      "source_url": "https://www.jmfinancialservices.in/market-news-and-insights/1754380",
+      "when": "14 Dec 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "Mahindra's farm equipment business said higher MSPs for food grains and better farm cash flows were supporting rural demand.",
+      "source_name": "Krishi Jagran – Mahindra FEB tractor sales, Nov 2026",
+      "source_url": "https://krishijagran.com/news/mahindra-farm-equipment-business-sells-38-558-tractors-in-november-2026/?amp=1",
+      "when": "1 Dec 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "Government wheat stocks stood at 42.36 mt at the start of December, against a 1 January norm of 13.8 mt.",
+      "source_name": "Business Recorder (Reuters) – India's grain stocks, 16 Dec 2026",
+      "source_url": "https://www.brecorder.com/news/40453923",
+      "when": "16 Dec 2026"
+    }
+  ],
+  "worked_example": {
+    "title": "A wheat farmer selling 50 quintals at MSP",
+    "intro": "Illustrative sale; MSP figures are official. 'Real' compares the price rise with 6.17% CPI inflation.",
+    "columns": [
+      "Case",
+      "RMS 2026-27",
+      "RMS 2027-28",
+      "What it means"
+    ],
+    "rows": [
+      {
+        "segment": "rural",
+        "label": "Revenue from selling 50 quintals at MSP",
+        "calc": {
+          "type": "multiply",
+          "base": 50,
+          "factors": [
+            2585,
+            2610
+          ],
+          "expect": [
+            129250,
+            130500
+          ]
+        },
+        "cells": [
+          "₹1,29,250",
+          "₹1,30,500",
+          "+₹1,250"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "MSP needed just to keep pace with 6.17% inflation",
+        "calc": {
+          "type": "grow",
+          "amount": 2585,
+          "pcts": [
+            0,
+            6.17
+          ],
+          "expect": [
+            2585,
+            2744
+          ]
+        },
+        "cells": [
+          "₹2,585",
+          "₹2,744 needed",
+          "₹2,610 is ₹134 short"
+        ]
+      },
+      {
+        "segment": "rural",
+        "label": "Real change in the wheat MSP",
+        "calc": {
+          "type": "real_change",
+          "nominal_pct": 0.97,
+          "inflation_pct": 6.17,
+          "expect": [
+            -4.9
+          ]
+        },
+        "cells": [
+          "₹2,585",
+          "₹2,610 (+0.97%)",
+          "−4.90% in real terms"
+        ]
+      }
+    ],
+    "takeaway": "₹1,250 more on 50 quintals looks like a gain, but in purchasing-power terms the wheat MSP fell by about 4.9%."
+  },
+  "gd_lines": [
+    "A 0.97% MSP rise for wheat against 6% inflation is a real cut — MSP is being used as a crop-diversification signal, not only as income support.",
+    "Relative MSPs are a planning tool: mustard and lentil got roughly 16 times wheat's increase.",
+    "MSP's reach is limited — it mainly supports farmers in the few states where procurement is strong."
+  ],
+  "caveats": [
+    "The 1.5× rule uses the A2+FL cost; farmer groups argue for the broader C2 cost, which includes land rent and interest on capital.",
+    "The list of major procurement states is background knowledge, not data collected in this dashboard."
+  ],
+  "related": [
+    "monsoon_rainfall_lpa",
+    "kharif_foodgrain_1ae",
+    "foodgrain_target",
+    "cpi_rural_yoy",
+    "cfpi_combined_yoy"
+  ],
+  "ai_assisted": true
+}

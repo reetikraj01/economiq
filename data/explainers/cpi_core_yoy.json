@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "cpi_core_yoy",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "CPI inflation excluding food and fuel — the underlying, demand-driven price pressure in goods and services.",
+  "how_to_read": [
+    "Core is sticky: once it rises, it tends to stay up.",
+    "RBI watches core to judge whether a food or fuel shock is spreading. In the new 2024-base CPI, MoSPI does not publish a core index, so analysts compute it."
+  ],
+  "why_it_matters": "It tells you whether inflation is a passing shock or broad-based.",
+  "related": [
+    "cpi_combined_yoy",
+    "cpi_urban_yoy",
+    "repo_rate"
+  ],
+  "ai_assisted": true
+}

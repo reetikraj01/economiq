@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "collection_timestamp": "2026-12-23T16:20:00+05:30",
+  "events": [
+    {
+      "date": "2026-05-14",
+      "actor": "Amul (GCMMF) and Mother Dairy",
+      "action": "Consumer milk prices +₹2/litre across major variants",
+      "side": "consumer",
+      "source_name": "Business Today",
+      "source_url": "https://www.businesstoday.in/personal-finance/news/story/amul-mother-dairy-raise-milk-prices-by-rs-2-per-litre-from-may-14-check-new-rates-here-531378-2026-05-14"
+    },
+    {
+      "date": "2026-11-12",
+      "actor": "Amul (GCMMF)",
+      "action": "Amul Taaza +₹2 to ₹62/l (3.3%); Amul Gold +₹4 to ₹80/l (5.5%)",
+      "side": "consumer",
+      "source_name": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/india/amul-raises-milk-prices-by-rs-2-4-per-litre-from-november-12-4214998"
+    },
+    {
+      "date": "2026-11-12",
+      "actor": "Mother Dairy",
+      "action": "Liquid milk +₹2–4/litre",
+      "side": "consumer",
+      "source_name": "Siasat (PTI)",
+      "source_url": "https://www.siasat.com/after-mother-dairy-amul-increases-prices-by-5-per-cent-3574698/"
+    },
+    {
+      "date": "2026-11-18",
+      "actor": "CareEdge Ratings (assessment)",
+      "action": "Retail milk prices up ₹4–8/litre in FY27; supply tight even in the winter flush",
+      "side": "analysis",
+      "source_name": "Moneylife",
+      "source_url": "https://www.moneylife.in/article/milk-prices-rise-by-48-a-litre-as-supply-remains-tight-even-during-winter-flush-season-careedge/82214.html"
+    },
+    {
+      "date": "2026-12-01",
+      "actor": "Amul Dairy (Kaira District union)",
+      "action": "Farmer procurement price +₹20 per kg fat",
+      "side": "farmer",
+      "source_name": "DeshGujarat",
+      "source_url": "https://deshgujarat.com/2026/12/02/amul-hikes-pay-for-milk-producers-by-rs-20-per-kg-fat/"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Amul reached ₹1 lakh crore in brand turnover in 2025-26; GCMMF has about 36 lakh farmer members.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/india/amul-raises-milk-prices-by-rs-2-4-per-litre-from-november-12-4214998"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "indicator_id": "iip_mining_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Output of mining and quarrying — coal, crude oil, natural gas, metallic and non-metallic minerals.",
+  "how_to_read": [
+    "Heavy rain halts mining, so it is seasonal.",
+    "Coal output follows power demand."
+  ],
+  "why_it_matters": "It matters for mineral-rich states and for energy security.",
+  "related": [
+    "iip_growth",
+    "iip_electricity_growth"
+  ],
+  "ai_assisted": true
+}

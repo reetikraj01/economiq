@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "gfce_real_growth",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "Government Final Consumption Expenditure — government spending on salaries, goods and services (not investment and not transfers like subsidies or pensions).",
+  "how_to_read": [
+    "Negative growth means the government is restraining day-to-day spending.",
+    "Capital spending is counted in GFCF, not here."
+  ],
+  "why_it_matters": "It shows how much direct demand the government is adding to the economy.",
+  "related": [
+    "fiscal_deficit_pct_be",
+    "total_expenditure_pct_be",
+    "gdp_real_growth"
+  ],
+  "ai_assisted": true
+}

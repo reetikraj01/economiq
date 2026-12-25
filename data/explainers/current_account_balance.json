@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "current_account_balance",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "The broadest measure of India's transactions with the world — trade in goods and services plus income and remittances — as a percentage of GDP.",
+  "how_to_read": [
+    "A deficit above about 2.5–3% of GDP is generally seen as a vulnerability for India.",
+    "It must be financed by capital inflows (FDI, portfolio, loans) or by drawing down reserves."
+  ],
+  "why_it_matters": "It is the key measure of external vulnerability.",
+  "related": [
+    "merch_trade_deficit",
+    "forex_reserves",
+    "fdi_inflows"
+  ],
+  "ai_assisted": true
+}

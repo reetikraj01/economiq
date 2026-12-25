@@ -1,0 +1,926 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-23",
+  "note": "Qualitative fields are ECONOMIQ analysis. Market sizes and forecasts appear only with a source, publication date, horizon and methodology.",
+  "sectors": [
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "Bank credit growth",
+          "value": "20.3% YoY (30 Nov 2026)",
+          "type": "realised",
+          "source_name": "RBI WSS",
+          "source_url": "https://www.rbi.org.in/scripts/WSSView.aspx?Id=28896"
+        },
+        {
+          "label": "Deposit growth",
+          "value": "16.4% YoY (15 Nov 2026)",
+          "type": "realised",
+          "source_name": "AIR News (RBI data)",
+          "source_url": "https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report/"
+        },
+        {
+          "label": "Repo rate",
+          "value": "6.00% (from 4 Dec 2026)",
+          "type": "realised",
+          "source_name": "RBI",
+          "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        }
+      ],
+      "id": "bfsi",
+      "name": "BFSI",
+      "priority": 1,
+      "overview": "Banks, NBFCs, microfinance, insurance, payments and capital markets. The largest recruiter of TSU/IRMA graduates in the 2023–25 cohort (41.16% of accepted offers, per the user's brief).",
+      "demand_drivers": [
+        "Formalisation and digital payments (UPI)",
+        "Housing, vehicle and MSME credit demand",
+        "Financial inclusion in rural India"
+      ],
+      "supply_side": [
+        "Deposit mobilisation lagging credit",
+        "Capital adequacy and co-lending partnerships",
+        "Technology and collections infrastructure"
+      ],
+      "competitive_landscape": "Public banks dominate deposits; private banks lead retail growth; NBFCs and MFIs serve underbanked segments; fintechs compete in distribution and payments.",
+      "major_companies": [
+        "icici-bank",
+        "axis-bank",
+        "idfc-first-bank",
+        "lt-finance",
+        "smfg-india-credit",
+        "npci",
+        "phonepe"
+      ],
+      "regulatory_environment": [
+        "RBI scale-based NBFC regulation",
+        "Microfinance directions (pricing, indebtedness limits)",
+        "UPI market-share caps (NPCI)",
+        "Digital lending guidelines"
+      ],
+      "challenges": [
+        "Funding costs rising after 75 bp of hikes",
+        "Unsecured and MFI asset quality",
+        "Credit–deposit gap"
+      ],
+      "opportunities": [
+        "Rural credit and agri-value-chain finance",
+        "Co-lending with NBFCs",
+        "Wealth and insurance distribution"
+      ],
+      "outlook": "Strong credit demand meets tighter monetary conditions; deposit franchises and risk discipline will separate winners in 2027.",
+      "gd_topics": [
+        "gd-credit-deposit-gap",
+        "gd-rbi-hike-supply-shock",
+        "gt-dpi-inclusion"
+      ],
+      "indicators": [
+        "repo_rate",
+        "bank_credit_growth",
+        "bank_deposit_growth",
+        "crr"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "HUL underlying volume growth",
+          "value": "7% (Q2 FY27)",
+          "type": "realised_company",
+          "source_name": "Business Standard",
+          "source_url": "https://www.business-standard.com/s/2gA9FdN"
+        },
+        {
+          "label": "Rural CPI inflation",
+          "value": "6.74% (Nov 2026)",
+          "type": "realised",
+          "source_name": "MoSPI",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348"
+        },
+        {
+          "label": "WPI manufactured products",
+          "value": "9.05% (Nov 2026)",
+          "type": "realised",
+          "source_name": "Ministry of Commerce via FPJ",
+          "source_url": "https://freepressjournal.in/business/wpi-eases-to-1192-in-nov-as-fuel-manufactured-product-prices-drive-moderation"
+        }
+      ],
+      "id": "fmcg",
+      "name": "FMCG",
+      "priority": 2,
+      "overview": "Packaged foods, personal care and home care. Second-largest recruiting sector in the 2023–25 cohort (26.53%). Rural reach, distribution and brand-building define the industry.",
+      "demand_drivers": [
+        "Rural incomes (crop output, wages, transfers)",
+        "Premiumisation in urban India",
+        "New channels: quick commerce and e-commerce"
+      ],
+      "supply_side": [
+        "Commodity inputs (palm oil, wheat, milk, crude derivatives)",
+        "Distribution reach and trade margins",
+        "Packaging costs"
+      ],
+      "competitive_landscape": "Large MNC and Indian incumbents face D2C brands, regional players and retailer private labels; quick commerce lowers entry barriers.",
+      "major_companies": [
+        "hul",
+        "itc",
+        "dabur",
+        "marico",
+        "britannia",
+        "nestle-india",
+        "gcpl",
+        "tata-consumer",
+        "emami",
+        "colgate"
+      ],
+      "regulatory_environment": [
+        "FSSAI labelling and front-of-pack nutrition rules",
+        "GST rate changes",
+        "Legal Metrology (pack sizes)"
+      ],
+      "challenges": [
+        "Input inflation (WPI manufactured ~9%)",
+        "Rural inflation above urban",
+        "Channel conflict between kiranas and quick commerce"
+      ],
+      "opportunities": [
+        "Bridge packs and rural distribution",
+        "Health and premium portfolios",
+        "Quick-commerce-specific assortments"
+      ],
+      "outlook": "Volume growth held up through Q2 FY27, but H2 FY27 price increases and a weak kharif harvest test rural demand.",
+      "gd_topics": [
+        "gt-premiumisation",
+        "gd-quick-commerce-kirana",
+        "gd-milk-price-coop"
+      ],
+      "indicators": [
+        "cpi_rural_yoy",
+        "cpi_urban_yoy",
+        "cfpi_combined_yoy",
+        "wpi_manufactured_yoy"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "pharma",
+      "name": "Pharmaceuticals",
+      "priority": 8,
+      "overview": "Generic formulations for India and export markets, APIs, CDMO, and animal health – relevant to dairy and livestock productivity.",
+      "demand_drivers": [
+        "Chronic-disease burden",
+        "Export demand for generics",
+        "Animal health in livestock"
+      ],
+      "supply_side": [
+        "API dependence on China",
+        "USFDA compliance",
+        "PLI for bulk drugs"
+      ],
+      "competitive_landscape": "Highly fragmented domestic market; large Indian firms (Sun, Cipla, Dr Reddy's) and MNCs.",
+      "major_companies": [
+        "boehringer-ingelheim",
+        "cipla-health"
+      ],
+      "regulatory_environment": [
+        "CDSCO approvals",
+        "Drug price control (NLEM/DPCO)",
+        "Schedule M (GMP) upgrade"
+      ],
+      "challenges": [
+        "Price controls",
+        "US pricing pressure",
+        "Quality compliance"
+      ],
+      "opportunities": [
+        "CDMO",
+        "Animal health",
+        "Rural pharmacy and OTC"
+      ],
+      "outlook": "Not yet researched in this build – add sourced forecasts with date, horizon and methodology.",
+      "gd_topics": [],
+      "indicators": []
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "healthcare",
+      "name": "Healthcare",
+      "priority": 8,
+      "overview": "Hospitals, diagnostics, health insurance and consumer health.",
+      "demand_drivers": [
+        "Insurance penetration (incl. Ayushman Bharat)",
+        "Ageing and lifestyle disease"
+      ],
+      "supply_side": [
+        "Doctor and bed shortages in rural areas"
+      ],
+      "competitive_landscape": "Corporate hospital chains in cities; public system in rural areas.",
+      "major_companies": [
+        "cipla-health"
+      ],
+      "regulatory_environment": [
+        "Clinical Establishments Act",
+        "IRDAI"
+      ],
+      "challenges": [
+        "Rural access",
+        "Affordability"
+      ],
+      "opportunities": [
+        "Telemedicine",
+        "Consumer health"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [],
+      "indicators": []
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "Agriculture GVA growth",
+          "value": "2.1% (Q2 FY27)",
+          "type": "realised",
+          "source_name": "NSO via Business Standard",
+          "source_url": "https://www.business-standard.com/s/2gAuT5A"
+        },
+        {
+          "label": "Kharif foodgrain (1st AE)",
+          "value": "167.14 MT (2026-27)",
+          "type": "estimate",
+          "source_name": "PIB / MoAFW",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+        },
+        {
+          "label": "Monsoon rainfall",
+          "value": "87% of LPA (Jun–Sep 2026)",
+          "type": "realised",
+          "source_name": "IMD via The Wire",
+          "source_url": "https://thewire.in/environment/indias-southwest-monsoon-begins-retreat-leaving-a-13-rainfall-deficit"
+        }
+      ],
+      "id": "agri",
+      "name": "Agriculture & agribusiness",
+      "priority": 3,
+      "overview": "Crop production, inputs (seeds, fertiliser, crop protection, machinery), markets and procurement, and agri-finance. 2026-27 is an El Niño year with a 13% monsoon deficit.",
+      "demand_drivers": [
+        "Food demand and nutrition diversification",
+        "Exports (rice, spices, marine)",
+        "Processing and organised retail"
+      ],
+      "supply_side": [
+        "Monsoon dependence (~60% of farmers rain-fed)",
+        "Input availability and subsidies",
+        "Small landholdings"
+      ],
+      "competitive_landscape": "Input majors (Coromandel, PI, UPL), integrators (Godrej Agrovet), traders/processors (AWL, ITC) and cooperatives (IFFCO, Amul) alongside agri-tech start-ups.",
+      "major_companies": [
+        "coromandel",
+        "pi-industries",
+        "godrej-agrovet",
+        "awl-agri",
+        "itc",
+        "shakti-pumps"
+      ],
+      "regulatory_environment": [
+        "MSP and procurement",
+        "Fertiliser nutrient-based subsidy",
+        "Export restrictions on staples",
+        "Insecticides Act / Seeds Act"
+      ],
+      "challenges": [
+        "El Niño and a deficient monsoon",
+        "Oilseed shortfall (soybean −29%)",
+        "Imported input costs with a weaker rupee"
+      ],
+      "opportunities": [
+        "Crop diversification to oilseeds/pulses",
+        "Solar irrigation (PM-KUSUM)",
+        "FPO-led aggregation"
+      ],
+      "outlook": "Rabi sowing and reservoir levels will decide whether the kharif shortfall is offset; food inflation stays a risk into 2027.",
+      "gd_topics": [
+        "gd-msp-diversification",
+        "gt-fpo-scale",
+        "gt-coop-vs-corporate"
+      ],
+      "indicators": [
+        "gva_agriculture_growth",
+        "kharif_foodgrain_1ae",
+        "monsoon_rainfall_lpa",
+        "cfpi_combined_yoy",
+        "wheat_msp"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "Retail milk price change in FY27",
+          "value": "+₹4–8 per litre",
+          "type": "realised",
+          "source_name": "CareEdge via Moneylife",
+          "source_url": "https://www.moneylife.in/article/milk-prices-rise-by-48-a-litre-as-supply-remains-tight-even-during-winter-flush-season-careedge/82214.html"
+        },
+        {
+          "label": "Amul brand turnover",
+          "value": "₹1 lakh crore (2025-26)",
+          "type": "realised_company",
+          "source_name": "Deccan Herald",
+          "source_url": "https://www.deccanherald.com/india/amul-raises-milk-prices-by-rs-2-4-per-litre-from-november-12-4214998"
+        }
+      ],
+      "id": "dairy",
+      "name": "Dairy",
+      "priority": 4,
+      "overview": "India's largest agricultural commodity by value, organised around the cooperative Anand pattern (Amul) alongside private dairies. Central to TSU/IRMA's history.",
+      "demand_drivers": [
+        "Protein demand and value-added products (cheese, paneer, whey)",
+        "Quick commerce and modern retail"
+      ],
+      "supply_side": [
+        "Fodder and feed costs",
+        "Animal productivity and genetics",
+        "Cold chain"
+      ],
+      "competitive_landscape": "Cooperatives (Amul/GCMMF, Nandini, Mother Dairy via NDDB) compete with private dairies (Heritage, Hatsun, Dodla) and MNCs in value-added segments.",
+      "major_companies": [
+        "amul-gcmmf",
+        "nddb",
+        "mother-dairy",
+        "banas-dairy",
+        "heritage-foods",
+        "nestle-india"
+      ],
+      "regulatory_environment": [
+        "FSSAI standards",
+        "Cooperative law and the Ministry of Cooperation",
+        "Animal-disease control programmes"
+      ],
+      "challenges": [
+        "Tight supply after a deficient monsoon",
+        "Consumer affordability",
+        "Low yields per animal"
+      ],
+      "opportunities": [
+        "Value-added products",
+        "Bio-CNG and circular economy",
+        "Exports of dairy ingredients"
+      ],
+      "outlook": "Prices stay firm until fodder availability improves; cooperatives are passing higher prices to farmers.",
+      "gd_topics": [
+        "gd-milk-price-coop",
+        "gt-coop-vs-corporate"
+      ],
+      "indicators": [
+        "cfpi_combined_yoy"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "Soybean output (1st AE)",
+          "value": "10.2 MT vs 14.3 MT",
+          "type": "estimate",
+          "source_name": "Global Agriculture (MoAFW data)",
+          "source_url": "https://www.global-agriculture.com/india-region/indias-preliminary-foodgrain-estimates-point-to-3-6-lower-output-in-2026-27/"
+        }
+      ],
+      "id": "food_processing",
+      "name": "Food processing",
+      "priority": 3,
+      "overview": "Edible oils, staples, sugar and ethanol, packaged foods, cold chains and warehousing.",
+      "demand_drivers": [
+        "Urbanisation and convenience",
+        "Ethanol blending"
+      ],
+      "supply_side": [
+        "Raw-material seasonality",
+        "Import dependence for edible oils"
+      ],
+      "competitive_landscape": "Large processors and brands (AWL, ITC, Tata Consumer) plus many unorganised MSMEs.",
+      "major_companies": [
+        "awl-agri",
+        "eid-parry",
+        "itc",
+        "tata-consumer"
+      ],
+      "regulatory_environment": [
+        "FSSAI",
+        "Edible-oil import duties",
+        "Ethanol pricing"
+      ],
+      "challenges": [
+        "Input volatility",
+        "Cold-chain gaps"
+      ],
+      "opportunities": [
+        "PLI for food processing",
+        "FPO-linked sourcing"
+      ],
+      "outlook": "Edible-oil import bill rises with low oilseed output and a weaker rupee.",
+      "gd_topics": [
+        "gd-msp-diversification"
+      ],
+      "indicators": [
+        "wpi_food_index_yoy"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "retail",
+      "name": "Retail",
+      "priority": 6,
+      "overview": "Organised and unorganised retail; kiranas still dominate grocery while organised players grow.",
+      "demand_drivers": [
+        "Urban consumption",
+        "Formalisation"
+      ],
+      "supply_side": [
+        "Real estate",
+        "Supply-chain efficiency"
+      ],
+      "competitive_landscape": "Reliance Retail, DMart, Tata (Trent/Star), and online/quick-commerce platforms vs ~1 crore kiranas.",
+      "major_companies": [
+        "reliance-retail",
+        "bigbasket",
+        "flipkart",
+        "amazon-india"
+      ],
+      "regulatory_environment": [
+        "FDI in multi-brand retail restrictions",
+        "Shops & Establishments Acts"
+      ],
+      "challenges": [
+        "Store productivity",
+        "Channel shift online"
+      ],
+      "opportunities": [
+        "Private labels",
+        "Rural organised retail"
+      ],
+      "outlook": "Not yet researched in this build beyond quick commerce.",
+      "gd_topics": [
+        "gd-quick-commerce-kirana"
+      ],
+      "indicators": [
+        "cpi_urban_yoy"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "priority": 6,
+      "overview": "Marketplace and inventory-led online retail.",
+      "demand_drivers": [
+        "Smartphone and UPI penetration",
+        "Tier-2/3 demand"
+      ],
+      "supply_side": [
+        "Logistics networks",
+        "Seller ecosystem"
+      ],
+      "competitive_landscape": "Flipkart and Amazon lead; Meesho in value; Reliance and Tata in grocery.",
+      "major_companies": [
+        "flipkart",
+        "amazon-india",
+        "bigbasket"
+      ],
+      "regulatory_environment": [
+        "FDI marketplace rules",
+        "Consumer Protection (E-commerce) Rules",
+        "CCI"
+      ],
+      "challenges": [
+        "Profitability",
+        "Returns and logistics costs"
+      ],
+      "opportunities": [
+        "ONDC",
+        "Rural e-commerce"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [],
+      "indicators": []
+    },
+    {
+      "market_size": [],
+      "growth_projections": [
+        {
+          "label": "Quick-commerce market opportunity",
+          "value": "$65–70 bn",
+          "type": "forecast",
+          "source_name": "Rubix Industry Insights citing UBS (via ANI)",
+          "source_url": "https://newsable.asianetnews.com/business/quick-commerce-industry-turns-capital-intensive-amid-rising-demand-articleshow-0k88ucc",
+          "publication_date": "2026-12-02",
+          "horizon": "2030",
+          "methodology": "Not disclosed in the report summary"
+        }
+      ],
+      "key_metrics": [
+        {
+          "label": "Order share (Blinkit / Zepto / Instamart)",
+          "value": "46.6% / 32.5% / 20.9%",
+          "type": "estimate",
+          "source_name": "Business Today",
+          "source_url": "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12"
+        }
+      ],
+      "id": "quick_commerce",
+      "name": "Quick commerce",
+      "priority": 6,
+      "overview": "10–30-minute delivery from dark stores. Moving from land-grab expansion to profitability in 2026.",
+      "demand_drivers": [
+        "Urban convenience",
+        "Assortment expansion beyond grocery"
+      ],
+      "supply_side": [
+        "Dark-store density (capex ~₹2.5 crore per store, UBS)",
+        "Delivery fleet"
+      ],
+      "competitive_landscape": "Blinkit leads; Zepto and Instamart follow; Flipkart Minutes, BigBasket, Amazon Now and JioMart are scaling.",
+      "major_companies": [
+        "eternal-blinkit",
+        "zepto",
+        "swiggy-instamart",
+        "flipkart",
+        "bigbasket",
+        "amazon-india",
+        "reliance-retail"
+      ],
+      "regulatory_environment": [
+        "FDI rules on inventory models",
+        "CCI scrutiny of discounting",
+        "State gig-worker welfare laws"
+      ],
+      "challenges": [
+        "Unit economics",
+        "Gig-worker welfare"
+      ],
+      "opportunities": [
+        "Advertising revenue",
+        "Private labels",
+        "Premium assortments"
+      ],
+      "outlook": "Profitability, not store count, is the 2027 test.",
+      "gd_topics": [
+        "gd-quick-commerce-kirana"
+      ],
+      "indicators": []
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "automobile",
+      "name": "Automobile",
+      "priority": 9,
+      "overview": "Passenger vehicles, two-wheelers, tractors and commercial vehicles; tractors and two-wheelers are rural-demand barometers.",
+      "demand_drivers": [
+        "Rural incomes",
+        "Interest rates"
+      ],
+      "supply_side": [
+        "Semiconductors",
+        "EV components"
+      ],
+      "competitive_landscape": "Maruti Suzuki leads PVs; Hero/Honda/TVS/Bajaj in two-wheelers; Mahindra in tractors.",
+      "major_companies": [
+        "suzuki-rnd"
+      ],
+      "regulatory_environment": [
+        "Emission norms",
+        "EV incentives"
+      ],
+      "challenges": [
+        "Rate hikes raise EMIs"
+      ],
+      "opportunities": [
+        "Hybrids/EVs"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [],
+      "indicators": [
+        "iip_manufacturing_growth"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "Manufacturing GVA growth",
+          "value": "9.3% (Q2 FY27)",
+          "type": "realised",
+          "source_name": "NSO via Business Standard",
+          "source_url": "https://www.business-standard.com/s/2gAuT5A"
+        },
+        {
+          "label": "IIP manufacturing",
+          "value": "14.3% (Oct 2026)",
+          "type": "realised",
+          "source_name": "NSO via Policy Edge",
+          "source_url": "https://www.policyedge.in/p/indias-industrial-output-grows-132-in-october-2026-as-all-manufacturing-groups-expand"
+        },
+        {
+          "label": "Manufacturing PMI",
+          "value": "55.7 (Nov 2026)",
+          "type": "realised",
+          "source_name": "HSBC/S&P Global via AIR",
+          "source_url": "https://newsonair.gov.in/indias-manufacturing-activity-reaches-nine-month-high-in-november/"
+        }
+      ],
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "priority": 9,
+      "overview": "Factory output across capital goods, intermediates and consumer goods.",
+      "demand_drivers": [
+        "Infrastructure capex",
+        "PLI schemes",
+        "China+1 sourcing"
+      ],
+      "supply_side": [
+        "Energy costs (WPI fuel & power +31%)",
+        "Skilled labour"
+      ],
+      "competitive_landscape": "Diverse; steel, chemicals, electronics and capital goods lead growth.",
+      "major_companies": [
+        "tata-steel",
+        "ofbusiness",
+        "shakti-pumps",
+        "atomberg"
+      ],
+      "regulatory_environment": [
+        "PLI",
+        "Quality control orders",
+        "Safeguard duties"
+      ],
+      "challenges": [
+        "Input-cost shock"
+      ],
+      "opportunities": [
+        "Electronics, chemicals"
+      ],
+      "outlook": "Momentum strong through Oct–Nov 2026; base effects flatter October.",
+      "gd_topics": [],
+      "indicators": [
+        "iip_growth",
+        "pmi_manufacturing",
+        "gva_manufacturing_growth"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "WPI fuel & power inflation",
+          "value": "31.22% (Nov 2026)",
+          "type": "realised",
+          "source_name": "Ministry of Commerce via FPJ",
+          "source_url": "https://freepressjournal.in/business/wpi-eases-to-1192-in-nov-as-fuel-manufactured-product-prices-drive-moderation"
+        }
+      ],
+      "id": "energy",
+      "name": "Energy",
+      "priority": 10,
+      "overview": "Oil and gas, power and renewables. The 2026 West Asia conflict produced a severe imported-energy shock.",
+      "demand_drivers": [
+        "Industrial growth",
+        "Mobility"
+      ],
+      "supply_side": [
+        "~85% crude import dependence",
+        "Renewable capacity additions"
+      ],
+      "competitive_landscape": "PSU OMCs (IOCL, BPCL, HPCL) and Reliance in fuels; NTPC, Adani, Tata in power.",
+      "major_companies": [
+        "bpcl"
+      ],
+      "regulatory_environment": [
+        "Retail fuel pricing",
+        "LPG subsidies",
+        "Renewable purchase obligations"
+      ],
+      "challenges": [
+        "Under-recoveries",
+        "Subsidy bill"
+      ],
+      "opportunities": [
+        "Solar, ethanol, bio-CNG"
+      ],
+      "outlook": "Not yet researched in depth.",
+      "gd_topics": [
+        "gd-trade-deficit-rupee"
+      ],
+      "indicators": [
+        "wpi_fuel_power_yoy"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [
+        {
+          "label": "Construction GVA growth",
+          "value": "9.8% (Q2 FY27)",
+          "type": "realised",
+          "source_name": "MoSPI via Policy Edge",
+          "source_url": "https://www.policyedge.in/p/indias-gdp-grows-79-in-julyseptember-2026-as-investment-and-exports-offset-weak-farm-and-mining-output"
+        },
+        {
+          "label": "Centre's capex used",
+          "value": "57.7% of BE (Apr–Oct FY27)",
+          "type": "realised",
+          "source_name": "CGA via DSIJ",
+          "source_url": "https://insights.dsij.in/dsijarticledetail/indias-fiscal-deficit-reaches-563-of-fy27-target-at-rs-954-lakh-crore-by-october-60744"
+        }
+      ],
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "priority": 9,
+      "overview": "Roads, railways, ports, urban infrastructure and housing.",
+      "demand_drivers": [
+        "Public capex"
+      ],
+      "supply_side": [
+        "Cement, steel"
+      ],
+      "competitive_landscape": "L&T and other EPC firms.",
+      "major_companies": [
+        "tata-steel"
+      ],
+      "regulatory_environment": [
+        "PPP frameworks"
+      ],
+      "challenges": [
+        "Fiscal space"
+      ],
+      "opportunities": [
+        "Rural infrastructure"
+      ],
+      "outlook": "Capex pace depends on Q4 fiscal room.",
+      "gd_topics": [],
+      "indicators": [
+        "capex_pct_be",
+        "gva_construction_growth"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "technology",
+      "name": "Technology",
+      "priority": 10,
+      "overview": "IT services, software, AI and digital public infrastructure.",
+      "demand_drivers": [
+        "Global tech spending",
+        "AI adoption"
+      ],
+      "supply_side": [
+        "Talent"
+      ],
+      "competitive_landscape": "TCS, Infosys, HCL, Wipro and global capability centres.",
+      "major_companies": [],
+      "regulatory_environment": [
+        "DPDP Act (data protection)"
+      ],
+      "challenges": [
+        "AI disruption of services"
+      ],
+      "opportunities": [
+        "Agri-tech, fintech"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [
+        "gt-dpi-inclusion"
+      ],
+      "indicators": [
+        "pmi_services"
+      ]
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "telecom",
+      "name": "Telecommunications",
+      "priority": 10,
+      "overview": "Mobile, broadband and 5G.",
+      "demand_drivers": [
+        "Data consumption"
+      ],
+      "supply_side": [
+        "Spectrum costs"
+      ],
+      "competitive_landscape": "Jio, Airtel, Vi.",
+      "major_companies": [],
+      "regulatory_environment": [
+        "TRAI, DoT"
+      ],
+      "challenges": [
+        "ARPU"
+      ],
+      "opportunities": [
+        "Rural broadband"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [],
+      "indicators": []
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "consulting",
+      "name": "Consulting",
+      "priority": 7,
+      "overview": "Strategy, operations, government advisory and development consulting – a regular recruiter of rural-management graduates.",
+      "demand_drivers": [
+        "Government scheme implementation",
+        "Corporate transformation"
+      ],
+      "supply_side": [
+        "Talent"
+      ],
+      "competitive_landscape": "Big Four, Grant Thornton, strategy boutiques and development consultancies.",
+      "major_companies": [
+        "deloitte",
+        "ey",
+        "grant-thornton",
+        "sambodhi"
+      ],
+      "regulatory_environment": [
+        "ICAI, NFRA (audit independence)"
+      ],
+      "challenges": [
+        "Pricing pressure"
+      ],
+      "opportunities": [
+        "Agri and rural programmes",
+        "ESG"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [
+        "gt-esg-greenwashing"
+      ],
+      "indicators": []
+    },
+    {
+      "market_size": [],
+      "growth_projections": [],
+      "key_metrics": [],
+      "id": "csr_development",
+      "name": "CSR & development",
+      "priority": 7,
+      "overview": "NGOs, CSR foundations, social enterprises and evaluation firms. 16.67% of accepted offers in the 2023–25 cohort (CSR & Social Business, per the user's brief).",
+      "demand_drivers": [
+        "Mandatory CSR spending (Companies Act s.135)",
+        "Government livelihood missions"
+      ],
+      "supply_side": [
+        "Skilled development professionals"
+      ],
+      "competitive_landscape": "Large NGOs (BAIF, PRADAN), CSR foundations and M&E firms.",
+      "major_companies": [
+        "baif",
+        "sambodhi"
+      ],
+      "regulatory_environment": [
+        "CSR rules",
+        "FCRA"
+      ],
+      "challenges": [
+        "Funding volatility",
+        "Impact measurement"
+      ],
+      "opportunities": [
+        "Climate-resilient livelihoods after the El Niño year"
+      ],
+      "outlook": "Not yet researched in this build.",
+      "gd_topics": [
+        "gt-fpo-scale",
+        "gt-esg-greenwashing"
+      ],
+      "indicators": [
+        "plfs_ur_rural_cws"
+      ]
+    }
+  ]
+}

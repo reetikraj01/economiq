@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "indicator_id": "pmi_services",
+  "depth": "basic",
+  "last_reviewed": "2026-12-24",
+  "what_it_is": "HSBC India Services PMI: a monthly survey of about 400 service companies; above 50 = expansion.",
+  "how_to_read": [
+    "Services are over half of GDP; this is the earliest monthly read on them.",
+    "Watch new export business (IT, consulting) and the price sub-indices."
+  ],
+  "why_it_matters": "It is the fastest signal for the largest part of the economy.",
+  "related": [
+    "pmi_composite",
+    "pmi_manufacturing",
+    "gdp_real_growth"
+  ],
+  "ai_assisted": true
+}
