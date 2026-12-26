@@ -1,6 +1,9 @@
 # ECONOMIQ daily data update
-# Runs every day at 03:30 UTC = 09:00 IST (GitHub may start it a few minutes late),
-# and whenever you press "Run workflow" on the Actions tab.
+# GitHub starts scheduled jobs on a "best effort" basis: a run can start late, and when
+# GitHub's servers are busy (especially on the hour and half-hour) it can be dropped
+# altogether. So there is a main run just before 09:00 IST plus two backup times; a backup
+# only does any work if no update has succeeded yet that day. "Run workflow" on the
+# Actions tab always runs it immediately.
 #
 # Order matters: collect -> validate -> test -> build -> commit. If any step fails,
 # nothing is committed, so the website keeps the last good data, and the failure is
@@ -9,7 +12,9 @@ name: Daily data update
 
 on:
   schedule:
-    - cron: "30 3 * * *"
+    - cron: "23 3 * * *"   # 08:53 IST – main daily run
+    - cron: "47 5 * * *"   # 11:17 IST – backup (skips if today's update already happened)
+    - cron: "13 11 * * *"  # 16:43 IST – backup (skips if today's update already happened)
   workflow_dispatch:
 
 permissions:
@@ -28,27 +33,45 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip a backup run if today's update already happened
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "23 3 * * *" ]; then
+            last=$(node -e 'const r=require("./data/meta/status.json").last_run||{};process.stdout.write(["success","partial"].includes(r.status)?String(r.started||"").slice(0,10):"")')
+            if [ "$last" = "$(date +%F)" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "Today's update already ran ($last) – nothing to do."
+            fi
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.guard.outputs.skip != 'true'
         with:
           node-version: 22
           cache: npm
 
       - name: Install
+        if: steps.guard.outputs.skip != 'true'
         run: npm ci
 
       - name: Collect news and import official figures
+        if: steps.guard.outputs.skip != 'true'
         run: node scripts/collect.mjs --trigger "${{ github.event_name }}"
 
       - name: Validate all data (stops here if anything is wrong)
+        if: steps.guard.outputs.skip != 'true'
         run: npm run validate
 
       - name: Run tests
+        if: steps.guard.outputs.skip != 'true'
         run: npm test
 
       - name: Build the website (proves the new data renders)
+        if: steps.guard.outputs.skip != 'true'
         run: npm run build
 
       - name: Commit updated data
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name  "${{ vars.ECONOMIQ_GIT_NAME  || 'economiq-bot' }}"
           git config user.email "${{ vars.ECONOMIQ_GIT_EMAIL || 'economiq-bot@users.noreply.github.com' }}"

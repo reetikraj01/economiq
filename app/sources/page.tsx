@@ -22,7 +22,7 @@ export default function SourcesPage() {
   const dq = getDataQualityWarnings();
   return (
     <div className="space-y-5">
-      <PageHeader title="Sources & Settings" finding={<>{sources.length} registered sources in three tiers; {sources.filter((s) => s.type === "rss" && s.enabled).length} news feeds are checked every day at 09:00 IST.</>} />
+      <PageHeader title="Sources & Settings" finding={<>{sources.length} registered sources in three tiers; {sources.filter((s) => s.type === "rss" && s.enabled).length} news feeds are checked every morning (about 09:00 IST, with backup runs at 11:17 and 16:43 if GitHub skips the first).</>} />
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
         <Freshness status={status} buildTime={BUILD_TIME} />

@@ -80,7 +80,7 @@ You never paste a password or key into chat or into this code.
 ### Step D – check the automation
 1. Repo → **Actions** tab → **Daily data update** → **Run workflow**.
 2. Wait 2–4 minutes. A green tick = it worked. Open your site → **Sources & Settings** to see which news feeds responded (the first run is the real test of each feed address).
-3. From then on it runs every day at ~09:00 IST (GitHub sometimes starts scheduled jobs a few minutes late; the dashboard shows the actual run time).
+3. From then on it runs every day just before 09:00 IST. GitHub starts scheduled jobs on a best-effort basis – sometimes late, and on busy days it can skip one – so two backup times (11:17 and 16:43 IST) run only if that day's update has not happened yet. You can always press **Run workflow** to update immediately; the dashboard shows the actual run time.
 4. On the website, open **Sources & Settings → Manual refresh**, paste your repo address once, and you get one-click links to run the update or edit files.
 
 **Alternative: GitHub Pages instead of Vercel.** Settings → Pages → Source: *GitHub Actions*; then Settings → Secrets and variables → Actions → Variables → add `ENABLE_GITHUB_PAGES` = `true`. Your site appears at `https://<username>.github.io/economiq/`.
