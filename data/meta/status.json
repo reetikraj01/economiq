@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "last_successful_collection": "2027-01-01T16:57:28+05:30",
+  "last_successful_collection": "2027-01-02T00:21:59+05:30",
   "last_collection_mode": "automated",
   "last_collection_note": "Initial dataset assembled by hand from official releases and established media on 23 Dec 2026 while building ECONOMIQ. Automated runs begin once the GitHub workflow is enabled.",
   "last_run": {
-    "started": "2027-01-01T16:57:21+05:30",
-    "finished": "2027-01-01T16:57:28+05:30",
+    "started": "2027-01-02T00:21:54+05:30",
+    "finished": "2027-01-02T00:21:59+05:30",
     "trigger": "schedule",
     "status": "partial"
   },
   "failed_source_count": 3,
-  "new_articles": 55,
+  "new_articles": 33,
   "updated_indicators": 0,
   "warnings": [
     "3 of 12 news feeds failed in the last run – see Sources & Settings."
