@@ -2,7 +2,7 @@
   "schema_version": 1,
   "indicator_id": "fiscal_deficit_pct_be",
   "depth": "full",
-  "last_reviewed": "2026-12-24",
+  "last_reviewed": "2027-01-02",
   "what_it_is": "The fiscal deficit is how much more the central government spends than it earns (excluding borrowing) in a year. The '% of Budget Estimate' figure shows how much of the full-year deficit target has been used up so far, counting cumulatively from April. The Controller General of Accounts (CGA) publishes it every month.",
   "analogy": "Like checking in October how much of a year's planned overdraft a household has already used.",
   "how_it_works": [
@@ -12,16 +12,16 @@
     "Quality matters: capital spending builds assets and future growth; subsidies and interest do not"
   ],
   "how_to_read": [
-    "Pace check: by October, 7 of 12 months (58%) have passed — using less than 58% of the target means the government is roughly on track.",
-    "Compare with the same month last year: 56.3% now against 52.6% a year earlier.",
-    "Look at the mix: is capital spending on schedule (57.7%)? Are taxes keeping up? Are subsidies overshooting?",
+    "Pace check: by November, 8 of 12 months (67%) have passed — using less than 67% of the target means the government is roughly on track.",
+    "Compare with the same month last year: 63.2% now against 62.3% a year earlier.",
+    "Look at the mix: is capital spending on schedule (61.8%)? Are taxes keeping up (net tax revenue 52.5% of target)? Are subsidies overshooting?",
     "Tax receipts are lumpy (advance tax in June, September, December and March), so don't extrapolate month by month."
   ],
   "reading": {
-    "value": 56.3,
-    "period": "Apr–Oct FY27",
-    "headline": "56.3% of the full-year target used in April–October FY27 (₹9.54 lakh crore of ₹16.96 lakh crore).",
-    "text": "That is roughly in line with the calendar (58% of the year has passed) but higher than 52.6% a year earlier. Capital spending is on track at 57.7% of budget. The risk is subsidies: costlier imported energy and fertiliser have pushed fertiliser and LPG subsidies above budget, which could make the 4.3%-of-GDP target harder. Strong nominal GDP growth (12.5% in Q2) helps, because the target is a ratio."
+    "value": 63.2,
+    "period": "Apr–Nov FY27",
+    "headline": "63.2% of the full-year target used in April–November FY27 (₹10.71 lakh crore of ₹16.96 lakh crore).",
+    "text": "That is a little under the calendar pace (two-thirds of the year has passed) and only slightly above 62.3% a year earlier. Spending is running ahead: capital expenditure reached 61.8% of budget (₹7.54 lakh crore, up about 15%) and total spending 59.9%. Revenue is the weak side: net tax revenue reached only 52.5% of its target, with personal income tax up about 5% and excise duty down about a fifth, so the Centre is leaning on non-tax income such as RBI's dividend. Subsidies were roughly flat on the year at about ₹2.86 lakh crore, but costlier imported energy and fertiliser remain the main risk to the 4.3%-of-GDP target. Strong nominal GDP growth helps, because the target is a ratio."
   },
   "impact": {
     "overall": [
@@ -30,10 +30,19 @@
         "type": "expected"
       },
       {
-        "text": "Capital spending on schedule (57.7% of budget) supports construction, steel and cement demand and the investment cycle.",
+        "text": "Capital spending ahead of pace (61.8% of budget by November, up about 15%) supports construction, steel and cement demand and the investment cycle.",
         "type": "observed",
         "ev": [
-          "e2"
+          "e2",
+          "e6"
+        ]
+      },
+      {
+        "text": "Weak income-tax and excise growth means the deficit is being held in check by non-tax income, including RBI's ₹2.87 lakh crore dividend.",
+        "type": "observed",
+        "ev": [
+          "e5",
+          "e6"
         ]
       },
       {
@@ -46,10 +55,11 @@
     ],
     "rural": [
       {
-        "text": "Fertiliser, food and LPG subsidies cushion rural households from the energy and food shock — this is where extra spending is going.",
+        "text": "Fertiliser, food and LPG subsidies (about ₹2.86 lakh crore in April–November, roughly flat on last year) cushion rural households from the energy and food shock; higher-than-budgeted fertiliser and LPG subsidies were already flagged as a risk in October.",
         "type": "observed",
         "ev": [
-          "e1"
+          "e5",
+          "e4"
         ]
       },
       {
@@ -72,18 +82,18 @@
     {
       "id": "e1",
       "kind": "observed",
-      "text": "CGA, April–October FY27: fiscal deficit ₹9,54,370 crore, 56.3% of the full-year Budget Estimate of ₹16.96 lakh crore (4.3% of GDP). Higher-than-budgeted fertiliser and LPG subsidies are flagged as a risk.",
-      "source_name": "Free Press Journal (IANS) – CGA accounts, Apr–Oct FY27",
-      "source_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
-      "when": "30 Nov 2026"
+      "text": "CGA, April–November FY27: fiscal deficit ₹10,71,399 crore, 63.2% of the full-year Budget Estimate of ₹16.96 lakh crore (4.3% of GDP), against 62.3% of the target a year earlier.",
+      "source_name": "Deccan Chronicle – CGA accounts, Apr–Nov FY27",
+      "source_url": "https://www.deccanchronicle.com/business/economics/indias-fiscal-deficit-reaches-632-pc-of-full-year-budget-estimate-cga-2019039",
+      "when": "31 Dec 2026"
     },
     {
       "id": "e2",
       "kind": "observed",
-      "text": "Capital expenditure reached 57.7% of BE and total expenditure 54.3% by October; net tax revenue ₹13.57 lakh crore.",
-      "source_name": "Free Press Journal (IANS) – CGA accounts, Apr–Oct FY27",
-      "source_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
-      "when": "30 Nov 2026"
+      "text": "By November: net tax revenue ₹15.06 lakh crore (52.5% of BE), total expenditure ₹32.05 lakh crore (59.9%), capital expenditure ₹7.54 lakh crore (61.8%).",
+      "source_name": "Nation Press – CGA accounts, Apr–Nov FY27",
+      "source_url": "https://www.nationpress.com/business/fiscal-deficit-at-632percent-of-fy27-target",
+      "when": "31 Dec 2026"
     },
     {
       "id": "e3",
@@ -92,6 +102,30 @@
       "source_name": "Business Standard – NSO Q2 FY27 GDP estimates",
       "source_url": "https://www.business-standard.com/s/2gAuT5A",
       "when": "30 Nov 2026"
+    },
+    {
+      "id": "e4",
+      "kind": "observed",
+      "text": "CGA, April–October FY27: fiscal deficit ₹9,54,370 crore, 56.3% of BE. Higher-than-budgeted fertiliser and LPG subsidies were flagged as a risk.",
+      "source_name": "Free Press Journal (IANS) – CGA accounts, Apr–Oct FY27",
+      "source_url": "https://www.freepressjournal.in/business/indias-fiscal-deficit-at-954-lakh-crore-in-april-october-reaches-563-per-cent-of-fy27-target",
+      "when": "30 Nov 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "research",
+      "text": "Union Bank of India: subsidies roughly flat at ₹2.86 lakh crore in April–November; non-tax revenue up 5.1% to ₹5.42 lakh crore, including an RBI dividend of ₹2.87 lakh crore; market borrowings up 43% to ₹7.81 lakh crore. Nominal GDP growth of 11.4% in H1, above the 10% budget assumption, gives some headroom.",
+      "source_name": "ChiniMandi (ANI) – Union Bank of India report on Apr–Nov FY27 fiscal data",
+      "source_url": "https://www.chinimandi.com/indias-fiscal-deficit-hits-rs-10-71-lakh-crore-in-april-november-fy27-up-9-7-yoy-ubi-report/",
+      "when": "2 Jan 2027"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "Capex rose about 15% year on year to ₹7.54 trillion; net tax collections rose 8%, but personal income tax grew only about 5% and excise duty fell 21% to ₹1.51 trillion.",
+      "source_name": "Business Standard – CGA accounts, Apr–Nov FY27",
+      "source_url": "https://www.business-standard.com/economy/news/govt-meets-62-of-fy27-capex-target-in-apr-nov-as-spending-rises-nearly-15-126123101137_1.html",
+      "when": "31 Dec 2026"
     }
   ],
   "worked_example": {
@@ -113,57 +147,57 @@
       },
       {
         "segment": "overall",
-        "label": "Used in April–October (reported ₹9,54,370 crore)",
+        "label": "Used in April–November (reported ₹10,71,399 crore)",
         "calc": {
           "type": "multiply",
           "base": 16.96,
           "factors": [
-            0.563
+            0.632
           ],
           "dp": 2,
           "expect": [
-            9.55
+            10.72
           ]
         },
         "cells": [
-          "9.55",
-          "56.3% of target"
+          "10.72",
+          "63.2% of target"
         ]
       },
       {
         "segment": "overall",
-        "label": "'Even pace' after 7 of 12 months",
+        "label": "'Even pace' after 8 of 12 months",
         "calc": {
           "type": "multiply",
           "base": 16.96,
           "factors": [
-            0.5833333333333334
+            0.6666666666666666
           ],
           "dp": 2,
           "expect": [
-            9.89
+            11.31
           ]
         },
         "cells": [
-          "9.89",
-          "58.3% of target"
+          "11.31",
+          "66.7% of target"
         ]
       },
       {
         "segment": "overall",
-        "label": "Left for November–March if the target holds",
+        "label": "Left for December–March if the target holds",
         "calc": {
           "type": "subtract",
           "a": 16.96,
-          "b": 9.5437,
+          "b": 10.71399,
           "dp": 2,
           "expect": [
-            7.42
+            6.25
           ]
         },
         "cells": [
-          "7.42",
-          "≈ 1.48 a month"
+          "6.25",
+          "≈ 1.56 a month"
         ]
       },
       {
@@ -172,30 +206,30 @@
         "calc": {
           "type": "divide",
           "numerators": [
-            9.5437
+            10.71399
           ],
-          "denominator": 7,
+          "denominator": 8,
           "dp": 2,
           "expect": [
-            1.36
+            1.34
           ]
         },
         "cells": [
-          "1.36",
-          "per month, Apr–Oct"
+          "1.34",
+          "per month, Apr–Nov"
         ]
       }
     ],
-    "takeaway": "The government has used slightly less than an even share of its annual deficit, so the target is reachable — unless subsidies overshoot or tax growth slows in the last quarter."
+    "takeaway": "The government has used a little less than an even share of its annual deficit (63.2% against 66.7%), so the target is still reachable — but spending usually speeds up in January–March, and weak income-tax and excise growth leave little room if subsidies overshoot."
   },
   "gd_lines": [
-    "India's fiscal deficit is on pace, but composition matters: capex is on track while energy and fertiliser subsidies are the risk.",
+    "India's fiscal deficit is on pace, but composition matters: capex is running ahead while income-tax and excise collections lag.",
     "A ratio target helps in inflationary times — high nominal growth makes 4.3% of GDP easier to hit even if the rupee amount rises.",
     "This year fiscal and monetary policy pull in the same direction: restraint in government consumption plus rate hikes."
   ],
   "caveats": [
     "Monthly fiscal data is cumulative and lumpy; tax inflows bunch in quarter-end months.",
-    "Absolute values are from CGA as reported by IANS; the ₹16.96 lakh crore BE comes from the same report."
+    "Figures are CGA data as reported by the media cited; the ₹16.96 lakh crore BE comes from the same reports."
   ],
   "related": [
     "fiscal_deficit_abs",

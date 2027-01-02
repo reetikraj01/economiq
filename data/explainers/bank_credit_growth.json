@@ -2,7 +2,7 @@
   "schema_version": 1,
   "indicator_id": "bank_credit_growth",
   "depth": "full",
-  "last_reviewed": "2026-12-24",
+  "last_reviewed": "2027-01-02",
   "what_it_is": "Bank credit growth is the year-on-year increase in total loans outstanding from scheduled commercial banks — to companies, MSMEs, farmers, households (home, vehicle, personal loans) and NBFCs. RBI publishes it every fortnight.",
   "analogy": "It measures how fast the banking system's total loan book is growing.",
   "how_it_works": [
@@ -17,10 +17,10 @@
     "Break it down when possible: retail, industry, agriculture, NBFCs."
   ],
   "reading": {
-    "value": 20.3,
-    "period": "Fortnight ended 30 Nov 2026",
-    "headline": "20.3% year on year (about ₹234.9 lakh crore outstanding) — nearly double the 11.5% of a year earlier.",
-    "text": "Deposits are growing about 16.4%, so banks are short of funds. That gap is why several banks raised FD rates after the December hike and why the system slipped into a liquidity deficit in mid-December. RBI's December statement cites robust credit growth as a support to investment."
+    "value": 19.5,
+    "period": "Fortnight ended 15 Dec 2026",
+    "headline": "19.5% year on year (about ₹235.4 lakh crore outstanding) — a little slower than 20.3% a fortnight earlier, but still far above 12.0% a year ago.",
+    "text": "Deposits grew only 16.2% and actually shrank by about ₹2.86 lakh crore during the fortnight, so banks were lending about ₹84 for every ₹100 of deposits, up from about ₹83 at the end of November. That widening gap is why several banks raised FD rates after the December hike and why the system slipped into a liquidity deficit in mid-December. RBI's December statement cites robust credit growth as a support to investment. The small slowdown may be the first sign that tighter money is starting to bite, but one fortnight is not a trend."
   },
   "impact": {
     "overall": [
@@ -28,7 +28,8 @@
         "text": "Credit is funding strong investment and consumption, which supports growth now.",
         "type": "observed",
         "ev": [
-          "e5"
+          "e5",
+          "e1"
         ]
       },
       {
@@ -72,18 +73,18 @@
     {
       "id": "e1",
       "kind": "observed",
-      "text": "RBI, fortnight ended 30 Nov 2026: scheduled bank credit up 20.3% year on year; outstanding ₹2,34,88,536 crore.",
-      "source_name": "RBI – Weekly Statistical Supplement (scheduled banks, 30 Nov 2026)",
-      "source_url": "https://www.rbi.org.in/scripts/WSSView.aspx?Id=28896",
-      "when": "Dec 2026"
+      "text": "RBI, fortnight ended 15 Dec 2026: scheduled commercial bank credit up 19.5% year on year to ₹2,35,43,536 crore (12.0% a year earlier); aggregate deposits up 16.2% to ₹2,80,49,514 crore, after falling about ₹2.86 lakh crore during the fortnight.",
+      "source_name": "RBI – Weekly Statistical Supplement extract, 25 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "when": "15 Dec 2026 (published 25 Dec)"
     },
     {
       "id": "e2",
       "kind": "observed",
-      "text": "Aggregate deposits grew 16.4% to ₹280.47 lakh crore (fortnight ended 15 Nov 2026); credit growth was 19.3% at that date.",
-      "source_name": "All India Radio News – bank credit and deposits, mid-Nov 2026",
-      "source_url": "https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report/",
-      "when": "4 Dec 2026"
+      "text": "RBI, fortnight ended 30 Nov 2026: bank credit up 20.3% (₹2,34,88,536 crore) and aggregate deposits up 16.8% (₹2,83,35,254 crore); a year earlier the rates were 11.5% and 10.2%.",
+      "source_name": "RBI – Weekly Statistical Supplement (scheduled commercial banks, 30 Nov 2026)",
+      "source_url": "https://rbidocs.rbi.org.in/rdocs/Wss/PDFs/4T_11122026C1E6F764A45D4CEBA8C1EBBF8A908884.PDF",
+      "when": "Dec 2026"
     },
     {
       "id": "e3",
@@ -112,7 +113,7 @@
   ],
   "worked_example": {
     "title": "Why loans growing faster than deposits squeezes banks",
-    "intro": "Uses the latest system totals (₹ lakh crore) and asks: what if today's growth rates continued for one more year?",
+    "intro": "Uses the system totals for the fortnight ended 15 Dec 2026 (₹ lakh crore) and asks: what if today's growth rates continued for one more year?",
     "columns": [
       "Banking system",
       "Now",
@@ -121,44 +122,44 @@
     "rows": [
       {
         "segment": "overall",
-        "label": "Loans outstanding (+20.3% a year)",
+        "label": "Loans outstanding (+19.5% a year)",
         "calc": {
           "type": "grow",
-          "amount": 234.89,
+          "amount": 235.44,
           "pcts": [
             0,
-            20.3
+            19.5
           ],
           "dp": 2,
           "expect": [
-            234.89,
-            282.57
+            235.44,
+            281.35
           ]
         },
         "cells": [
-          "234.89",
-          "282.57"
+          "235.44",
+          "281.35"
         ]
       },
       {
         "segment": "overall",
-        "label": "Deposits (+16.4% a year)",
+        "label": "Deposits (+16.2% a year)",
         "calc": {
           "type": "grow",
-          "amount": 280.47,
+          "amount": 280.5,
           "pcts": [
             0,
-            16.4
+            16.2
           ],
           "dp": 2,
           "expect": [
-            280.47,
-            326.47
+            280.5,
+            325.94
           ]
         },
         "cells": [
-          "280.47",
-          "326.47"
+          "280.50",
+          "325.94"
         ]
       },
       {
@@ -166,30 +167,30 @@
         "label": "Loans per ₹100 of deposits",
         "calc": {
           "type": "ratio_growth",
-          "a": 234.89,
-          "b": 280.47,
-          "ga": 20.3,
-          "gb": 16.4,
+          "a": 235.44,
+          "b": 280.5,
+          "ga": 19.5,
+          "gb": 16.2,
           "expect": [
-            83.75,
-            86.55
+            83.94,
+            86.32
           ]
         },
         "cells": [
-          "₹83.75",
-          "₹86.55"
+          "₹83.94",
+          "₹86.32"
         ]
       }
     ],
-    "takeaway": "Banks would be lending about ₹87 of every ₹100 of deposits, up from about ₹84 — leaving less room after reserve requirements. That is why FD rates are rising."
+    "takeaway": "Banks would be lending about ₹86 of every ₹100 of deposits, up from about ₹84 — leaving less room after reserve requirements. That is why FD rates are rising."
   },
   "gd_lines": [
-    "Credit at 20% and deposits at 16% is a funding gap — the banking story of FY27 is the competition for deposits.",
+    "Credit growing about 19.5% against deposits at about 16% is a funding gap — the banking story of FY27 is the competition for deposits.",
     "Rate hikes work partly through banks: when funds get costlier, loan growth eventually slows.",
     "Fast credit growth signals confidence, but it is also why RBI watches asset quality, especially in unsecured loans."
   ],
   "caveats": [
-    "Credit (30 Nov) and deposit (15 Nov) totals are from different fortnights, so the ratio is approximate."
+    "Fortnightly deposit totals swing with tax payments and month-end flows, so read the trend over several fortnights rather than one print."
   ],
   "related": [
     "bank_deposit_growth",

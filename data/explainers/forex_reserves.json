@@ -2,7 +2,7 @@
   "schema_version": 1,
   "indicator_id": "forex_reserves",
   "depth": "full",
-  "last_reviewed": "2026-12-24",
+  "last_reviewed": "2027-01-02",
   "what_it_is": "India's foreign exchange reserves are the foreign assets held by RBI: foreign currency assets (mostly US-dollar bonds and deposits), gold, Special Drawing Rights (SDRs) and the reserve position with the IMF. They are the country's financial shock absorber; RBI publishes them weekly.",
   "analogy": "They are the nation's emergency savings in foreign money — used to pay for imports and to calm the rupee in a storm.",
   "how_it_works": [
@@ -17,10 +17,10 @@
     "Check RBI's forward book: net forward dollar sales are future obligations that reduce usable reserves."
   ],
   "reading": {
-    "value": 702.042,
-    "period": "Week ended 11 Dec 2026",
-    "headline": "$702.0 billion (week to 11 Dec 2026) — down from a record $785.7 billion in early September.",
-    "text": "Reserves fell by over $80 billion in three months as RBI sold dollars to slow the rupee's slide and as gold prices fell from their January peak (gold holdings dropped from about $137.7 billion to $95.4 billion). Governor Malhotra says reserves remain adequate: import cover is about 6.9 months even after adjusting for forward positions — close to the roughly 6.5 months of the 2013 taper tantrum, which is why markets watch this number."
+    "value": 702.429,
+    "period": "Week ended 25 Dec 2026",
+    "headline": "$702.4 billion (week to 25 Dec 2026) — broadly flat through December, and about $83 billion below the record $785.7 billion of early September.",
+    "text": "After falling by over $80 billion between September and late November, reserves have moved sideways around $700 billion: down $1.17 billion in the week to 18 December, then up $1.56 billion in the week to 25 December. The weekly swings now come largely from the value of gold, which fell from about $95.4 billion to $91.3 billion in two weeks (it peaked at $137.7 billion in January), while foreign currency assets rose by about $4.5 billion. Governor Malhotra says reserves remain adequate: import cover is about 6.9 months after adjusting for forward positions — close to the roughly 6.5 months of the 2013 taper tantrum, which is why markets watch this number."
   },
   "impact": {
     "overall": [
@@ -29,6 +29,14 @@
         "type": "observed",
         "ev": [
           "e2"
+        ]
+      },
+      {
+        "text": "In late December the weekly changes were driven mostly by gold's value, not dollar sales: gold holdings fell about $4.1 billion in two weeks while foreign currency assets rose.",
+        "type": "observed",
+        "ev": [
+          "e1",
+          "e5"
         ]
       },
       {
@@ -57,10 +65,10 @@
     {
       "id": "e1",
       "kind": "observed",
-      "text": "RBI weekly data for the week to 11 Dec 2026: reserves $702.042 billion; foreign currency assets $583.709 billion; gold $95.38 billion, down from a peak of $137.68 billion on 31 Jan 2026. The week ended a four-week decline.",
-      "source_name": "DD India – RBI weekly statistical supplement, week to 11 Dec 2026",
-      "source_url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/",
-      "when": "18 Dec 2026"
+      "text": "RBI weekly data for the week to 25 Dec 2026: reserves $702.429 billion, up $1.56 billion; foreign currency assets $588.25 billion (up $3.62 billion); gold $91.264 billion (down $2.03 billion); SDRs $18.22 billion; IMF reserve position $4.696 billion.",
+      "source_name": "Deccan Herald (PTI) – RBI weekly data, week to 25 Dec 2026",
+      "source_url": "https://www.deccanherald.com/business/markets/indias-forex-kitty-jumps-usd-156-billion-to-usd-70243-billion-4274495",
+      "when": "1 Jan 2027"
     },
     {
       "id": "e2",
@@ -85,6 +93,22 @@
       "source_name": "TaxTMI (PTI) – Governor on reserves, 5 Jun 2026",
       "source_url": "https://www.taxtmi.com/news?id=73188",
       "when": "5 Jun 2026"
+    },
+    {
+      "id": "e5",
+      "kind": "observed",
+      "text": "RBI weekly supplement, week to 18 Dec 2026: reserves $700.869 billion (down $1.173 billion); foreign currency assets $584.629 billion; gold $93.289 billion; SDRs $18.224 billion; IMF reserve position $4.726 billion.",
+      "source_name": "RBI – Weekly Statistical Supplement extract, 25 Dec 2026",
+      "source_url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "when": "25 Dec 2026"
+    },
+    {
+      "id": "e6",
+      "kind": "observed",
+      "text": "RBI weekly data for the week to 11 Dec 2026: reserves $702.042 billion; foreign currency assets $583.709 billion; gold $95.38 billion, down from a peak of $137.68 billion on 31 Jan 2026. The week ended a four-week decline.",
+      "source_name": "DD India – RBI weekly statistical supplement, week to 11 Dec 2026",
+      "source_url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/",
+      "when": "18 Dec 2026"
     }
   ],
   "worked_example": {
@@ -119,22 +143,22 @@
       },
       {
         "segment": "overall",
-        "label": "Latest (week to 11 Dec 2026)",
+        "label": "Latest (week to 25 Dec 2026)",
         "calc": {
           "type": "divide",
           "numerators": [
-            702.042
+            702.429
           ],
           "denominator": 113.02,
           "dp": 2,
           "expect": [
-            6.21
+            6.22
           ]
         },
         "cells": [
-          "702.0",
+          "702.4",
           "113.0",
-          "6.21 months"
+          "6.22 months"
         ]
       }
     ],

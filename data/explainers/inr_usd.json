@@ -2,7 +2,7 @@
   "schema_version": 1,
   "indicator_id": "inr_usd",
   "depth": "full",
-  "last_reviewed": "2026-12-24",
+  "last_reviewed": "2027-01-02",
   "what_it_is": "The rupee–dollar rate shows how many rupees one US dollar costs in the interbank market. A higher number means a weaker rupee. The rate is market-determined, but RBI intervenes — buying or selling dollars from its reserves — to curb excessive volatility.",
   "analogy": "It is the price tag on a dollar. When the tag goes up, everything India buys in dollars costs more in rupees.",
   "how_it_works": [
@@ -17,10 +17,10 @@
     "A 1% weaker rupee raises the rupee cost of every dollar-priced import by about 1%."
   ],
   "reading": {
-    "value": 92.4,
-    "period": "21 Dec 2026",
-    "headline": "₹92.40 per dollar on 21 Dec 2026 — about 3% weaker than a year earlier (₹89.65), but well off the record lows near ₹97 earlier in 2026.",
-    "text": "The rupee hit record lows between May and October as the West Asia conflict pushed crude above $100 a barrel and foreign investors pulled money out. RBI sold dollars heavily and offered oil importers a special credit line. Cheaper oil since mid-October has helped the rupee recover, but November's record merchandise trade deficit of $49.6 billion shows the pressure has not gone away."
+    "value": 93.56,
+    "period": "1 Jan 2027",
+    "headline": "₹93.56 per dollar on 1 Jan 2027 (provisional close) — about 4% weaker than a year earlier (₹89.98) and more than ₹1 weaker than in mid-December (₹92.40 on 21 Dec).",
+    "text": "The rupee slid past ₹93 in the last week of December on broad dollar strength, year-end dollar demand and foreign portfolio outflows, and ended 2026 at ₹93.46 — down about 3.9% for the year, its ninth yearly fall. On the first trading day of 2027, Brent crude jumped over 7% on reports that the US was weighing renewed strikes on Iran, and the rupee slipped another 10 paise. It is still well off the record lows near ₹97 of October, thanks partly to RBI's dollar sales, but costlier oil and November's record $49.6 billion merchandise trade deficit keep the pressure on."
   },
   "impact": {
     "overall": [
@@ -83,10 +83,10 @@
     {
       "id": "e1",
       "kind": "observed",
-      "text": "Interbank close: ₹92.40 per dollar on 21 December 2026 (₹89.65 on 22 December 2025).",
-      "source_name": "ThePrint (PTI) – rupee close, 21 Dec 2026",
-      "source_url": "https://theprint.in/economy/rupee-falls-2-paise-to-close-at-92-40-against-us-dollar/3132935/",
-      "when": "21 Dec 2026"
+      "text": "The rupee ended 2026 at ₹93.46 per dollar (31 Dec), down 3.9% for the year — its ninth straight annual fall — with elevated crude prices, year-end dollar demand and foreign portfolio outflows cited by dealers.",
+      "source_name": "ThePrint (PTI) – rupee ends 2026 at 93.46",
+      "source_url": "https://theprint.in/economy/rupee-ends-2026-at-93-46-us-dollar-registers-ninth-annual-drop/3141387/",
+      "when": "31 Dec 2026"
     },
     {
       "id": "e2",
@@ -135,15 +135,39 @@
       "source_name": "KNN India (Reuters calculation) – merchandise trade, Nov 2026",
       "source_url": "https://knnindia.co.in/news/newsdetails/sectors/indias-merchandise-trade-deficit-widens-to-usd-4963-billion-in-november",
       "when": "14 Dec 2026"
+    },
+    {
+      "id": "e8",
+      "kind": "observed",
+      "text": "First session of 2027: the rupee closed at ₹93.56 (provisional), down 10 paise, as Brent rose over 7% on reports of possible renewed US military strikes on Iran.",
+      "source_name": "ETV Bharat (PTI) – rupee close, 1 Jan 2027",
+      "source_url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchnage-rate-on-january-1-2027-enn27010101067",
+      "when": "1 Jan 2027"
+    },
+    {
+      "id": "e9",
+      "kind": "observed",
+      "text": "On 24 Dec 2026 the rupee fell 22 paise to close at ₹93.01, weighed by broad dollar strength, heavy foreign portfolio outflows and year-end rebalancing.",
+      "source_name": "The Week (PTI) – rupee close, 24 Dec 2026",
+      "source_url": "https://www.theweek.in/wire-updates/business/2026/12/24/rupee-falls-22-paise-to-close-at-93-01-against-us-dollar.html",
+      "when": "24 Dec 2026"
+    },
+    {
+      "id": "e10",
+      "kind": "observed",
+      "text": "A year earlier, on the first trading day of 2026 (1 Jan 2026), the rupee closed at ₹89.98 per dollar (provisional).",
+      "source_name": "Free Press Journal – rupee close, 1 Jan 2026",
+      "source_url": "https://www.freepressjournal.in/business/rupee-depreciates-10-paise-to-8998-against-dollar-on-first-trading-day-of-2026",
+      "when": "1 Jan 2026"
     }
   ],
   "worked_example": {
     "title": "What the rupee's move does to everyday dollar prices",
-    "intro": "Simple conversion at the two closing rates; ignores taxes, margins and hedging.",
+    "intro": "Simple conversion at the two closing rates (both provisional closes); ignores taxes, margins and hedging.",
     "columns": [
       "Item",
-      "At ₹89.65/$ (Dec 2025)",
-      "At ₹92.40/$ (Dec 2026)",
+      "At ₹89.98/$ (1 Jan 2026)",
+      "At ₹93.56/$ (1 Jan 2027)",
       "Difference"
     ],
     "rows": [
@@ -154,19 +178,19 @@
           "type": "multiply",
           "base": 85,
           "factors": [
-            89.65,
-            92.4
+            89.98,
+            93.56
           ],
           "dp": 0,
           "expect": [
-            7620,
-            7854
+            7648,
+            7953
           ]
         },
         "cells": [
-          "₹7,620",
-          "₹7,854",
-          "+₹234"
+          "₹7,648",
+          "₹7,953",
+          "+₹305"
         ]
       },
       {
@@ -176,19 +200,19 @@
           "type": "multiply",
           "base": 1000,
           "factors": [
-            89.65,
-            92.4
+            89.98,
+            93.56
           ],
           "dp": 0,
           "expect": [
-            89650,
-            92400
+            89980,
+            93560
           ]
         },
         "cells": [
-          "₹89,650",
-          "₹92,400",
-          "+₹2,750"
+          "₹89,980",
+          "₹93,560",
+          "+₹3,580"
         ]
       },
       {
@@ -198,19 +222,19 @@
           "type": "multiply",
           "base": 500,
           "factors": [
-            89.65,
-            92.4
+            89.98,
+            93.56
           ],
           "dp": 0,
           "expect": [
-            44825,
-            46200
+            44990,
+            46780
           ]
         },
         "cells": [
-          "₹44,825",
-          "₹46,200",
-          "+₹1,375"
+          "₹44,990",
+          "₹46,780",
+          "+₹1,790"
         ]
       },
       {
@@ -220,23 +244,23 @@
           "type": "multiply",
           "base": 1000,
           "factors": [
-            89.65,
-            92.4
+            89.98,
+            93.56
           ],
           "dp": 0,
           "expect": [
-            89650,
-            92400
+            89980,
+            93560
           ]
         },
         "cells": [
-          "₹89,650",
-          "₹92,400",
-          "+₹2,750"
+          "₹89,980",
+          "₹93,560",
+          "+₹3,580"
         ]
       }
     ],
-    "takeaway": "The same 3.1% move is a cost for importers and a gain for exporters and remittance families — who wins depends on which side of the dollar you stand."
+    "takeaway": "The same 4.0% move is a cost for importers and a gain for exporters and remittance families — who wins depends on which side of the dollar you stand."
   },
   "gd_lines": [
     "A weaker rupee is neither good nor bad in itself — but India is a net importer, so depreciation mostly adds to inflation and the oil bill.",
@@ -244,7 +268,8 @@
     "For agribusiness, a weaker rupee helps rice, spice and marine exporters but raises the edible-oil and fertiliser import bill."
   ],
   "caveats": [
-    "Record-low levels come from news reports; intraday and closing records differ slightly (₹96.70–96.96 reported)."
+    "Record-low levels come from news reports; intraday and closing records differ slightly (₹96.70–96.96 reported).",
+    "The 1 Jan 2027 and 1 Jan 2026 rates are provisional closes reported by PTI; final closes can differ by a paisa or two."
   ],
   "related": [
     "forex_reserves",
